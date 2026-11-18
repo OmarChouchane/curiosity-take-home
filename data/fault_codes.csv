@@ -1,0 +1,121 @@
+code,section,description
+E-2101,21-10,Gearbox oil pressure below minimum
+E-2102,21-10,Gearbox oil temperature above limit
+E-2103,21-10,Gearbox filter differential pressure high
+E-2104,21-20,Gearbox high-speed shaft bearing temperature high
+E-2105,21-20,Gearbox intermediate shaft bearing temperature high
+E-2106,21-20,Gearbox bearing vibration level high
+E-2107,21-30,Gearbox gear mesh vibration above limit
+E-2108,21-30,Gearbox planet stage vibration above limit
+E-2109,21-30,Gearbox torque ripple detected
+E-2110,21-40,Gearbox housing displacement above limit
+E-2111,21-40,Drivetrain misalignment warning
+E-2112,21-40,Main coupling slip detected
+E-2201,22-10,Generator stator winding temperature high
+E-2202,22-10,Generator insulation resistance low
+E-2203,22-10,Generator phase current unbalance
+E-2204,22-20,Generator drive-end bearing temperature high
+E-2205,22-20,Generator non-drive-end bearing temperature high
+E-2206,22-20,Generator bearing vibration high
+E-2207,22-30,Generator brush wear limit reached
+E-2208,22-30,Generator slip ring temperature high
+E-2209,22-30,Generator rotor circuit fault
+E-2210,22-40,Generator speed signal lost
+E-2211,22-40,Generator overspeed detected
+E-2212,22-40,Generator speed mismatch between encoders
+E-2301,23-10,Converter IGBT temperature high
+E-2302,23-10,Converter IGBT desaturation fault
+E-2303,23-10,Converter gate driver supply fault
+E-2304,23-20,Converter DC link overvoltage
+E-2305,23-20,Converter DC link undervoltage
+E-2306,23-20,Converter pre-charge failed
+E-2307,23-30,Converter grid contactor feedback fault
+E-2308,23-30,Converter line filter temperature high
+E-2309,23-30,Converter main breaker tripped
+E-2310,23-40,Converter communication with controller lost
+E-2311,23-40,Converter firmware version mismatch
+E-2312,23-40,Converter current measurement fault
+E-2401,24-10,Pitch hydraulic pressure low
+E-2402,24-10,Pitch position deviation from setpoint
+E-2403,24-10,Pitch proportional valve fault
+E-2404,24-20,Pitch bearing temperature high
+E-2405,24-20,Pitch bearing friction torque high
+E-2406,24-20,Pitch bearing lubrication fault
+E-2407,24-30,Pitch angle encoder fault
+E-2408,24-30,Pitch controller communication lost
+E-2409,24-30,Pitch limit switch activated unexpectedly
+E-2410,24-40,Pitch accumulator pressure low
+E-2411,24-40,Pitch backup power capacity low
+E-2412,24-40,Pitch emergency run test failed
+E-2501,25-10,Yaw drive motor overcurrent
+E-2502,25-10,Yaw drive motor temperature high
+E-2503,25-10,Yaw speed below expected
+E-2504,25-20,Yaw brake pressure low
+E-2505,25-20,Yaw brake pad wear limit
+E-2506,25-20,Yaw brake did not release
+E-2507,25-30,Yaw position sensor error
+E-2508,25-30,Yaw bearing vibration or noise detected
+E-2509,25-30,Yaw gear ring lubrication fault
+E-2601,26-10,Hydraulic system pressure low
+E-2602,26-10,Hydraulic pump run time excessive
+E-2603,26-10,Hydraulic oil temperature high
+E-2604,26-20,Hydraulic accumulator pre-charge low
+E-2605,26-20,Hydraulic valve feedback mismatch
+E-2606,26-20,Hydraulic pressure drop rate high
+E-2607,26-30,Hydraulic oil level low
+E-2608,26-30,Hydraulic leak detected in nacelle
+E-2609,26-30,Hydraulic line pressure loss
+E-2701,27-10,Rotor blade mass imbalance detected
+E-2702,27-10,Rotor aerodynamic imbalance detected
+E-2703,27-10,Blade noise event reported
+E-2704,27-20,Lightning current event registered
+E-2705,27-20,Lightning down conductor open circuit
+E-2706,27-20,Lightning measurement card fault
+E-2707,27-30,Blade root bolt tension out of range
+E-2708,27-30,Hub access hatch open
+E-2709,27-30,Hub vibration high
+E-2801,28-10,Turbine controller watchdog triggered
+E-2802,28-10,Controller I/O module fault
+E-2803,28-10,Safety chain opened
+E-2804,28-20,SCADA communication lost
+E-2805,28-20,SCADA link quality degraded
+E-2806,28-20,SCADA time synchronisation lost
+E-2807,28-30,Wind speed signal implausible
+E-2808,28-30,Wind direction signal implausible
+E-2809,28-30,Ambient temperature sensor fault
+E-2901,29-10,Cooling circuit flow low
+E-2902,29-10,Cooling pump fault
+E-2903,29-10,Cooling circuit pressure low
+E-2904,29-20,Cooling fan fault
+E-2905,29-20,Heat exchanger outlet temperature high
+E-2906,29-20,Cooling fan vibration high
+E-2907,29-30,Coolant temperature high
+E-2908,29-30,Coolant filter differential pressure high
+E-2909,29-30,Coolant level low
+E-3101,31-10,Tower flange bolt tension out of range
+E-3102,31-10,Tower vibration high
+E-3103,31-10,Tower flange gap detected
+E-3104,31-20,Foundation settlement detected
+E-3105,31-20,Anchor bolt tension out of range
+E-3106,31-20,Foundation water ingress
+E-3107,31-30,Service lift fault
+E-3108,31-30,Cable loop twist limit reached
+E-3109,31-30,Tower lighting fault
+E-3201,32-10,Main circuit breaker tripped
+E-3202,32-10,Main breaker failed to close
+E-3203,32-10,Protection relay trip
+E-3204,32-20,Transformer temperature high
+E-3205,32-20,Transformer gas relay alarm
+E-3206,32-20,Transformer protection trip
+E-3207,32-30,UPS battery capacity low
+E-3208,32-30,Cabinet humidity high
+E-3209,32-30,Tower cable temperature high
+E-3301,33-10,CMS vibration sensor open circuit
+E-3302,33-10,CMS vibration alarm level
+E-3303,33-10,CMS sensor bias voltage out of range
+E-3304,33-20,Oil particle count above limit
+E-3305,33-20,Oil moisture above limit
+E-3306,33-20,Oil sensor fault
+E-3307,33-30,CMS data acquisition unit offline
+E-3308,33-30,CMS data gap detected
+E-3309,33-30,CMS tachometer signal lost

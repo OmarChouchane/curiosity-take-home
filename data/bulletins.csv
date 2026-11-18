@@ -1,0 +1,41 @@
+bulletin,title,section,issued,affected_models,parts_replaced,parts_introduced
+SB-21-001,high-speed pinion: revised inspection interval,CH 21-30,2022-04-26,B3-120|B3-130|B4-150|B6-160,GB-7252-E|GB-1360-G,GB-8212-E
+SB-21-002,planet wheel: revised inspection interval,CH 21-30,2021-01-17,B3-130|B4-150|B6-170,GB-1360-G|GB-7252-E,
+SB-21-003,Inspection and replacement of oil pump unit on B3 and B6 turbines,CH 21-10,2021-04-29,B3-120|B3-130|B6-160|B6-170,GB-3795-G,
+SB-22-001,carbon brush set - field modification on B3 and B4 turbines,CH 22-30,2022-10-25,B3-120|B4-150,GN-7016-A,
+SB-22-002,Inspection and replacement of drive-end generator bearing,CH 22-20,2021-03-04,B3-120|B4-150|B6-160|B6-170,GN-6075-B|GN-7051-D,GN-8242-B
+SB-22-003,stator cooling air baffle: revised inspection interval on B4 and B6 turbines,CH 22-10,2022-05-28,B4-150|B6-170,GN-7863-E,GN-8120-F
+SB-22-004,winding impregnation resin kit: revised inspection interval on the B6 family,CH 22-10,2021-08-18,B6-170,GN-6612-A,GN-2876-G
+SB-22-005,stator cooling air baffle: revised inspection interval,CH 22-10,2022-09-23,B3-130|B4-140|B4-150|B6-170,GN-7863-E,
+SB-22-006,Inspection and replacement of brush holder,CH 22-30,2021-12-09,B3-120|B3-130|B4-150|B6-160,GN-8906-E|GN-4485-A,
+SB-23-001,igbt thermal interface pad - field modification,CH 23-10,2021-06-04,B3-130|B4-140|B4-150|B6-170,CV-4912-F|CV-9135-B,
+SB-23-002,Inspection and replacement of fibre optic link module on B3 and B6 turbines,CH 23-40,2021-05-14,B3-120|B6-170,CV-5037-B,CV-7194-A
+SB-23-003,Inspection and replacement of brake chopper module,CH 23-20,2022-11-25,B3-130|B4-140|B6-170,CV-4739-E,CV-1200-D
+SB-23-004,Inspection and replacement of pre-charge contactor,CH 23-20,2022-07-10,B3-120|B4-140|B6-160|B6-170,CV-1123-B,CV-9578-H
+SB-23-005,Preventive exchange of igbt power module generator side,CH 23-10,2021-12-15,B3-120|B3-130|B4-150|B6-170,CV-2023-C,CV-4912-F
+SB-23-006,Inspection and replacement of igbt power module generator side on B3 and B4 turbines,CH 23-10,2021-09-28,B3-120|B3-130|B4-140|B4-150,CV-2023-C|CV-2864-D,
+SB-24-001,Retrofit of pitch angle encoder,CH 24-30,2021-04-25,B3-120|B3-130|B4-140|B6-160|B6-170,PT-5580-E,PT-7388-E
+SB-24-002,Retrofit of pitch bearing bolt set,CH 24-20,2022-10-30,B3-120|B4-150|B6-170,PT-7287-D|PT-7648-H,PT-1750-B
+SB-24-003,pitch bearing seal: revised inspection interval on B4 and B6 turbines,CH 24-20,2022-12-01,B4-150|B6-160,PT-7648-H|PT-1750-B,PT-2116-F
+SB-25-001,yaw brake pad set: revised inspection interval on the B4 family,CH 25-20,2021-06-14,B4-140|B4-150,YW-6267-H|YW-3674-B,
+SB-25-002,gear ring lubrication pinion: revised inspection interval,CH 25-30,2022-05-08,B3-130|B4-150|B6-170,YW-3536-G,
+SB-25-003,Retrofit of brake release valve on the B3 family,CH 25-20,2021-11-26,B3-120,YW-3588-C|YW-7460-A,YW-3674-B
+SB-26-001,Retrofit of high-pressure hose assembly on the B4 family,CH 26-30,2022-05-11,B4-140|B4-150,HY-8385-B,
+SB-26-002,Preventive exchange of hydraulic pump on B3 and B4 turbines,CH 26-10,2022-02-23,B3-120|B4-140|B4-150,HY-1724-H,HY-3398-G
+SB-26-003,Retrofit of system accumulator,CH 26-20,2021-06-03,B3-120|B3-130|B4-150|B6-170,HY-5423-B|HY-8804-H,
+SB-26-004,hydraulic oil filter element - field modification on B3 and B4 turbines,CH 26-10,2022-04-22,B3-120|B4-140,HY-8804-H,HY-7633-H
+SB-26-005,Inspection and replacement of hose fitting set,CH 26-30,2022-01-05,B3-120|B4-140|B6-170,HY-5515-G,HY-8385-B
+SB-26-006,hose fitting set: revised inspection interval,CH 26-30,2021-04-15,B3-130|B4-150|B6-160|B6-170,HY-5515-G|HY-5131-D,
+SB-27-001,Retrofit of lightning receptor tip on B4 and B6 turbines,CH 27-20,2022-12-24,B4-140|B4-150|B6-160,RB-2268-B|RB-9385-G,
+SB-27-002,Inspection and replacement of blade root t-bolt insert on B4 and B6 turbines,CH 27-30,2022-11-24,B4-140|B6-170,RB-1596-A,RB-6238-C
+SB-27-003,shear web repair kit: revised inspection interval on B3 and B4 turbines,CH 27-10,2022-09-14,B3-120|B4-140|B4-150,RB-2887-D|RB-5328-F,RB-4722-H
+SB-27-004,blade bearing cover: revised inspection interval on B3 and B4 turbines,CH 27-30,2021-04-23,B3-120|B3-130|B4-140,RB-6238-C,RB-1596-A
+SB-28-001,nacelle network switch: revised inspection interval,CH 28-20,2021-11-09,B3-120|B3-130|B4-150|B6-160,CT-8102-D,CT-3704-F
+SB-28-002,Retrofit of controller i/o module on B4 and B6 turbines,CH 28-10,2021-10-06,B4-140|B6-160,CT-2162-D,
+SB-28-003,Inspection and replacement of scada interface card on B4 and B6 turbines,CH 28-20,2021-04-16,B4-140|B6-160|B6-170,CT-9310-C,CT-5629-G
+SB-28-004,fibre optic patch cable: revised inspection interval on the B6 family,CH 28-20,2021-07-05,B6-170,CT-5629-G,
+SB-29-001,Preventive exchange of pump impeller on the B6 family,CH 29-10,2022-03-24,B6-160,CL-7153-C|CL-1997-G,CL-4549-H
+SB-32-001,ups battery module: revised inspection interval on B4 and B6 turbines,CH 32-30,2021-09-10,B4-140|B4-150|B6-160,EC-1354-A,EC-8902-D
+SB-33-001,Preventive exchange of oil particle counter,CH 33-20,2021-04-26,B3-120|B3-130|B4-150|B6-170,CM-9463-F,
+SB-33-002,Preventive exchange of cms power supply,CH 33-30,2021-06-20,B3-120|B4-150|B6-160|B6-170,CM-8654-C,
+SB-33-003,cms enclosure - field modification on B3 and B4 turbines,CH 33-30,2021-06-04,B3-130|B4-140|B4-150,CM-8512-E|CM-2065-C,

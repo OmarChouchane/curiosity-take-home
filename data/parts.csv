@@ -1,0 +1,301 @@
+part_number,description,manufacturer,section,applicable_models
+GB-4617-G,Oil filter element 10 micron,Mireille Sensorik,21-10,B3-120|B3-130|B4-140|B4-150
+GB-4847-E,Offline filter cartridge,Mireille Sensorik,21-10,B3-130|B4-150|B6-170
+GB-3795-G,Oil pump unit,Boreal Wind Systems,21-10,B3-120|B3-130|B4-150|B6-160|B6-170
+GB-8005-F,Oil pressure transmitter,Vantor Control Systems,21-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GB-9735-B,Oil cooler bypass valve,Halvard Bearings,21-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GB-4629-H,Oil heater element,Boreal Wind Systems,21-10,B3-120|B3-130|B4-140|B6-160|B6-170
+GB-8243-A,Oil level sensor,Orrin Cooling Technologies,21-10,B3-120|B4-150
+GB-8680-E,High-speed shaft bearing,Vantor Control Systems,21-20,B3-120|B3-130|B4-140|B4-150|B6-170
+GB-6176-C,Intermediate shaft bearing,Boreal Wind Systems,21-20,B3-120|B4-140
+GB-5087-C,Planet carrier bearing,Dunmore Electrical,21-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GB-6596-D,Planet wheel bearing,Nordlicht Antriebstechnik,21-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GB-8353-D,Bearing housing seal kit,Boreal Wind Systems,21-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GB-8928-F,HSS bearing temperature sensor,Tessaro Hydraulics,21-20,B3-120|B3-130|B4-140|B4-150|B6-170
+GB-8869-C,Bearing spacer sleeve,Kestrel Power Electronics,21-20,B3-120|B4-140|B4-150|B6-160|B6-170
+GB-1360-G,Planet wheel,Boreal Wind Systems,21-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GB-4423-C,Sun pinion,Kestrel Power Electronics,21-30,B3-120|B3-130|B4-140|B6-160|B6-170
+GB-8212-E,Ring gear,Orrin Cooling Technologies,21-30,B3-120|B3-130|B4-150|B6-160
+GB-1576-B,Intermediate pinion,Nordlicht Antriebstechnik,21-30,B3-130|B4-140|B4-150|B6-170
+GB-7252-E,High-speed pinion,Tessaro Hydraulics,21-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GB-6711-H,HSS output shaft,Vantor Control Systems,21-30,B3-120|B3-130|B4-150|B6-160|B6-170
+GB-7623-C,Gear stage inspection cover,Mireille Sensorik,21-30,B3-120|B3-130|B4-150|B6-160|B6-170
+GB-5485-A,Planet carrier,Mireille Sensorik,21-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GB-2333-A,Torque arm elastomer bushing,Dunmore Electrical,21-40,B3-120|B3-130|B4-150|B6-160|B6-170
+GB-7534-E,Torque arm pin,Boreal Wind Systems,21-40,B3-120|B3-130|B4-150|B6-160
+GB-9114-F,Gearbox mounting bracket,Vantor Control Systems,21-40,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GB-5115-C,Main shaft coupling,Orrin Cooling Technologies,21-40,B3-120|B3-130|B4-140|B4-150|B6-160
+GB-5733-D,Coupling disc pack,Kestrel Power Electronics,21-40,B3-120|B3-130|B4-140|B6-160|B6-170
+GB-2601-F,Coupling guard,Aurelian Composites,21-40,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GB-7170-C,Gearbox support damper,Dunmore Electrical,21-40,B3-120|B3-130|B4-140|B4-150|B6-160
+GB-9649-C,Shrink disc,Mireille Sensorik,21-40,B3-120|B4-140|B4-150|B6-160
+GN-4677-E,Stator winding temperature sensor PT100,Vantor Control Systems,22-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GN-8674-H,Stator insulation repair kit,Vantor Control Systems,22-10,B3-120|B4-140|B4-150|B6-160|B6-170
+GN-2876-G,Stator terminal box,Kestrel Power Electronics,22-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GN-7863-E,Stator cooling air baffle,Boreal Wind Systems,22-10,B3-130|B4-150|B6-160|B6-170
+GN-8120-F,Rotor winding,Dunmore Electrical,22-10,B4-140|B6-160
+GN-2116-D,Stator core lamination segment,Kestrel Power Electronics,22-10,B3-130|B4-140|B4-150|B6-160|B6-170
+GN-6612-A,Winding impregnation resin kit,Lindqvist Gear Works,22-10,B3-120|B6-160|B6-170
+GN-6075-B,Drive-end generator bearing,Orrin Cooling Technologies,22-20,B3-120|B3-130|B4-150|B6-160|B6-170
+GN-7051-D,Non-drive-end generator bearing,Nordlicht Antriebstechnik,22-20,B3-120|B4-140|B4-150|B6-160|B6-170
+GN-5146-G,Bearing insulation sleeve,Kestrel Power Electronics,22-20,B3-120|B4-140|B4-150|B6-160|B6-170
+GN-7796-F,Generator bearing grease cartridge,Nordlicht Antriebstechnik,22-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GN-8242-B,Automatic grease lubricator,Skarsgard Fasteners,22-20,B3-130|B4-140|B4-150|B6-170
+GN-7790-F,Shaft grounding brush,Skarsgard Fasteners,22-20,B3-120|B3-130|B4-150|B6-160|B6-170
+GN-8361-D,Generator bearing temperature sensor,Skarsgard Fasteners,22-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GN-1566-C,Slip ring unit,Skarsgard Fasteners,22-30,B3-120|B3-130|B6-160|B6-170
+GN-7016-A,Carbon brush set,Kestrel Power Electronics,22-30,B3-120|B3-130|B4-150
+GN-8906-E,Brush holder,Dunmore Electrical,22-30,B3-120|B3-130|B4-140|B4-150|B6-160
+GN-3289-H,Brush wear sensor,Aurelian Composites,22-30,B3-120|B4-140|B4-150|B6-160|B6-170
+GN-4485-A,Slip ring cover,Kestrel Power Electronics,22-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GN-5604-E,Slip ring dust extraction filter,Kestrel Power Electronics,22-30,B3-120|B3-130|B4-140|B4-150|B6-170
+GN-1710-A,Brush spring,Halvard Bearings,22-30,B3-120|B3-130|B4-150|B6-160
+GN-1864-B,Slip ring insulation ring,Mireille Sensorik,22-30,B3-120|B3-130|B4-140|B4-150|B6-170
+GN-3662-B,Generator speed encoder,Vantor Control Systems,22-40,B3-130|B4-140|B4-150|B6-160
+GN-2734-H,Encoder coupling,Boreal Wind Systems,22-40,B4-140|B4-150|B6-160|B6-170
+GN-9062-F,Encoder cable,Vantor Control Systems,22-40,B3-120|B4-140|B4-150|B6-160
+GN-6131-A,Generator vibration sensor,Lindqvist Gear Works,22-40,B3-120|B3-130|B4-140
+GN-9947-C,Air gap sensor,Skarsgard Fasteners,22-40,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+GN-3494-B,Generator current transformer,Lindqvist Gear Works,22-40,B3-120|B4-140|B6-160|B6-170
+GN-1753-H,Overspeed relay,Aurelian Composites,22-40,B3-120|B3-130|B4-140|B4-150|B6-170
+GN-5157-F,Encoder mounting flange,Vantor Control Systems,22-40,B3-130|B4-140|B4-150|B6-170
+CV-2023-C,IGBT power module generator side,Dunmore Electrical,23-10,B3-130|B4-140|B4-150|B6-160|B6-170
+CV-3556-A,IGBT power module grid side,Mireille Sensorik,23-10,B3-120|B3-130|B4-140|B4-150|B6-170
+CV-2864-D,Gate driver board,Kestrel Power Electronics,23-10,B3-130|B4-140|B4-150|B6-160|B6-170
+CV-3042-D,Power module heat sink,Orrin Cooling Technologies,23-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CV-4912-F,IGBT thermal interface pad,Skarsgard Fasteners,23-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CV-2382-D,Snubber capacitor,Kestrel Power Electronics,23-10,B4-140|B6-160
+CV-7315-D,Module bus bar,Orrin Cooling Technologies,23-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CV-9135-B,DC link capacitor bank,Mireille Sensorik,23-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CV-2447-A,DC link bus bar,Lindqvist Gear Works,23-20,B3-120|B3-130|B4-140|B4-150|B6-160
+CV-1232-G,Pre-charge resistor,Tessaro Hydraulics,23-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CV-1123-B,Pre-charge contactor,Skarsgard Fasteners,23-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CV-9578-H,DC link voltage sensor,Lindqvist Gear Works,23-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CV-4739-E,Brake chopper module,Skarsgard Fasteners,23-20,B4-140|B4-150|B6-170
+CV-1200-D,Brake chopper resistor,Dunmore Electrical,23-20,B3-120|B4-140|B4-150|B6-160|B6-170
+CV-6865-H,Line filter inductor,Aurelian Composites,23-30,B3-130|B4-150|B6-160
+CV-2629-F,Line filter capacitor,Kestrel Power Electronics,23-30,B3-120|B4-140|B4-150|B6-160|B6-170
+CV-1344-F,Grid contactor,Kestrel Power Electronics,23-30,B3-120|B4-140|B4-150|B6-160|B6-170
+CV-1593-B,Converter main breaker,Dunmore Electrical,23-30,B3-120|B3-130|B4-150|B6-160|B6-170
+CV-7461-F,dv/dt filter,Vantor Control Systems,23-30,B3-120|B4-150|B6-160|B6-170
+CV-1067-A,Grid voltage measurement board,Dunmore Electrical,23-30,B3-130|B4-140|B4-150|B6-160|B6-170
+CV-3886-A,Breaker trip coil,Kestrel Power Electronics,23-30,B4-140|B4-150|B6-160|B6-170
+CV-7386-B,Filter cooling fan,Orrin Cooling Technologies,23-30,B3-120|B4-140|B4-150|B6-160|B6-170
+CV-6408-A,Converter control board,Boreal Wind Systems,23-40,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CV-5037-B,Fibre optic link module,Boreal Wind Systems,23-40,B3-120|B4-140|B4-150|B6-160|B6-170
+CV-5817-G,Converter I/O board,Skarsgard Fasteners,23-40,B4-150|B6-170
+CV-1760-A,Converter firmware package,Halvard Bearings,23-40,B3-130|B6-160
+CV-7650-D,Current measurement board,Aurelian Composites,23-40,B3-120|B3-130|B4-150
+CV-6066-F,Control power supply 24V,Mireille Sensorik,23-40,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CV-7194-A,Converter HMI panel,Kestrel Power Electronics,23-40,B3-130|B6-160|B6-170
+CV-8801-C,Converter interface board,Aurelian Composites,23-40,B3-120|B3-130|B4-140|B4-150
+PT-6822-C,Pitch cylinder,Mireille Sensorik,24-10,B3-120|B3-130|B4-140|B6-160|B6-170
+PT-8836-A,Pitch proportional valve,Boreal Wind Systems,24-10,B3-120|B3-130|B4-140|B4-150|B6-160
+PT-1475-H,Pitch valve block,Tessaro Hydraulics,24-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+PT-9439-A,Cylinder rod seal kit,Tessaro Hydraulics,24-10,B3-120|B3-130|B4-140|B6-160|B6-170
+PT-8808-G,Pitch cylinder position sensor,Mireille Sensorik,24-10,B3-120|B3-130|B4-140
+PT-2078-F,Pitch rotary union,Aurelian Composites,24-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+PT-8712-G,Pitch pressure transmitter,Mireille Sensorik,24-10,B3-130|B6-160|B6-170
+PT-1750-B,Blade pitch bearing,Tessaro Hydraulics,24-20,B3-120|B3-130|B4-150|B6-160|B6-170
+PT-7648-H,Pitch bearing seal,Tessaro Hydraulics,24-20,B3-120|B4-140|B4-150|B6-160|B6-170
+PT-7287-D,Pitch bearing bolt set,Nordlicht Antriebstechnik,24-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+PT-2116-F,Pitch gear ring segment,Boreal Wind Systems,24-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+PT-2500-E,Pitch bearing grease,Halvard Bearings,24-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+PT-7901-D,Bearing grease collector,Halvard Bearings,24-20,B3-120|B3-130|B4-150|B6-160|B6-170
+PT-6287-F,Pitch bearing lubrication pinion,Lindqvist Gear Works,24-20,B4-140|B4-150|B6-160|B6-170
+PT-5096-A,Pitch controller unit,Tessaro Hydraulics,24-30,B3-120|B3-130|B4-150|B6-160|B6-170
+PT-5580-E,Pitch angle encoder,Kestrel Power Electronics,24-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+PT-9550-G,Pitch limit switch,Kestrel Power Electronics,24-30,B3-130|B4-140|B4-150|B6-170
+PT-5403-B,Hub cabinet I/O module,Tessaro Hydraulics,24-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+PT-7388-E,Pitch slip ring,Aurelian Composites,24-30,B3-120|B4-140|B4-150|B6-160|B6-170
+PT-9100-H,Pitch control cable harness,Dunmore Electrical,24-30,B3-120|B4-140|B6-170
+PT-5467-E,Pitch motor drive,Dunmore Electrical,24-30,B3-120|B3-130|B6-160|B6-170
+PT-4819-F,Redundant pitch angle sensor,Vantor Control Systems,24-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+PT-6060-E,Pitch accumulator,Nordlicht Antriebstechnik,24-40,B3-120|B3-130|B4-140|B6-170
+PT-2284-A,Accumulator bladder,Vantor Control Systems,24-40,B4-140|B6-160|B6-170
+PT-8526-D,Accumulator charging valve,Lindqvist Gear Works,24-40,B3-120|B3-130|B4-140|B6-170
+PT-5154-H,Pitch backup battery pack,Boreal Wind Systems,24-40,B3-120|B3-130|B4-140|B4-150|B6-160
+PT-2400-D,Battery charger module,Halvard Bearings,24-40,B4-150|B6-160
+PT-3684-F,Ultracapacitor module,Lindqvist Gear Works,24-40,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+PT-2855-F,Backup power monitoring board,Halvard Bearings,24-40,B3-130|B4-140|B4-150|B6-170
+PT-4738-D,Accumulator pressure switch,Aurelian Composites,24-40,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+YW-6638-A,Yaw gear motor,Tessaro Hydraulics,25-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+YW-2238-E,Yaw drive planetary gearbox,Dunmore Electrical,25-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+YW-4987-F,Yaw drive pinion,Orrin Cooling Technologies,25-10,B3-120|B6-170
+YW-8455-D,Yaw motor brake,Orrin Cooling Technologies,25-10,B3-120|B3-130|B4-150|B6-160|B6-170
+YW-9858-D,Yaw drive mounting bolt set,Orrin Cooling Technologies,25-10,B3-120|B3-130|B4-140|B6-170
+YW-5083-B,Yaw motor encoder,Boreal Wind Systems,25-10,B4-140|B6-160|B6-170
+YW-4728-F,Yaw drive frequency converter,Boreal Wind Systems,25-10,B3-130|B4-140|B6-170
+YW-8154-G,Yaw drive oil seal,Orrin Cooling Technologies,25-10,B3-120|B3-130|B4-140|B4-150|B6-170
+YW-1965-D,Yaw brake caliper,Nordlicht Antriebstechnik,25-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+YW-6267-H,Yaw brake pad set,Halvard Bearings,25-20,B3-120|B3-130|B4-140|B4-150|B6-170
+YW-7460-A,Yaw brake disc,Orrin Cooling Technologies,25-20,B3-120|B3-130|B4-140|B4-150|B6-170
+YW-3438-H,Yaw brake hydraulic valve,Nordlicht Antriebstechnik,25-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+YW-3674-B,Brake piston seal kit,Skarsgard Fasteners,25-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+YW-8641-H,Yaw brake pressure sensor,Mireille Sensorik,25-20,B3-120|B3-130|B6-170
+YW-7493-D,Brake wear indicator,Boreal Wind Systems,25-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+YW-3588-C,Brake release valve,Halvard Bearings,25-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+YW-6271-G,Yaw bearing,Boreal Wind Systems,25-30,B3-120|B4-140|B6-170
+YW-5712-H,Yaw gear ring,Halvard Bearings,25-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+YW-9362-E,Yaw bearing seal,Skarsgard Fasteners,25-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+YW-8573-D,Yaw bearing grease,Kestrel Power Electronics,25-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+YW-3536-G,Gear ring lubrication pinion,Orrin Cooling Technologies,25-30,B3-120|B3-130|B4-150|B6-170
+YW-2116-C,Yaw position sensor,Aurelian Composites,25-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+YW-4627-H,Yaw bearing bolt set,Mireille Sensorik,25-30,B3-120|B3-130|B4-150
+HY-1724-H,Hydraulic pump,Halvard Bearings,26-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+HY-7633-H,HPU electric motor,Kestrel Power Electronics,26-10,B4-150|B6-160
+HY-8756-G,Pump coupling,Halvard Bearings,26-10,B3-120|B3-130|B4-140|B4-150|B6-170
+HY-8804-H,Hydraulic oil filter element,Lindqvist Gear Works,26-10,B3-120|B3-130|B4-140|B4-150|B6-170
+HY-9371-C,Return line filter,Tessaro Hydraulics,26-10,B3-120|B3-130|B4-140|B6-160|B6-170
+HY-3398-G,HPU pressure switch,Dunmore Electrical,26-10,B3-120|B4-140|B4-150|B6-160
+HY-2487-H,Oil tank breather,Boreal Wind Systems,26-10,B3-120|B3-130|B4-140|B4-150|B6-170
+HY-1690-E,Hydraulic oil ISO VG 32,Orrin Cooling Technologies,26-10,B3-120|B3-130|B6-170
+HY-5423-B,System accumulator,Halvard Bearings,26-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+HY-1727-A,Accumulator nitrogen charging kit,Lindqvist Gear Works,26-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+HY-3961-F,Pressure relief valve,Nordlicht Antriebstechnik,26-20,B3-130|B6-170
+HY-1407-A,Directional control valve,Tessaro Hydraulics,26-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+HY-1750-H,Check valve,Skarsgard Fasteners,26-20,B3-120|B6-170
+HY-3573-C,Solenoid coil,Tessaro Hydraulics,26-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+HY-7728-B,Pressure reducing valve,Kestrel Power Electronics,26-20,B3-120|B3-130|B4-150
+HY-3554-F,Valve manifold block,Vantor Control Systems,26-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+HY-8385-B,High-pressure hose assembly,Nordlicht Antriebstechnik,26-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+HY-5515-G,Hose fitting set,Mireille Sensorik,26-30,B4-140|B4-150|B6-160|B6-170
+HY-1384-A,Rotating hose joint,Nordlicht Antriebstechnik,26-30,B3-120|B3-130|B4-150|B6-160|B6-170
+HY-8646-F,Hydraulic quick coupling,Boreal Wind Systems,26-30,B3-130|B6-160
+HY-5131-D,Hose protection sleeve,Mireille Sensorik,26-30,B3-120|B4-140
+HY-8912-D,Tube clamp set,Halvard Bearings,26-30,B3-120|B6-170
+HY-9781-H,O-ring kit,Nordlicht Antriebstechnik,26-30,B3-120|B4-140|B4-150|B6-160|B6-170
+RB-1685-B,Leading edge protection tape,Tessaro Hydraulics,27-10,B4-140|B6-170
+RB-5328-F,Blade repair resin kit,Tessaro Hydraulics,27-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+RB-9385-G,Trailing edge bonding paste,Boreal Wind Systems,27-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+RB-4948-A,Blade drain hole plug,Skarsgard Fasteners,27-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+RB-4722-H,Vortex generator set,Lindqvist Gear Works,27-10,B3-120|B3-130|B6-160
+RB-6392-E,Blade tip cap,Boreal Wind Systems,27-10,B3-120|B4-150|B6-170
+RB-2887-D,Shear web repair kit,Halvard Bearings,27-10,B3-120|B4-140|B4-150|B6-160|B6-170
+RB-5825-G,Blade surface coating,Skarsgard Fasteners,27-10,B3-120|B3-130
+RB-2268-B,Lightning receptor tip,Lindqvist Gear Works,27-20,B3-120|B4-140|B4-150|B6-160|B6-170
+RB-7814-D,Lightning receptor side,Vantor Control Systems,27-20,B3-130|B4-140|B6-160|B6-170
+RB-1630-C,Down conductor cable,Mireille Sensorik,27-20,B3-120|B4-140|B4-150
+RB-7648-D,Blade root lightning terminal,Vantor Control Systems,27-20,B3-130|B4-140|B4-150|B6-160
+RB-3632-G,Lightning current measurement card,Lindqvist Gear Works,27-20,B3-120|B3-130|B4-140|B4-150|B6-170
+RB-8333-F,Spark gap,Kestrel Power Electronics,27-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+RB-7840-F,Hub carbon brush,Nordlicht Antriebstechnik,27-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+RB-5065-A,Receptor bonding kit,Kestrel Power Electronics,27-20,B3-120|B4-140|B4-150|B6-160|B6-170
+RB-9464-E,Blade root bolt,Skarsgard Fasteners,27-30,B3-120|B4-150|B6-160|B6-170
+RB-6022-A,Blade root nut,Nordlicht Antriebstechnik,27-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+RB-7905-C,Hub cover panel,Dunmore Electrical,27-30,B3-120|B3-130|B4-150|B6-160|B6-170
+RB-5313-D,Hub access hatch,Kestrel Power Electronics,27-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+RB-1596-A,Blade root T-bolt insert,Kestrel Power Electronics,27-30,B3-130|B4-140
+RB-5554-A,Hub bolt tension washer,Orrin Cooling Technologies,27-30,B3-120|B3-130|B4-150|B6-160|B6-170
+RB-6238-C,Blade bearing cover,Boreal Wind Systems,27-30,B3-130|B4-140|B4-150|B6-160|B6-170
+CT-8849-E,Main controller CPU module,Halvard Bearings,28-10,B3-120|B4-140|B4-150|B6-160|B6-170
+CT-2162-D,Controller I/O module,Halvard Bearings,28-10,B4-140|B6-160|B6-170
+CT-5997-B,Controller power supply,Dunmore Electrical,28-10,B3-130|B4-140|B4-150|B6-160|B6-170
+CT-5607-F,Controller backplane,Mireille Sensorik,28-10,B3-120|B3-130|B4-140|B6-160|B6-170
+CT-9662-D,Safety chain relay,Dunmore Electrical,28-10,B3-120|B4-140|B4-150|B6-170
+CT-8663-F,Watchdog relay,Boreal Wind Systems,28-10,B3-120|B6-170
+CT-3389-C,Controller firmware package,Boreal Wind Systems,28-10,B3-120|B4-140|B4-150
+CT-7011-D,Controller backup battery,Halvard Bearings,28-10,B3-120|B3-130|B4-150|B6-160
+CT-8102-D,Nacelle network switch,Mireille Sensorik,28-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CT-5978-E,Tower base fibre converter,Kestrel Power Electronics,28-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CT-2712-D,SCADA gateway,Halvard Bearings,28-20,B3-130|B6-160
+CT-5629-G,Fibre optic patch cable,Lindqvist Gear Works,28-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CT-1556-D,Industrial router,Lindqvist Gear Works,28-20,B3-120|B4-140|B4-150|B6-160|B6-170
+CT-3704-F,Ethernet surge protector,Nordlicht Antriebstechnik,28-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CT-2388-E,Communication cabinet fan,Nordlicht Antriebstechnik,28-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CT-9310-C,SCADA interface card,Nordlicht Antriebstechnik,28-20,B3-130|B4-140|B4-150|B6-160|B6-170
+CT-5783-C,Ultrasonic anemometer,Dunmore Electrical,28-30,B3-120|B4-140|B4-150|B6-170
+CT-6333-C,Cup anemometer,Vantor Control Systems,28-30,B3-120|B3-130|B4-150|B6-170
+CT-2980-H,Wind vane,Aurelian Composites,28-30,B3-120|B4-140|B6-160|B6-170
+CT-3108-G,Anemometer heater,Vantor Control Systems,28-30,B3-120|B3-130|B4-140|B4-150|B6-170
+CT-1810-E,Sensor mast bracket,Halvard Bearings,28-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CT-5850-H,Ambient temperature sensor,Lindqvist Gear Works,28-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CT-7806-A,Nacelle position sensor,Vantor Control Systems,28-30,B3-120|B3-130|B6-160|B6-170
+CL-4307-D,Coolant circulation pump,Vantor Control Systems,29-10,B3-120|B3-130|B4-140|B4-150|B6-160
+CL-7284-C,Pump mechanical seal,Orrin Cooling Technologies,29-10,B3-120|B4-140|B4-150|B6-160|B6-170
+CL-7153-C,Pump impeller,Boreal Wind Systems,29-10,B3-120|B4-140|B4-150|B6-160
+CL-1997-G,Coolant flow switch,Kestrel Power Electronics,29-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CL-2267-C,Expansion vessel,Aurelian Composites,29-10,B3-120|B4-140|B4-150|B6-160
+CL-4549-H,Circuit shut-off valve,Halvard Bearings,29-10,B4-140|B4-150|B6-160
+CL-1953-C,Pump motor,Halvard Bearings,29-10,B4-150|B6-160
+CL-3861-E,Nacelle roof heat exchanger,Mireille Sensorik,29-20,B3-120|B3-130|B4-140|B6-160|B6-170
+CL-5930-C,Heat exchanger fan,Skarsgard Fasteners,29-20,B3-120|B3-130|B4-140|B4-150
+CL-7720-F,Fan motor,Lindqvist Gear Works,29-20,B3-120|B4-140|B4-150
+CL-1638-D,Fan speed controller,Dunmore Electrical,29-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CL-6888-E,Air-to-liquid radiator,Tessaro Hydraulics,29-20,B4-150|B6-160
+CL-7637-F,Converter cooler plate,Tessaro Hydraulics,29-20,B3-120|B3-130|B4-150|B6-160|B6-170
+CL-2609-B,Fan vibration damper,Orrin Cooling Technologies,29-20,B4-150|B6-170
+CL-9223-A,Heat exchanger louvre,Aurelian Composites,29-20,B3-130|B4-150|B6-160
+CL-7400-A,Coolant glycol mixture,Boreal Wind Systems,29-30,B4-140|B4-150|B6-160|B6-170
+CL-2834-B,Coolant filter element,Lindqvist Gear Works,29-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CL-5198-G,Coolant strainer,Halvard Bearings,29-30,B3-130|B4-140|B6-160|B6-170
+CL-9914-H,Coolant temperature sensor,Dunmore Electrical,29-30,B3-130|B4-140|B4-150
+CL-3140-D,Coolant pressure sensor,Vantor Control Systems,29-30,B3-130|B4-140|B4-150|B6-160|B6-170
+CL-1380-A,Deaerator,Dunmore Electrical,29-30,B3-120|B3-130|B4-140|B6-160
+CL-4868-G,Coolant inhibitor additive,Vantor Control Systems,29-30,B3-120|B4-140
+TW-8341-H,Tower flange bolt M48,Halvard Bearings,31-10,B3-120|B3-130|B4-140|B4-150|B6-160
+TW-3204-C,Tower flange nut,Skarsgard Fasteners,31-10,B3-120|B3-130|B4-150|B6-160|B6-170
+TW-8596-H,Flange washer,Mireille Sensorik,31-10,B3-130|B4-140|B4-150|B6-160|B6-170
+TW-6205-G,Flange sealing compound,Mireille Sensorik,31-10,B3-120|B4-150|B6-170
+TW-1218-D,Bolt tension marker,Skarsgard Fasteners,31-10,B3-120|B3-130|B4-140|B4-150
+TW-3039-B,Flange gasket,Dunmore Electrical,31-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+TW-1630-C,Bolt tensioning tool adapter,Aurelian Composites,31-10,B3-130|B4-140
+TW-1029-A,Anchor cage bolt,Boreal Wind Systems,31-20,B3-120|B3-130|B4-150|B6-160|B6-170
+TW-4851-E,Anchor bolt nut,Dunmore Electrical,31-20,B3-120|B3-130|B4-140|B6-160
+TW-6678-A,Foundation grout,Lindqvist Gear Works,31-20,B3-120|B4-140|B6-160
+TW-5332-F,Foundation settlement sensor,Nordlicht Antriebstechnik,31-20,B3-120|B4-140|B4-150|B6-160|B6-170
+TW-1690-F,Grout repair kit,Halvard Bearings,31-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+TW-2631-E,Anchor bolt cap,Lindqvist Gear Works,31-20,B3-130|B4-140|B6-160
+TW-3212-E,Foundation drainage pipe,Kestrel Power Electronics,31-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+TW-6322-H,Crack injection resin,Vantor Control Systems,31-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+TW-6874-C,Service lift,Aurelian Composites,31-30,B3-130|B4-140|B4-150|B6-160|B6-170
+TW-6706-A,Lift traction rope,Lindqvist Gear Works,31-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+TW-3482-A,Lift safety brake,Aurelian Composites,31-30,B3-120|B3-130|B4-150|B6-160|B6-170
+TW-3903-A,Ladder fall arrest rail,Vantor Control Systems,31-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+TW-3354-G,Tower cable saddle,Aurelian Composites,31-30,B3-120|B3-130|B4-150|B6-160|B6-170
+TW-3381-G,Cable loop twist sensor,Tessaro Hydraulics,31-30,B3-120|B3-130|B4-140|B4-150|B6-160
+TW-4855-G,Tower lighting unit,Lindqvist Gear Works,31-30,B3-120|B4-140|B4-150|B6-160|B6-170
+EC-6168-G,Main circuit breaker,Vantor Control Systems,32-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+EC-2517-D,Breaker shunt trip,Tessaro Hydraulics,32-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+EC-8340-H,Breaker auxiliary contact,Skarsgard Fasteners,32-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+EC-9755-D,Medium-voltage switchgear panel,Kestrel Power Electronics,32-10,B3-120|B3-130|B4-140|B4-150|B6-160
+EC-3365-E,Breaker charging motor,Orrin Cooling Technologies,32-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+EC-7710-D,Protection relay,Kestrel Power Electronics,32-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+EC-5855-H,Earthing switch,Vantor Control Systems,32-10,B3-120|B3-130|B4-140|B4-150|B6-170
+EC-9413-H,Nacelle transformer,Vantor Control Systems,32-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+EC-5646-G,Transformer winding temperature sensor,Lindqvist Gear Works,32-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+EC-1798-G,Transformer cooling fan,Nordlicht Antriebstechnik,32-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+EC-5613-E,Transformer bushing,Aurelian Composites,32-20,B3-120|B3-130|B4-140|B4-150|B6-170
+EC-9840-D,Transformer tap changer,Skarsgard Fasteners,32-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+EC-6366-F,Transformer oil,Nordlicht Antriebstechnik,32-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+EC-7408-H,Transformer gas relay,Mireille Sensorik,32-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+EC-9496-A,Transformer protection relay,Vantor Control Systems,32-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+EC-1050-D,Tower power cable,Kestrel Power Electronics,32-30,B6-160|B6-170
+EC-3066-F,Cable termination kit,Vantor Control Systems,32-30,B3-120|B4-140|B6-160|B6-170
+EC-6130-H,Terminal block set,Mireille Sensorik,32-30,B4-140|B6-170
+EC-8902-D,UPS unit,Aurelian Composites,32-30,B3-120|B3-130|B4-140|B4-150|B6-160
+EC-1354-A,UPS battery module,Kestrel Power Electronics,32-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+EC-9355-H,Cabinet heater,Skarsgard Fasteners,32-30,B3-120|B6-160
+EC-6204-F,Cabinet humidity sensor,Boreal Wind Systems,32-30,B3-120|B3-130|B4-140|B6-170
+CM-5177-F,Gearbox accelerometer,Nordlicht Antriebstechnik,33-10,B3-120|B3-130|B4-140|B6-160|B6-170
+CM-8207-A,Generator accelerometer,Nordlicht Antriebstechnik,33-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CM-4628-B,Main bearing accelerometer,Skarsgard Fasteners,33-10,B3-120|B3-130|B4-150|B6-160|B6-170
+CM-8848-G,Accelerometer cable,Orrin Cooling Technologies,33-10,B3-120|B4-140|B6-160
+CM-2243-F,Sensor mounting stud,Vantor Control Systems,33-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CM-9593-B,Tower accelerometer,Boreal Wind Systems,33-10,B3-120|B4-140|B4-150|B6-160|B6-170
+CM-3373-E,Accelerometer junction box,Aurelian Composites,33-10,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CM-9463-F,Oil particle counter,Kestrel Power Electronics,33-20,B3-120|B3-130|B4-150|B6-160|B6-170
+CM-1916-F,Oil moisture sensor,Halvard Bearings,33-20,B3-130|B4-140
+CM-1247-E,Oil quality sensor,Tessaro Hydraulics,33-20,B3-120|B4-140|B4-150
+CM-8884-G,Particle counter flow cell,Kestrel Power Electronics,33-20,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CM-4061-H,Sensor sample line,Vantor Control Systems,33-20,B3-120|B3-130|B4-140|B4-150|B6-170
+CM-9674-H,Particle counter pump,Halvard Bearings,33-20,B3-120|B3-130|B4-140|B4-150
+CM-2857-G,Oil sensor calibration kit,Vantor Control Systems,33-20,B3-120|B3-130|B4-140
+CM-2961-E,Oil sensor data cable,Dunmore Electrical,33-20,B3-120|B3-130|B4-150|B6-160|B6-170
+CM-8170-B,CMS data acquisition unit,Mireille Sensorik,33-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CM-9170-F,CMS signal conditioning module,Boreal Wind Systems,33-30,B3-120|B3-130|B4-150|B6-170
+CM-8654-C,CMS power supply,Boreal Wind Systems,33-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CM-1032-A,CMS communication module,Aurelian Composites,33-30,B3-120|B3-130|B4-140|B4-150|B6-160|B6-170
+CM-7723-H,CMS tachometer input module,Skarsgard Fasteners,33-30,B3-120|B3-130|B4-150|B6-170
+CM-2065-C,CMS firmware package,Aurelian Composites,33-30,B3-130|B6-170
+CM-8512-E,CMS enclosure,Vantor Control Systems,33-30,B3-120|B3-130|B4-150|B6-160|B6-170

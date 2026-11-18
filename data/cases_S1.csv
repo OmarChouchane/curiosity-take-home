@@ -1,0 +1,553 @@
+case_id,turbine,opened,closed,status,priority,section,title,fault_codes,bulletin
+CS-2023-00001,BW32,2023-01-01,2023-02-05,Resolved,P3,28-20,BW32 reports E-2805; the SCADA connection to the turbine drops several times,E-2805,
+CS-2023-00002,BW53,2023-01-04,,Pending customer,P3,22-20,BW53 stopped on E-2204; the non-drive-end generator bearing is noisy,E-2204;E-2205,
+CS-2023-00003,BW46,2023-01-04,2023-02-25,Resolved,P4,21-40,BW46 will not start in the morning: E-2103 during the lubrication pre-run,e-2103,
+CS-2023-00004,BW8,2023-01-04,,Pending customer,P3,23-20,BW8 trips on E-2302 during grid voltage dips,E-2302;E-2306,
+CS-2023-00005,BW19,2023-01-05,2023-02-20,Resolved,P3,24-30,We have E-2403 on BW19. The pitch encoder of blade A disagrees,E-2403;E-2407,SB-24-001
+CS-2023-00006,BW615,2023-01-05,2023-01-21,Closed,P3,28-10,On BW615 the controller shows E-2801 intermittently,E-2801;E-2803,
+CS-2023-00007,BW47,2023-01-05,,Pending customer,P3,21-10,BW47 tripped twice today with E-2110. The SCADA trend shows the gearbox oil,E-2110,
+CS-2023-00008,BW111,2023-01-08,,Pending customer,P4,21-20,We see a growing vibration on the planetary stage of BW111 (E-2108),E-2108,
+CS-2023-00009,BW29,2023-01-09,2023-01-12,Closed,P2,21-10,BW29 will not start in the morning: E-2101 during the lubrication pre-run,E-2101; E-2103,
+CS-2023-00010,BW87,2023-01-09,,Open,P1,29-20,Turbine BW87 derated with E-2906: heat exchanger outlet temperature high,E-2906,
+CS-2023-00011,BW119,2023-01-11,,Open,P2,25-20,BW119 reports E-2505; the yaw brake pressure drops when the brakes are applied,E-2505,
+CS-2023-00012,BW21,2023-01-11,,Pending customer,P3,21-30,BW21: gear mesh vibration warning (E-2107) on the planetary stage,E-2107;E-2108,SB-21-001
+CS-2023-00013,BW89,2023-01-12,2023-03-07,Resolved,P4,27-20,Turbine BW89 stopped with E-2705: lightning current event,E-2705,
+CS-2023-00014,BW115,2023-01-12,2023-01-16,Closed,P4,28-20,Turbine BW115 lost SCADA communication with E-2806,E-2806,SB-28-001
+CS-2023-00015,BW15,2023-01-12,2023-01-14,Resolved,P3,23-20,On BW15 the converter reports E-2306 intermittently,E-2306,
+CS-2023-00016,BW21,2023-01-13,2023-01-16,Resolved,P4,22-10,BW21 tripped on E-2202. Stator temperatures are high on all phases,E-2202,SB-22-003
+CS-2023-00017,BW12,2023-01-13,,Open,P2,21-20,We have a E-2104 alarm on BW12: gearbox HSS bearing temperature reached 95 °C,E-2104,
+CS-2023-00018,BW113,2023-01-14,2023-02-13,Resolved,P2,21-20,Gearbox vibration alarm E-2103 on BW113; the temperature of the upwind bearing,E-2103,
+CS-2023-00019,BW93,2023-01-14,2023-02-19,Resolved,P3,21-30,BW93: high-speed stage vibration alarm (E-2107),E-2107;E-2108,SB-21-001
+CS-2023-00020,BW28,2023-01-14,2023-01-26,Closed,P3,28-10,We have E-2805 on BW28. The main controller watchdog triggers at every power,E-2805,SB-28-002
+CS-2023-00021,BW76,2023-01-16,,Open,P3,22-10,We get E-2202 alarms on BW76. Stator phase W temperature is 128 °C while U and V,E-2202,SB-22-003
+CS-2023-00022,BW79,2023-01-16,,Open,P2,21-10,Turbine BW79 is reporting E-2101 and the oil heater seems to run constantly,E-2101;E-2103,
+CS-2023-00023,BW37,2023-01-16,2023-01-25,Closed,P3,21-20,BW37 stopped on E-2103. The gearbox vibration on the rotor side is above,E-2103,
+CS-2023-00024,BW81,2023-01-18,2023-03-04,Resolved,P3,24-30,Turbine BW81 tripped with E-2402: pitch communication lost,e-2402;e-2408,SB-24-001
+CS-2023-00025,BW23,2023-01-18,2023-02-22,Closed,P3,21-10,BW23 will not start in the morning: E-2101 during the lubrication pre-run,E-2101;E-2103,
+CS-2023-00026,BW93,2023-01-18,2023-02-14,Closed,P3,23-30,BW93 tripped on E-2302; the converter reports a gate driver fault,E-2302,
+CS-2023-00027,BW83,2023-01-19,,Pending customer,P1,22-20,BW83 stopped on E-2204; the non-drive-end generator bearing is noisy,E-2204;E-2205,
+CS-2023-00028,BW58,2023-01-19,,Pending customer,P3,22-20,BW58 has a E-2204 alarm; the drive-end generator bearing temperature reached 98,E-2204,SB-22-002
+CS-2023-00029,bw30,2023-01-19,,Pending customer,P3,21-20,BW30 reports E-2110; the gearbox moves visibly on the torque arms during gusts,E-2110;E-2111,
+CS-2023-00030,bw77,2023-01-19,2023-02-01,Resolved,P4,24-10,Turbine BW77 tripped with E-2403: pitch position deviation on blade C,E-2403,
+CS-2023-00031,BW67,2023-01-19,,Pending customer,P4,22-10,Turbine BW67 tripped with E-2201. The stator temperature of one phase jumps,E-2201;E-2204,
+CS-2023-00032,BW94,2023-01-20,,Pending customer,P2,23-40,On BW94 the converter stops with E-2311. After a reset it runs for a few hours,E-2311,SB-23-002
+CS-2023-00033,BW37,2023-01-21,2023-02-02,Closed,P3,25-10,On BW37 the yaw system stops with E-2502,E-2502,
+CS-2023-00034,BW22,2023-01-22,2023-02-11,Closed,P2,23-30,On BW22 the grid contactor does not close at the first attempt (E-2307),E-2307;E-2309,
+CS-2023-00035,BW29,2023-01-23,,Open,P3,25-20,We have E-2504 on BW29. The yaw brake does not release properly on one caliper,E-2504;E-2505,
+CS-2023-00036,BW75,2023-01-23,2023-02-10,Closed,P2,23-30,On BW75 the converter stops randomly with E-2301. Sometimes it resets,E-2301;E-2303,
+CS-2023-00037,BW37,2023-01-24,,Pending customer,P3,21-40,BW37 reports E-2110; the gearbox moves visibly on the torque arms during gusts,E-2110,
+CS-2023-00038,BW25,2023-01-24,2023-03-04,Closed,P4,23-10,We have a E-2302 alarm on BW25: converter IGBT temperature on one module is 20,E-2302;E-2304,
+CS-2023-00039,BW64,2023-01-24,2023-01-29,Closed,P3,22-10,On BW64 the generator stator runs hot (E-2201),E-2201;E-2204,
+CS-2023-00040,BW53,2023-01-26,,Open,P3,21-20,Turbine BW53 has a E-2108 alarm; the CMS shows a rising low-frequency vibration,E-2108,
+CS-2023-00041,BW56,2023-01-27,2023-03-13,Closed,P4,22-10,Turbine BW56 tripped with E-2204. The stator temperature of one phase jumps,E-2204,
+CS-2023-00042,BW80,2023-01-27,2023-03-03,Resolved,P4,23-10,We have E-2301 on BW80. The converter shuts down immediately at start,e-2301;e-2303,
+CS-2023-00043,BW48,2023-01-29,2023-02-19,Resolved,P1,24-20,On BW48 the pitch bearing temperature is elevated and E-2404 is active,E-2404,SB-24-002
+CS-2023-00044,BW4,2023-01-30,,Open,P3,24-40,Turbine BW4 tripped with E-2405: pitch accumulator pressure low,E-2405;E-2412,
+CS-2023-00045,BW7,2023-01-30,2023-02-04,Resolved,P2,26-10,We have E-2606 on BW7. The HPU pump run time per hour has tripled and the pump,E-2606,
+CS-2023-00046,BW49,2023-01-31,,Open,P2,31-30,We have E-3109 on BW49. The service lift safety brake triggers at random heights,E-3109,
+CS-2023-00047,BW32,2023-01-31,2023-03-20,Closed,P4,21-10,Gearbox oil pressure low (E-2101) on BW32,E-2101,
+CS-2023-00048,BW90,2023-02-01,2023-02-13,Resolved,P3,23-10,On BW90 the converter stops randomly with E-2302. Sometimes it resets,E-2302,
+CS-2023-00049,BW59,2023-02-01,2023-02-14,Closed,P4,23-10,On BW59 the converter stops randomly with E-2302. Sometimes it resets,E-2302;E-2304,
+CS-2023-00050,BW100,2023-02-02,2023-02-28,Resolved,P2,24-30,We have E-2407 on BW100. The pitch encoder of blade A disagrees,E-2407,SB-24-001
+CS-2023-00051,BW1,2023-02-03,2023-02-22,Closed,P1,29-10,BW1 reports E-2903; the cooling circuit pressure drops and there is coolant,e-2903,
+CS-2023-00052,BW106,2023-02-03,,Open,P4,21-30,BW106: high-speed stage vibration alarm (E-2107),E-2107;E-2108,
+CS-2023-00053,BW746,2023-02-04,2023-03-11,Resolved,P3,25-10,BW746 reports E-2501; yaw drive 3 draws 30% more current than the others,E-2501,
+CS-2023-00054,BW69,2023-02-04,2023-03-29,Closed,P3,23-10,Turbine BW69 is stopped: E-2301 appears at every converter enable,E-2301; E-2303,
+CS-2023-00055,BW44,2023-02-04,,Open,P3,28-30,Turbine BW44 stopped with E-2808: wind speed implausible,E-2808,
+CS-2023-00056,BW69,2023-02-05,2023-03-06,Resolved,P4,28-20,BW69 reports E-2805; the SCADA connection to the turbine drops several times,E-2805,
+CS-2023-00057,BW31,2023-02-05,2023-04-05,Resolved,P4,21-30,BW31 has a E-2107 alarm; the CMS flags increased gear mesh vibration,E-2107,SB-21-002
+CS-2023-00058,BW86,2023-02-08,,Pending customer,P2,22-20,We have a E-2204 alarm on BW86. The NDE generator bearing vibration shows,E-2204,
+CS-2023-00059,BW92,2023-02-08,2023-03-02,Closed,P4,21-30,On BW92 we got E-2107. The planet stage gear mesh frequency has grown sidebands,E-2107;E-2108,SB-21-001
+CS-2023-00060,BW31,2023-02-08,2023-03-08,Closed,P4,24-20,BW31 has E-2404; grease is leaking from the pitch bearing of blade B onto,E-2404,SB-24-002
+CS-2023-00061,BW78,2023-02-09,,Open,P3,22-20,We have a E-2204 alarm on BW78. The NDE generator bearing vibration shows,E-2204;E-2205,
+CS-2023-00062,BW26,2023-02-09,2023-03-12,Closed,P3,26-20,BW26 reports E-2604; the brake release valve does not switch reliably,E-2604,SB-26-003
+CS-2023-00063,BW27,2023-02-09,2023-03-17,Closed,P3,21-30,On BW27 we got E-2108. The planet stage gear mesh frequency has grown sidebands,E-2108,
+CS-2023-00064,BW94,2023-02-10,2023-03-23,Resolved,P2,26-10,On BW94 the HPU reports E-2603; the pressure filter is clogged,E-2603,
+CS-2023-00065,BW56,2023-02-11,,Open,P3,23-40,BW56 tripped on E-2302; the converter reports a gate driver fault,E-2302;E-2304,
+CS-2023-00066,BW52,2023-02-11,,Pending customer,P2,21-40,We have a E-2111 on BW52. The gearbox displacement sensor shows up to 4 mm,E-2111,
+CS-2023-00067,BW34,2023-02-11,2023-02-21,Resolved,P3,21-20,On BW34 the gear mesh vibration of the high-speed stage is above the alarm limit,E-2107,
+CS-2023-00068,BW86,2023-02-11,2023-02-26,Resolved,P4,29-10,On BW86 the cooling pump fault E-2901 is active,E-2901,
+CS-2023-00069,BW48,2023-02-12,2023-03-28,Resolved,P3,31-20,We have E-3104 on BW48. The foundation settlement sensor shows movement,E-3104;E-3106,
+CS-2023-00070,BW32,2023-02-12,2023-03-22,Resolved,P3,21-20,We see a growing vibration on the planetary stage of BW32 (E-2105),E-2105,
+CS-2023-00071,BW89,2023-02-13,2023-03-20,Closed,P1,27-20,BW89 reports E-2705; the lightning protection test shows an open circuit,E-2705,SB-27-001
+CS-2023-00072,BW60,2023-02-13,,Open,P4,27-20,BW60 reports E-2703; the lightning protection test shows an open circuit,E-2703,
+CS-2023-00073,BW40,2023-02-14,2023-02-16,Closed,P3,29-10,Turbine BW40 stopped with E-2903: cooling flow low,E-2903,
+CS-2023-00074,BW26,2023-02-14,2023-03-31,Closed,P3,24-30,On BW26 the pitch controller reports E-2403,E-2403;E-2407,
+CS-2023-00075,BW46,2023-02-15,2023-03-30,Resolved,P3,29-10,We have E-2901 on BW46. The cooling circuit flow is low and the pump sounds like,E-2901; E-2903,
+CS-2023-00076,BW59,2023-02-15,2023-04-14,Closed,P2,25-30,On BW59 the yaw system is noisy and E-2508 is active,E-2508;E-2509,SB-25-002
+CS-2023-00077,BW109,2023-02-15,2023-03-15,Resolved,P3,29-10,BW109 reports E-2901; the cooling circuit pressure drops and there is coolant,E-2901;E-2903,
+CS-2023-00078,BW54,2023-02-17,2023-04-18,Resolved,P4,26-20,Turbine BW54 stopped with E-2606: a directional valve does not switch,E-2606,
+CS-2023-00079,BW90,2023-02-17,2023-04-10,Resolved,P2,22-40,Turbine BW90 is derating because of E-2201,E-2201;E-2204,
+CS-2023-00080,BW85,2023-02-17,2023-03-01,Closed,P3,24-10,We have E-2402 on BW85. The pitch encoder of blade A disagrees,E-2402;E-2408,SB-24-001
+CS-2023-00081,BW30,2023-02-19,,Pending customer,P3,21-30,On BW30 the gear mesh vibration of the high-speed stage is above the alarm limit,E-2107;E-2108,
+CS-2023-00082,BW113,2023-02-20,2023-03-21,Resolved,P2,28-30,We have E-2807 on BW113. The nacelle anemometer reads implausible values,E-2807,
+CS-2023-00083,BW59,2023-02-20,,Open,P1,21-20,Turbine BW59 tripped on E-2105. The HSS bearing temperature difference,E-2105;E-2108,
+CS-2023-00084,BW26,2023-02-21,2023-04-19,Resolved,P2,21-10,We are getting repeated E-2110 alarms on BW26,E-2110,SB-21-003
+CS-2023-00085,BW6,2023-02-21,,Open,P4,24-10,On BW6 the pitch system is slow on blade A (E-2412),E-2412,
+CS-2023-00086,BW82,2023-02-21,2023-03-12,Resolved,P3,32-10,We have E-3202 on BW82. The protection relay records a trip with implausible,E-3202,
+CS-2023-00087,BW55,2023-02-22,,Open,P4,25-10,BW55 reports E-2502; yaw drive 3 draws 30% more current than the others,E-2502,
+CS-2023-00088,BW60,2023-02-23,2023-04-04,Resolved,P3,24-40,On BW60 the pitch backup pressure is below the limit (E-2405),E-2405;E-2412,
+CS-2023-00089,BW53,2023-02-24,2023-03-29,Resolved,P3,22-30,Turbine BW53 stopped with E-2205. The rotor circuit shows an intermittent fault,E-2205;E-2207,
+CS-2023-00090,BW51,2023-02-25,,Pending customer,P3,26-20,Turbine BW51 stopped with E-2604: a directional valve does not switch,E-2604,
+CS-2023-00091,BW5,2023-02-25,2023-04-04,Resolved,P3,28-10,Turbine BW5 stopped with E-2802: controller I/O module fault,E-2802,SB-28-002
+CS-2023-00092,BW108,2023-02-25,2023-03-17,Resolved,P3,21-20,Turbine BW108 has a E-2108 alarm; the CMS shows a rising low-frequency vibration,E-2108,
+CS-2023-00093,BW104,2023-02-25,2023-03-08,Resolved,P4,28-20,Turbine BW104 lost communication with E-2806,E-2806,SB-28-001
+CS-2023-00094,BW99,2023-02-25,2023-03-14,Closed,P4,23-10,Turbine BW99 is stopped: E-2302 appears at every converter enable,E-2302;E-2304,
+CS-2023-00095,BW1,2023-02-26,,Pending customer,P2,26-10,On BW1 the HPU reports E-2602; the pressure filter is clogged,E-2602;E-2606,
+CS-2023-00096,BW116,2023-02-26,2023-04-17,Resolved,P3,28-10,On BW116 the controller shows E-2801 intermittently,E-2801,
+CS-2023-00097,BW25,2023-02-26,2023-04-03,Closed,P3,29-30,We have E-2908 on BW25. The coolant flow is low,E-2908,
+CS-2023-00098,BW107,2023-02-27,,Open,P3,28-30,Turbine BW107 stopped with E-2808: wind speed implausible,E-2808,
+CS-2023-00099,BW109,2023-02-27,2023-03-29,Resolved,P3,28-10,On BW109 the controller shows E-2801 intermittently,E-2801; E-2803,
+CS-2023-00100,BW40,2023-02-27,,Open,P4,27-20,BW40 reports E-2703; the lightning protection test shows an open circuit,E-2703;E-2705,
+CS-2023-00101,BW105,2023-02-27,,Pending customer,P2,21-30,BW105: gear mesh vibration warning (E-2107) on the planetary stage,E-2107;E-2108,SB-21-001
+CS-2023-00102,BW3,2023-02-28,2023-03-18,Resolved,P2,21-40,We have a E-2110 on BW3. The gearbox displacement sensor shows up to 4 mm,E-2110;E-2111,
+CS-2023-00103,BW85,2023-02-28,,Open,P3,22-40,On BW85 the generator speed encoder gives intermittent readings (E-2210),E-2210;E-2212,
+CS-2023-00104,BW107,2023-03-01,,Open,P3,23-10,Turbine BW107 stops at high power with E-2302,E-2302; E-2304,
+CS-2023-00105,BW118,2023-03-02,2023-04-10,Closed,P3,24-20,Turbine BW118 stopped with E-2405; the ultrasonic bolt check on the pitch,E-2405,
+CS-2023-00106,BW115,2023-03-04,2023-04-02,Closed,P2,21-10,BW115 will not start in the morning: E-2110 during the lubrication pre-run,E-2110,SB-21-003
+CS-2023-00107,BW87,2023-03-05,2023-04-22,Resolved,P1,33-30,On BW87 the CMS offline alarm E-3307 is active,e-3307,SB-33-002
+CS-2023-00108,BW19,2023-03-05,2023-03-15,Closed,P3,28-20,We have E-2805 on BW19. The nacelle network switch restarts when its temperature,E-2805,
+CS-2023-00109,BW69,2023-03-06,2023-04-06,Resolved,P3,24-20,On BW69 the pitch bearing friction torque is increasing (E-2404) and we see,E-2404; E-2405,
+CS-2023-00110,BW109,2023-03-06,2023-04-22,Closed,P2,22-10,Turbine BW109 is derating because of E-2203,E-2203,
+CS-2023-00111,BW120,2023-03-06,2023-04-20,Closed,P3,28-20,BW120 reports E-2806; the SCADA communication drops in the afternoon,E-2806,SB-28-001
+CS-2023-00112,BW3,2023-03-06,2023-04-11,Resolved,P3,23-20,We have E-2306 on BW3. The pre-charge sequence times out and the converter,E-2306,
+CS-2023-00113,BW62,2023-03-07,2023-04-16,Resolved,P3,23-40,Turbine BW62 stopped with E-2311; the converter control board shows the link LED,E-2311;E-2312,SB-23-002
+CS-2023-00114,BW58,2023-03-07,,Open,P3,28-10,BW58 reports E-2801; the turbine controller restarts after a short grid dip,E-2801;E-2803,
+CS-2023-00115,BW59,2023-03-07,,Open,P3,21-10,We have a recurring E-2101 on BW59 at cold start,E-2101,
+CS-2023-00116,BW75,2023-03-07,,Pending customer,P3,23-20,We have E-2302 on BW75. The pre-charge sequence times out and the converter,E-2302;E-2306,
+CS-2023-00117,BW31,2023-03-08,2023-04-16,Closed,P2,22-10,Turbine BW31 tripped with E-2201. The stator temperature of one phase jumps,E-2201,
+CS-2023-00118,BW100,2023-03-08,2023-04-24,Closed,P3,33-30,"Turbine BW100 has E-3308: CMS data gap, the unit is dead",E-3308,
+CS-2023-00119,BW37,2023-03-08,2023-03-27,Resolved,P3,26-10,BW37 reports E-2603; the hydraulic pressure drops under load and the HPU filter,E-2603,
+CS-2023-00120,BW86,2023-03-10,2023-03-13,Resolved,P3,24-20,BW86 reports E-2404; the pitch bearing torque on blade A is high and the bolt,E-2404;E-2405,SB-24-002
+CS-2023-00121,BW67,2023-03-11,,Open,P3,21-10,Oil pressure low alarm (E-2110) on BW67 with alarm text,E-2110,
+CS-2023-00122,BW98,2023-03-12,2023-04-18,Resolved,P2,26-30,We have E-2603 on BW98. A hydraulic hose to the brake caliper is sweating oil,e-2603; e-2608,SB-26-001
+CS-2023-00123,BW41,2023-03-12,2023-04-24,Closed,P4,21-10,BW41 tripped twice today with E-2101. The SCADA trend shows the gearbox oil,E-2101;E-2103,
+CS-2023-00124,BW104,2023-03-15,,Pending customer,P3,22-20,We got E-2204 on BW104: the DE generator bearing runs hot,e-2204;e-2205,
+CS-2023-00125,BW119,2023-03-16,2023-04-27,Resolved,P1,25-10,Turbine BW119 stopped with E-2502: yaw drive temperature high on drive 4,E-2502,
+CS-2023-00126,BW61,2023-03-17,,Pending customer,P3,28-10,Turbine BW61 stopped with E-2805: controller I/O module fault,E-2805,SB-28-002
+CS-2023-00127,BW24,2023-03-17,2023-05-15,Resolved,P4,24-30,BW24 stops on E-2403; the pitch angle of blade B jumps by several degrees,E-2403;E-2407,SB-24-001
+CS-2023-00128,BW20,2023-03-18,2023-04-21,Resolved,P4,33-20,BW20 reports E-3303; the gearbox vibration sensor on the high-speed stage reads,e-3303,
+CS-2023-00129,BW21,2023-03-18,2023-04-05,Closed,P2,26-20,BW21 reports E-2602; the hydraulic pump runs almost continuously and the system,E-2602,
+CS-2023-00130,BW39,2023-03-19,2023-05-18,Resolved,P3,24-10,Turbine BW39 tripped with E-2403: pitch position deviation on blade C,E-2403,
+CS-2023-00131,BW100,2023-03-19,,Open,P2,27-10,We have E-2701 on BW100. Power curve is below the fleet and the blades make,E-2701,
+CS-2023-00132,BW9,2023-03-19,,Pending customer,P3,25-10,On BW9 the yaw system stops with E-2501; yaw drive 2 motor is hot and smells,E-2501;E-2505,
+CS-2023-00133,BW89,2023-03-20,2023-03-28,Resolved,P2,24-40,We have E-2412 on BW89. The pitch accumulator pre-charge is low on blade,E-2412,
+CS-2023-00134,BW81,2023-03-20,2023-04-09,Closed,P1,24-20,Turbine BW81 stopped with E-2404; the ultrasonic bolt check on the pitch bearing,E-2404;E-2405,
+CS-2023-00135,BW40,2023-03-20,2023-05-13,Resolved,P4,27-20,Turbine BW40 stopped with E-2703: lightning current event,E-2703;E-2705,SB-27-001
+CS-2023-00136,BW80,2023-03-21,2023-03-30,Closed,P2,21-20,"Bearing temperature alarm (E-2103) on BW80, high-speed side",E-2103,
+CS-2023-00137,BW20,2023-03-21,,Pending customer,P4,24-10,On BW20 the pitch system reports E-2407 and the hub communication error counter,E-2407,
+CS-2023-00138,BW21,2023-03-21,2023-04-16,Closed,P4,31-10,BW21 reports E-3102; the tower flange bolt check found several bolts below,E-3102,
+CS-2023-00139,BW32,2023-03-22,2023-04-17,Closed,P3,21-10,Oil pressure low alarm (E-2103) on BW32 with alarm text,E-2103,
+CS-2023-00140,BW639,2023-03-22,2023-04-03,Closed,P4,26-10,We have E-2606 on BW639. The pump runs longer than usual and the hydraulic oil,E-2606,
+CS-2023-00141,BW60,2023-03-23,2023-05-18,Closed,P2,25-10,We have E-2501 on BW60. The yaw drives draw an uneven current and the nacelle,E-2501;E-2505,
+CS-2023-00142,BW46,2023-03-23,2023-04-27,Closed,P3,27-30,Turbine BW46 stopped with E-2707: hub vibration,E-2707;E-2709,
+CS-2023-00143,BW19,2023-03-23,2023-04-29,Resolved,P4,22-20,We have a E-2204 alarm on BW19. The NDE generator bearing vibration shows,E-2204,
+CS-2023-00144,BW14,2023-03-23,2023-04-24,Closed,P2,24-20,BW14 reports E-2404; the pitch bearing torque on blade A is high and the bolt,E-2404;E-2405,
+CS-2023-00145,BW68,2023-03-23,2023-04-13,Resolved,P3,21-20,Turbine BW68 tripped on E-2105. The HSS bearing temperature difference,E-2105; E-2108,
+CS-2023-00146,BW40,2023-03-24,2023-05-17,Closed,P2,22-10,Turbine BW40 is derating because of E-2203,e-2203,
+CS-2023-00147,BW75,2023-03-25,2023-05-08,Closed,P3,27-20,BW75 reports E-2703; the lightning protection test shows an open circuit,E-2703,SB-27-001
+CS-2023-00148,BW97,2023-03-25,,Pending customer,P2,24-40,Turbine BW97 tripped with E-2405: pitch accumulator pressure low,E-2405;E-2412,
+CS-2023-00149,BW67,2023-03-25,,Pending customer,P2,23-30,Turbine BW67 tripped with E-2309. The main breaker is closed,E-2309,
+CS-2023-00150,BW74,2023-03-27,2023-04-30,Closed,P2,29-30,On BW74 the coolant filter alarm E-2901 is active,E-2901,
+CS-2023-00151,BW70,2023-03-28,2023-05-20,Resolved,P1,23-10,On BW70 the converter stops randomly with E-2301. Sometimes it resets,E-2301,
+CS-2023-00152,BW38,2023-03-28,2023-05-09,Resolved,P2,27-10,BW38 reports E-2703; the rotor shows an aerodynamic imbalance and a drone,e-2703,
+CS-2023-00153,BW34,2023-03-28,2023-05-14,Resolved,P1,21-10,On BW34 the gearbox lubrication alarm E-2103 comes in as soon as the turbine,E-2103,
+CS-2023-00154,BW105,2023-03-29,2023-05-08,Resolved,P1,21-30,BW105: high-speed stage vibration alarm (E-2108),E-2108,SB-21-001
+CS-2023-00155,BW15,2023-03-29,2023-05-07,Resolved,P2,28-10,On BW15 the controller restarted twice this week with E-2802,E-2802,SB-28-002
+CS-2023-00156,BW12,2023-03-31,,Pending customer,P4,32-20,BW12 reports E-3205; the transformer winding temperature rises at full load,E-3205,
+CS-2023-00157,BW44,2023-04-01,2023-05-29,Resolved,P2,26-10,Turbine BW44 stopped with E-2602: hydraulic pressure low,E-2602,SB-26-002
+CS-2023-00158,BW98,2023-04-01,2023-05-20,Closed,P3,24-10,BW98 reports E-2412; the pitch pressure in the hub drops slowly and we found oil,E-2412,
+CS-2023-00159,BW119,2023-04-02,2023-04-09,Closed,P3,29-10,BW119 reports E-2901; the cooling pump rattles and the flow drops although,E-2901,
+CS-2023-00160,BW7,2023-04-02,,Pending customer,P3,32-20,We have E-3205 on BW7. The transformer temperature alarm comes at 2.5 MW,E-3205,
+CS-2023-00161,bw114,2023-04-04,2023-05-28,Resolved,P2,22-10,BW114 is stopping on E-2202; one stator winding temperature reads 20 °C higher,E-2202; E-2203,
+CS-2023-00162,BW106,2023-04-05,,Open,P2,23-10,Turbine BW106 is stopped: E-2302 appears at every converter enable,E-2302;E-2304,
+CS-2023-00163,BW84,2023-04-06,2023-05-05,Closed,P3,32-30,BW84 reports E-3208; the UPS battery test fails and the controller shuts down,E-3208;E-3209,SB-32-001
+CS-2023-00164,BW83,2023-04-07,2023-04-13,Closed,P3,24-10,We have E-2404 on BW83. The pitch pump runs more often than usual and there,E-2404,
+CS-2023-00165,BW64,2023-04-08,2023-06-01,Closed,P3,26-20,We have E-2604 on BW64. The main hydraulic accumulator pre-charge is far below,E-2604,SB-26-003
+CS-2023-00166,BW104,2023-04-08,2023-05-24,Resolved,P3,29-20,We have E-2905 on BW104. One of the heat exchanger fans runs slowly and vibrates,E-2905;E-2906,
+CS-2023-00167,BW85,2023-04-11,,Pending customer,P2,23-20,BW85 derates and then trips on E-2301; the grid-side IGBT temperature of phase B,e-2301;e-2303,
+CS-2023-00168,BW57,2023-04-11,2023-05-26,Resolved,P3,21-20,BW57 is showing rising HSS bearing temperature and the turbine stopped on E-2103,E-2103,
+CS-2023-00169,BW105,2023-04-12,2023-05-10,Closed,P2,22-20,On BW105 the generator NDE bearing is running hot and loud (E-2205),E-2205,SB-22-002
+CS-2023-00170,BW32,2023-04-12,2023-04-21,Resolved,P2,28-20,Turbine BW32 lost communication with E-2806,E-2806,
+CS-2023-00171,BW87,2023-04-13,2023-04-26,Closed,P3,29-20,We have E-2905 on BW87. One of the heat exchanger fans runs slowly and vibrates,E-2905;E-2906,
+CS-2023-00172,BW20,2023-04-13,,Pending customer,P3,29-20,BW20 reports E-2906; the roof heat exchanger fan does not start and the coolant,E-2906,
+CS-2023-00173,BW119,2023-04-14,,Pending customer,P3,31-30,We have E-3109 on BW119. The service lift safety brake triggers at random,e-3109,
+CS-2023-00174,BW7,2023-04-14,,Open,P3,21-10,On BW7 the drivetrain alignment check failed (E-2111),E-2111,
+CS-2023-00175,BW19,2023-04-15,2023-05-22,Resolved,P2,28-20,BW19 reports E-2805; the SCADA connection to the turbine drops several times,e-2805,
+CS-2023-00176,BW83,2023-04-15,2023-06-10,Resolved,P2,22-10,Turbine BW83 is derating because of E-2204,E-2204,
+CS-2023-00177,BW94,2023-04-16,2023-05-06,Closed,P4,28-20,Turbine BW94 lost communication with E-2804,E-2804,
+CS-2023-00178,BW26,2023-04-17,2023-05-06,Closed,P2,21-20,Turbine BW26 stopped on E-2110. During the inspection the technician found,E-2110;E-2111,
+CS-2023-00179,BW62,2023-04-19,,Pending customer,P4,28-20,Turbine BW62 lost communication with E-2804,E-2804,
+CS-2023-00180,BW2,2023-04-20,,Open,P4,21-10,BW2 tripped twice today with E-2103. The SCADA trend shows the gearbox oil,E-2103,
+CS-2023-00181,BW74,2023-04-20,2023-06-17,Resolved,P3,24-20,On BW74 the pitch bearing friction torque is increasing (E-2405) and we see,E-2405,
+CS-2023-00182,BW27,2023-04-21,2023-06-01,Resolved,P1,29-10,On BW27 the cooling flow alarm E-2901 is active,E-2901; E-2903,
+CS-2023-00183,BW22,2023-04-21,2023-05-09,Closed,P3,22-10,Turbine BW22 is derating because of E-2201,E-2201;E-2204,
+CS-2023-00184,BW31,2023-04-23,,Open,P3,27-10,On BW31 the blade noise event E-2703 was logged,E-2703,
+CS-2023-00185,BW108,2023-04-24,2023-06-09,Closed,P3,22-10,Turbine BW108 is derating because of E-2203,E-2203,
+CS-2023-00186,BW19,2023-04-24,2023-05-07,Resolved,P2,24-10,Turbine BW19 tripped with E-2402: pitch position deviation on blade C,e-2402,
+CS-2023-00187,BW71,2023-04-24,2023-06-03,Closed,P3,24-30,We have E-2402 on BW71. The pitch encoder of blade A disagrees,E-2402,
+CS-2023-00188,BW26,2023-04-26,2023-06-21,Resolved,P2,27-10,BW26 reports E-2703; there is a loud clapping noise from blade A at every,E-2703,
+CS-2023-00189,BW106,2023-04-26,2023-06-04,Closed,P4,21-10,BW106 tripped twice today with E-2110. The SCADA trend shows the gearbox oil,E-2110,SB-21-003
+CS-2023-00190,BW45,2023-04-27,2023-05-07,Resolved,P2,23-20,BW45 does not start: E-2304 at every converter start,E-2304;E-2305,
+CS-2023-00191,BW23,2023-04-29,2023-06-09,Resolved,P4,21-30,We hear a humming noise from the gearbox of BW23 at rated power and the turbine,e-2107;e-2108,
+CS-2023-00192,BW21,2023-04-30,2023-06-28,Closed,P2,22-10,BW21 is stopping on E-2202; one stator winding temperature reads 20 °C higher,E-2202;E-2203,
+CS-2023-00193,BW87,2023-04-30,2023-06-25,Closed,P1,28-20,We have E-2804 on BW87. The turbine is unreachable from the SCADA server,E-2804,
+CS-2023-00194,BW42,2023-04-30,2023-05-22,Closed,P3,21-30,We have a E-2108 on BW42 with a loud periodic noise from the HSS stage,E-2108,SB-21-001
+CS-2023-00195,BW114,2023-04-30,,Open,P3,24-20,We have E-2404 on BW114. Pitch bearing friction torque exceeds the limit,E-2404;E-2405,
+CS-2023-00196,BW71,2023-05-02,2023-05-15,Closed,P4,22-10,On BW71 the generator stator runs hot (E-2201),E-2201,
+CS-2023-00197,BW75,2023-05-03,2023-05-24,Resolved,P3,22-20,On BW75 the generator stator temperature of phase U is reading high (E-2204),E-2204,
+CS-2023-00198,BW112,2023-05-03,,Pending customer,P3,29-30,We have E-2901 on BW112. The converter cooling pump leaks coolant at the shaft,e-2901; e-2903,
+CS-2023-00199,BW24,2023-05-04,,Pending customer,P1,21-20,On BW24 there is a periodic knocking noise from the gearbox rotor end and we got,e-2104,
+CS-2023-00200,BW60,2023-05-04,,Pending customer,P3,28-30,We have E-2808 on BW60. The nacelle anemometer reads implausible values,E-2808,
+CS-2023-00201,BW13,2023-05-04,2023-05-30,Resolved,P3,22-20,Turbine BW13 tripped on E-2205. The DE bearing temperature is 25 °C higher,E-2205,
+CS-2023-00202,BW69,2023-05-04,2023-07-01,Resolved,P4,21-40,We have a E-2111 on BW69. The gearbox displacement sensor shows up to 4 mm,E-2111,
+CS-2023-00203,BW57,2023-05-05,2023-05-26,Closed,P3,26-10,We have E-2603 on BW57. The HPU pump run time per hour has tripled and the pump,E-2603,
+CS-2023-00204,BW95,2023-05-07,,Pending customer,P3,24-20,We get E-2404 on BW95. The pitch bearing seal on blade A is pushed out,E-2404,
+CS-2023-00205,BW16,2023-05-08,2023-07-04,Resolved,P4,23-20,Turbine BW16 stopped with E-2302. The DC link voltage rises slowly and never,E-2302,
+CS-2023-00206,BW7,2023-05-08,2023-05-25,Closed,P4,26-20,We have E-2604 on BW7. The main hydraulic accumulator pre-charge is far below,E-2604,SB-26-003
+CS-2023-00207,BW73,2023-05-09,2023-06-21,Resolved,P2,32-30,"Turbine BW73 derated with E-3205: transformer temperature high, fan 1 blocked",E-3205,
+CS-2023-00208,BW73,2023-05-11,2023-06-11,Closed,P3,25-20,BW73 reports E-2504; the yaw brake wear indicator triggered and the nacelle,E-2504;E-2505,
+CS-2023-00209,BW66,2023-05-12,,Pending customer,P3,25-20,We have E-2504 on BW66. The yaw brake does not release properly on one caliper,e-2504,SB-25-001
+CS-2023-00210,bw120,2023-05-12,2023-05-22,Resolved,P3,23-20,We have E-2302 on BW120. The DC link voltage oscillates with a ripple of 60 V,E-2302; E-2306,
+CS-2023-00211,BW24,2023-05-12,2023-07-03,Closed,P2,21-20,"Bearing temperature alarm (E-2103) on BW24, high-speed side",E-2103; E-2104,
+CS-2023-00212,BW39,2023-05-12,2023-05-31,Closed,P4,23-10,BW39 derates and then trips on E-2303; the grid-side IGBT temperature of phase B,e-2303,
+CS-2023-00213,BW100,2023-05-14,2023-05-26,Closed,P4,22-10,We get E-2202 alarms on BW100. Stator phase W temperature is 128 °C while U,E-2202;E-2203,SB-22-003
+CS-2023-00214,BW21,2023-05-14,2023-05-21,Closed,P4,22-30,BW21 is reporting E-2207; the brush wear sensor on the slip ring unit triggered,E-2207,SB-22-001
+CS-2023-00215,bw43,2023-05-15,2023-06-23,Closed,P2,23-10,Turbine BW43 stopped with E-2302. The DC link voltage rises slowly and never,E-2302,
+CS-2023-00216,BW5,2023-05-15,2023-07-08,Resolved,P3,24-30,On BW5 the pitch controller reports E-2403,E-2403,SB-24-001
+CS-2023-00217,BW50,2023-05-16,2023-07-15,Resolved,P3,21-10,On BW50 the oil pump seems to deliver too little pressure,e-2103,
+CS-2023-00218,BW42,2023-05-16,2023-06-02,Closed,P3,33-10,On BW42 the CMS sensor alarm E-3301 is active,E-3301,
+CS-2023-00219,BW75,2023-05-18,2023-05-31,Closed,P3,25-10,BW75 reports E-2501; yaw drive 3 draws 30% more current than the others,e-2501;e-2505,
+CS-2023-00220,BW83,2023-05-18,2023-07-03,Closed,P2,29-10,We have E-2901 on BW83. The converter cooling pump leaks coolant at the shaft,E-2901;E-2903,
+CS-2023-00221,BW12,2023-05-18,,Pending customer,P3,21-20,On BW12 there is a periodic knocking noise from the gearbox rotor end and we got,E-2104,
+CS-2023-00222,BW680,2023-05-19,,Open,P3,26-10,We have E-2602 on BW680. The pump runs longer than usual and the hydraulic oil,E-2602,SB-26-002
+CS-2023-00223,BW95,2023-05-19,2023-06-11,Resolved,P3,27-10,On BW95 the aerodynamic imbalance alarm E-2703 is active,E-2703,
+CS-2023-00224,BW78,2023-05-19,2023-06-01,Closed,P3,28-20,On BW78 the SCADA link is degraded (E-2806),E-2806,SB-28-001
+CS-2023-00225,BW40,2023-05-19,2023-06-12,Closed,P3,22-10,BW40 is stopping on E-2202; one stator winding temperature reads 20 °C higher,E-2202,SB-22-003
+CS-2023-00226,BW87,2023-05-21,2023-06-14,Closed,P2,26-20,Turbine BW87 stopped with E-2606: accumulator pre-charge low,E-2606,
+CS-2023-00227,BW10,2023-05-23,2023-06-07,Resolved,P2,22-10,BW10 is stopping on E-2201; one stator winding temperature reads 20 °C higher,E-2201;E-2204,
+CS-2023-00228,BW95,2023-05-23,2023-06-06,Resolved,P4,21-30,BW95 reports E-2107. We hear a clicking noise from the gearbox output at every,E-2107;E-2108,SB-21-001
+CS-2023-00229,BW49,2023-05-23,,Pending customer,P2,22-10,We get E-2202 alarms on BW49. Stator phase W temperature is 128 °C while U and V,E-2202;E-2203,
+CS-2023-00230,BW107,2023-05-24,2023-06-17,Resolved,P3,23-40,Turbine BW107 stopped with E-2311; the converter control board shows the link,E-2311;E-2312,SB-23-002
+CS-2023-00231,BW76,2023-05-25,2023-05-29,Closed,P2,27-30,We have E-2703 on BW76. Power curve is below the fleet and the blades make,E-2703,
+CS-2023-00232,BW25,2023-05-26,2023-06-25,Closed,P2,27-10,Turbine BW25 has E-2701: blade noise event reported by the neighbours,E-2701,
+CS-2023-00233,BW21,2023-05-26,2023-06-11,Resolved,P2,26-20,Turbine BW21 stopped with E-2604: accumulator pre-charge low,e-2604,
+CS-2023-00234,BW8,2023-05-28,2023-06-16,Closed,P3,32-30,BW8 reports E-3208; the UPS battery test fails and the controller shuts down,E-3208,
+CS-2023-00235,BW97,2023-05-29,,Pending customer,P2,25-30,BW97 reports E-2508; the yaw gear ring is dry and the automatic lubrication,E-2508,
+CS-2023-00236,BW97,2023-05-29,2023-06-29,Resolved,P3,23-20,We have E-2304 on BW97. The pre-charge sequence times out and the converter,E-2304,
+CS-2023-00237,BW40,2023-05-30,,Open,P2,29-10,We have E-2901 on BW40. The converter cooling pump leaks coolant at the shaft,E-2901,
+CS-2023-00238,BW41,2023-06-01,2023-06-30,Closed,P4,26-10,BW41 reports E-2602; the hydraulic pressure drops under load and the HPU filter,E-2602;E-2606,
+CS-2023-00239,BW32,2023-06-02,2023-07-01,Resolved,P4,27-20,Turbine BW32 stopped with E-2705: lightning current event,E-2705,SB-27-001
+CS-2023-00240,BW69,2023-06-03,2023-07-22,Closed,P3,31-30,BW69 reports E-3101; the tower flange bolt check found several bolts below,E-3101; E-3102,
+CS-2023-00241,BW67,2023-06-05,2023-07-22,Resolved,P3,21-10,BW67 will not start in the morning: E-2110 during the lubrication pre-run,E-2110,SB-21-003
+CS-2023-00242,BW23,2023-06-05,2023-06-13,Resolved,P3,25-30,BW23 reports E-2508; the yaw gear ring is dry and the automatic lubrication,E-2508;E-2509,SB-25-002
+CS-2023-00243,BW13,2023-06-06,2023-06-08,Closed,P3,27-20,Turbine BW13 stopped with E-2703: rotor imbalance,E-2703,
+CS-2023-00244,bw37,2023-06-06,2023-06-08,Closed,P4,21-20,Turbine BW37 tripped on E-2103. The HSS bearing temperature difference,E-2103,
+CS-2023-00245,BW95,2023-06-07,2023-07-22,Closed,P3,24-10,On BW95 the pitch pressure cannot be held (E-2402),E-2402;E-2404,
+CS-2023-00246,BW117,2023-06-07,2023-07-13,Closed,P2,24-40,Turbine BW117 tripped with E-2402: pitch position deviation on blade C,E-2402;E-2404,
+CS-2023-00247,BW12,2023-06-07,2023-08-03,Resolved,P3,21-20,We see a growing vibration on the planetary stage of BW12 (E-2103),E-2103,
+CS-2023-00248,BW116,2023-06-08,2023-08-05,Closed,P2,21-30,Turbine BW116 stopped with E-2108; the CMS shows a sudden increase,E-2108,SB-21-001
+CS-2023-00249,BW41,2023-06-09,2023-07-07,Resolved,P1,21-20,BW41 is showing rising HSS bearing temperature and the turbine stopped on E-2105,E-2105,
+CS-2023-00250,BW83,2023-06-10,2023-07-31,Resolved,P4,24-10,On BW83 the pitch system is slow on blade A (E-2404),E-2404,
+CS-2023-00251,BW83,2023-06-11,2023-07-30,Closed,P2,24-20,On BW83 the pitch system is slow on blade A (E-2402),E-2402;E-2404,
+CS-2023-00252,BW64,2023-06-11,2023-07-11,Closed,P2,22-20,Turbine BW64 tripped on E-2204. The DE bearing temperature is 25 °C higher,E-2204;E-2205,
+CS-2023-00253,BW102,2023-06-12,2023-07-19,Resolved,P4,22-20,We got E-2204 on BW102: the DE generator bearing runs hot,E-2204;E-2205,
+CS-2023-00254,BW80,2023-06-13,2023-07-22,Resolved,P2,23-10,Turbine BW80 is stopped: E-2302 appears at every converter enable,E-2302;E-2304,
+CS-2023-00255,BW75,2023-06-14,2023-06-21,Resolved,P3,26-10,Turbine BW75 stopped with E-2606: hydraulic pressure low,E-2606,SB-26-002
+CS-2023-00256,BW68,2023-06-15,2023-07-26,Closed,P3,23-10,We have a E-2301 alarm on BW68: converter IGBT temperature on one module is 20,E-2301,
+CS-2023-00257,BW109,2023-06-16,,Open,P2,25-20,On BW109 the yaw brakes squeal during yawing (E-2504) and the brake wear,E-2504; E-2505,
+CS-2023-00258,BW25,2023-06-16,2023-08-01,Resolved,P4,24-20,We have E-2404 on BW25. Pitch bearing friction torque exceeds the limit,E-2404;E-2405,
+CS-2023-00259,bw81,2023-06-16,2023-07-17,Resolved,P2,23-40,BW81 trips on E-2312; the converter loses communication with the turbine,E-2312,
+CS-2023-00260,bw107,2023-06-17,,Pending customer,P3,24-10,Turbine BW107 tripped with E-2405: pitch accumulator pressure low,E-2405,
+CS-2023-00261,BW50,2023-06-18,,Open,P3,26-10,On BW50 the HPU reports E-2602; the pressure filter is clogged,E-2602;E-2606,SB-26-002
+CS-2023-00262,BW34,2023-06-18,2023-07-01,Closed,P3,26-20,BW34 reports E-2604; the brake release valve does not switch reliably,E-2604,
+CS-2023-00263,BW42,2023-06-20,2023-07-03,Resolved,P3,23-20,Turbine BW42 stopped with E-2302. The DC link voltage overshoots during fast,E-2302;E-2306,
+CS-2023-00264,BW112,2023-06-20,2023-08-15,Resolved,P3,21-40,Turbine BW112 stopped on E-2111. During the inspection the technician found,E-2111,
+CS-2023-00265,BW117,2023-06-21,2023-08-17,Closed,P4,27-30,Turbine BW117 has E-2701: blade noise event reported by the neighbours,E-2701,
+CS-2023-00266,BW118,2023-06-22,2023-08-18,Resolved,P3,21-10,Turbine BW118 keeps stopping on E-2101; gearbox oil pressure drops under full,E-2101;E-2103,
+CS-2023-00267,BW87,2023-06-24,2023-07-22,Closed,P2,22-30,On BW87 the slip ring temperature is high and the brush wear alarm E-2205,E-2205;E-2207,
+CS-2023-00268,BW49,2023-06-24,2023-07-25,Closed,P3,33-30,We have E-3308 on BW49. The CMS unit shows data gaps and its power LED flickers,E-3308,
+CS-2023-00269,BW74,2023-06-24,2023-06-26,Resolved,P2,24-30,Turbine BW74 tripped with E-2402: pitch communication lost,E-2402,SB-24-001
+CS-2023-00270,BW109,2023-06-25,2023-08-17,Resolved,P2,21-10,BW109 tripped twice today with E-2101. The SCADA trend shows the gearbox oil,E-2101;E-2103,
+CS-2023-00271,BW110,2023-06-25,2023-08-20,Closed,P4,23-20,BW110 trips on E-2302 during grid voltage dips,E-2302,
+CS-2023-00272,BW115,2023-06-26,,Pending customer,P3,22-10,On BW115 the generator stator temperature of phase U is reading high (E-2201),E-2201; E-2204,
+CS-2023-00273,BW90,2023-06-26,,Pending customer,P2,21-10,We are getting repeated E-2110 alarms on BW90,E-2110,SB-21-003
+CS-2023-00274,BW44,2023-06-26,,Pending customer,P3,24-10,We have E-2403 on BW44. One blade shows a pitch position deviation during fast,E-2403,
+CS-2023-00275,BW7,2023-06-27,2023-08-19,Resolved,P2,32-10,Turbine BW7 stopped with E-3201: protection relay trip,E-3201;E-3202,
+CS-2023-00276,BW113,2023-06-28,2023-07-29,Resolved,P3,24-40,Turbine BW113 tripped with E-2405: pitch accumulator pressure low,E-2405; E-2412,
+CS-2023-00277,BW1,2023-06-30,2023-08-15,Resolved,P3,29-30,Turbine BW1 stopped with E-2901: cooling pressure low,E-2901;E-2903,
+CS-2023-00278,BW97,2023-06-30,2023-08-28,Resolved,P2,29-30,BW97 reports E-2901; the coolant filter differential pressure is high,E-2901,
+CS-2023-00279,BW647,2023-07-03,,Pending customer,P2,25-30,Turbine BW647 stopped with E-2501: yaw drive temperature high on drive 4,E-2501,
+CS-2023-00280,BW11,2023-07-03,2023-08-17,Closed,P2,29-20,BW11 reports E-2905; the roof heat exchanger fan does not start and the coolant,E-2905,
+CS-2023-00281,BW17,2023-07-04,2023-08-30,Resolved,P1,31-10,We have E-3101 on BW17. The tower vibration is high in storms and the bolt,E-3101;E-3102,
+CS-2023-00282,BW104,2023-07-04,2023-08-18,Closed,P2,21-10,Oil pressure low alarm (E-2102) on BW104 with alarm text,E-2102;E-2110,SB-21-003
+CS-2023-00283,BW69,2023-07-05,,Open,P3,21-30,BW69 reports E-2107. We hear a clicking noise from the gearbox output at every,e-2107;e-2108,SB-21-002
+CS-2023-00284,BW47,2023-07-06,,Pending customer,P2,24-30,We have E-2402 on BW47. The pitch encoder of blade A disagrees,E-2402;E-2408,SB-24-001
+CS-2023-00285,BW94,2023-07-06,,Open,P2,21-40,We have a E-2110 on BW94. The gearbox displacement sensor shows up to 4 mm,E-2110,
+CS-2023-00286,BW37,2023-07-07,,Pending customer,P2,27-10,Turbine BW37 has E-2703: blade noise event reported by the neighbours,E-2703,
+CS-2023-00287,BW84,2023-07-07,2023-07-15,Resolved,P3,29-10,BW84 reports E-2901; the cooling pump rattles and the flow drops although,E-2901; E-2903,
+CS-2023-00288,BW68,2023-07-08,2023-07-19,Resolved,P4,25-20,Turbine BW68 stopped with E-2504: yaw brake release fault,E-2504; E-2505,
+CS-2023-00289,BW13,2023-07-08,2023-08-01,Resolved,P2,28-20,BW13 reports E-2806; the SCADA communication drops in the afternoon,e-2806,
+CS-2023-00290,BW104,2023-07-08,2023-07-14,Resolved,P4,22-30,We have a E-2205 on BW104. The slip ring housing is full of brush dust,E-2205;E-2207,
+CS-2023-00291,BW111,2023-07-09,2023-07-22,Closed,P3,21-20,On BW111 the high-speed shaft bearing runs hot (E-2108),E-2108,
+CS-2023-00292,BW64,2023-07-09,2023-08-10,Resolved,P3,29-30,We have E-2901 on BW64. The coolant flow is low,E-2901;E-2908,
+CS-2023-00293,BW40,2023-07-10,2023-07-18,Closed,P3,28-20,BW40 reports E-2805; the SCADA communication drops in the afternoon,E-2805,
+CS-2023-00294,BW109,2023-07-10,,Pending customer,P1,22-40,BW109 is stopping on E-2202; one stator winding temperature reads 20 °C higher,E-2202,
+CS-2023-00295,bw115,2023-07-10,2023-07-18,Closed,P3,21-30,On BW115 we got E-2108. The planet stage gear mesh frequency has grown sidebands,E-2108,
+CS-2023-00296,BW110,2023-07-14,2023-07-24,Resolved,P4,22-10,BW110 tripped on E-2201. Stator temperatures are high on all phases,E-2201;E-2204,
+CS-2023-00297,BW39,2023-07-15,2023-08-10,Closed,P3,23-10,We have a E-2303 alarm on BW39: converter IGBT temperature on one module is 20,E-2303,
+CS-2023-00298,BW85,2023-07-15,2023-08-18,Closed,P4,23-10,BW85 tripped on E-2302; the converter reports a gate driver fault,E-2302;E-2304,
+CS-2023-00299,BW7,2023-07-16,2023-08-27,Resolved,P2,29-10,We have E-2901 on BW7. The converter cooling pump leaks coolant at the shaft,E-2901,
+CS-2023-00300,BW32,2023-07-16,2023-08-24,Closed,P2,24-20,Turbine BW32 stopped with E-2404; the ultrasonic bolt check on the pitch bearing,E-2404;E-2405,
+CS-2023-00301,BW4,2023-07-16,2023-09-13,Resolved,P4,23-40,On BW4 the converter stops with E-2311. After a reset it runs for a few hours,E-2311;E-2312,
+CS-2023-00302,BW62,2023-07-17,2023-09-08,Resolved,P3,24-40,We get E-2404 on BW62. The pitch bearing seal on blade A is pushed out,E-2404; E-2405,SB-24-002
+CS-2023-00303,BW61,2023-07-18,2023-08-18,Closed,P1,29-10,On BW61 the cooling pump fault E-2901 is active,E-2901; E-2903,
+CS-2023-00304,BW116,2023-07-20,,Pending customer,P2,21-10,We are getting repeated E-2103 alarms on BW116,E-2103,
+CS-2023-00305,BW94,2023-07-20,2023-09-17,Resolved,P3,26-20,We have E-2605 on BW94. The directional valve for the rotor lock gives,E-2605,
+CS-2023-00306,BW75,2023-07-21,,Pending customer,P3,24-10,On BW75 the pitch system is slow on blade A (E-2402),E-2402;E-2404,
+CS-2023-00307,BW3,2023-07-21,2023-08-20,Closed,P4,21-20,Gearbox vibration alarm E-2105 on BW3; the temperature of the upwind bearing has,E-2105,
+CS-2023-00308,BW73,2023-07-22,2023-09-01,Closed,P2,25-10,Turbine BW73 has E-2502: yaw motor overcurrent on drive 1,E-2502,
+CS-2023-00309,BW8,2023-07-22,2023-08-20,Resolved,P3,24-10,Turbine BW8 tripped with E-2402: pitch position deviation on blade C,E-2402;E-2404,
+CS-2023-00310,BW20,2023-07-23,2023-09-06,Closed,P2,29-30,Turbine BW20 derated with E-2901: coolant temperature high,E-2901;E-2908,
+CS-2023-00311,BW10,2023-07-24,,Pending customer,P1,32-30,On BW10 the UPS battery alarm E-3208 is active; the batteries are swollen,E-3208,SB-32-001
+CS-2023-00312,BW111,2023-07-24,,Open,P4,23-10,BW111 tripped on E-2301; the converter reports a gate driver fault,E-2301,
+CS-2023-00313,BW77,2023-07-26,2023-08-22,Resolved,P2,24-10,On BW77 the pitch pressure cannot be held (E-2402),e-2402,
+CS-2023-00314,BW50,2023-07-27,,Pending customer,P3,21-10,BW50 tripped twice today with E-2101. The SCADA trend shows the gearbox oil,E-2101;E-2103,
+CS-2023-00315,BW26,2023-07-27,2023-08-24,Resolved,P4,24-20,BW26 reports E-2404; the pitch bearing torque on blade A is high and the bolt,E-2404;E-2405,
+CS-2023-00316,BW5,2023-07-27,2023-09-23,Resolved,P3,21-20,Turbine BW5 has a E-2103 alarm; the CMS shows a rising low-frequency vibration,E-2103;E-2104,
+CS-2023-00317,BW52,2023-07-28,,Open,P3,26-10,We have E-2603 on BW52. The HPU pump run time per hour has tripled and the pump,E-2603,
+CS-2023-00318,BW34,2023-07-29,2023-08-12,Resolved,P3,23-10,BW34 derates and then trips on E-2301; the grid-side IGBT temperature of phase B,E-2301;E-2303,SB-23-001
+CS-2023-00319,BW110,2023-07-29,,Open,P2,25-10,On BW110 the yaw system stops with E-2501,E-2501,
+CS-2023-00320,BW91,2023-07-29,2023-08-19,Resolved,P3,22-20,On BW91 the generator NDE bearing is running hot and loud (E-2204),E-2204,SB-22-002
+CS-2023-00321,BW91,2023-07-30,2023-08-06,Closed,P2,22-20,BW91 stopped on E-2205; the non-drive-end generator bearing is noisy,E-2205,
+CS-2023-00322,BW32,2023-07-30,,Pending customer,P2,22-20,Turbine BW32 has E-2205. Our CMS provider reports a bearing defect,E-2205,
+CS-2023-00323,BW72,2023-07-31,2023-08-24,Resolved,P3,21-20,"Bearing temperature alarm (E-2103) on BW72, high-speed side",E-2103,
+CS-2023-00324,BW26,2023-08-01,,Pending customer,P2,24-10,BW26 reports E-2404; the pitch pressure in the hub drops slowly and we found oil,E-2404,
+CS-2023-00325,BW46,2023-08-01,2023-08-28,Resolved,P4,29-20,On BW46 the cooling fan fault E-2906 is active,E-2906,
+CS-2023-00326,BW103,2023-08-02,2023-09-29,Resolved,P3,21-30,On BW103 the gear mesh vibration of the high-speed stage is above the alarm,E-2108,
+CS-2023-00327,bw9,2023-08-02,2023-09-15,Closed,P2,31-20,"Turbine BW9 has E-3109: service lift stopped, safety brake engaged",E-3109,
+CS-2023-00328,BW8,2023-08-02,2023-09-22,Closed,P2,27-10,On BW8 the aerodynamic imbalance alarm E-2703 is active,E-2703,
+CS-2023-00329,BW5,2023-08-03,2023-08-25,Closed,P2,27-20,Turbine BW5 has E-2702: blade noise event reported by the neighbours,E-2702,
+CS-2023-00330,BW100,2023-08-03,2023-08-14,Closed,P2,27-10,BW100 reports E-2703; the rotor shows an aerodynamic imbalance and a drone,E-2703,
+CS-2023-00331,BW113,2023-08-04,2023-08-15,Resolved,P4,22-10,On BW113 the generator stator temperature of phase U is reading high (E-2201),E-2201;E-2204,
+CS-2023-00332,BW64,2023-08-06,2023-09-26,Resolved,P3,24-30,We have E-2403 on BW64. The pitch encoder of blade A disagrees,E-2403;E-2407,SB-24-001
+CS-2023-00333,BW21,2023-08-06,2023-09-17,Resolved,P1,26-10,Turbine BW21 stopped with E-2602: hydraulic pressure low,E-2602;E-2606,
+CS-2023-00334,BW15,2023-08-07,2023-09-23,Resolved,P3,24-10,BW15 reports E-2404; the pitch pressure in the hub drops slowly and we found oil,E-2404,
+CS-2023-00335,BW6,2023-08-08,2023-09-20,Resolved,P3,23-10,We have E-2302 on BW6. The converter shuts down immediately at start,E-2302,
+CS-2023-00336,BW82,2023-08-08,2023-10-04,Resolved,P2,23-10,On BW82 the converter stops randomly with E-2301. Sometimes it resets,E-2301,
+CS-2023-00337,BW15,2023-08-08,2023-10-07,Closed,P3,22-20,BW15 stopped on E-2204; the non-drive-end generator bearing is noisy,E-2204,
+CS-2023-00338,BW88,2023-08-10,2023-09-14,Resolved,P3,21-10,Oil pressure low alarm (E-2102) on BW88 with alarm text,E-2102,SB-21-003
+CS-2023-00339,BW25,2023-08-10,,Open,P4,24-30,Turbine BW25 tripped with E-2403; the pitch angle encoder reading freezes,E-2403;E-2407,
+CS-2023-00340,BW49,2023-08-12,2023-09-21,Resolved,P4,23-20,We have E-2304 on BW49. The DC link voltage oscillates with a ripple of 60 V,E-2304,
+CS-2023-00341,BW31,2023-08-13,2023-10-11,Resolved,P3,24-40,BW31 fails the daily pitch emergency run test with E-2405,E-2405;E-2412,
+CS-2023-00342,BW73,2023-08-13,2023-10-06,Closed,P3,21-20,BW73 is showing rising HSS bearing temperature and the turbine stopped on E-2103,E-2103;E-2104,
+CS-2023-00343,BW23,2023-08-13,,Pending customer,P3,24-30,Turbine BW23 tripped with E-2408; the pitch angle encoder reading freezes,E-2408,
+CS-2023-00344,BW2,2023-08-13,2023-10-05,Closed,P3,22-10,We get E-2202 alarms on BW2. Stator phase W temperature is 128 °C while U and V,E-2202;E-2203,
+CS-2023-00345,BW10,2023-08-14,2023-08-26,Closed,P3,21-10,We have a recurring E-2102 on BW10 at cold start,E-2102;E-2110,SB-21-003
+CS-2023-00346,BW36,2023-08-15,2023-10-07,Resolved,P3,22-10,Turbine BW36 is derating because of E-2202,E-2202;E-2203,SB-22-003
+CS-2023-00347,BW110,2023-08-15,2023-09-21,Closed,P2,33-20,Turbine BW110 has E-3305: oil particle count high,e-3305; e-3306,
+CS-2023-00348,BW19,2023-08-16,,Pending customer,P3,25-20,We have E-2504 on BW19. The yaw brake does not release properly on one caliper,E-2504;E-2505,
+CS-2023-00349,BW40,2023-08-16,2023-10-05,Closed,P3,22-20,We got E-2204 on BW40: the DE generator bearing runs hot,E-2204,SB-22-002
+CS-2023-00350,BW99,2023-08-16,2023-09-11,Closed,P2,24-10,BW99 stops on E-2412; blade B lags the other two blades by up to 3 degrees,E-2412,
+CS-2023-00351,BW81,2023-08-18,2023-08-30,Resolved,P3,24-20,BW81 reports E-2405; the pitch bearing torque on blade A is high and the bolt,E-2405,
+CS-2023-00352,BW80,2023-08-19,2023-10-05,Resolved,P3,23-40,BW80 trips on E-2311; the converter loses communication with the turbine,E-2311;E-2312,SB-23-002
+CS-2023-00353,BW30,2023-08-21,2023-09-18,Closed,P2,24-20,On BW30 the pitch bearing temperature is elevated and E-2404 is active,E-2404,
+CS-2023-00354,bw103,2023-08-21,2023-08-27,Closed,P3,21-10,BW103 will not start in the morning: E-2101 during the lubrication pre-run,E-2101;E-2103,
+CS-2023-00355,BW42,2023-08-22,2023-09-24,Resolved,P3,28-10,Turbine BW42 stopped with E-2803: controller I/O module fault,E-2803,
+CS-2023-00356,BW71,2023-08-22,2023-10-06,Resolved,P1,25-10,Turbine BW71 stopped with E-2501: yaw drive temperature high on drive 4,E-2501,
+CS-2023-00357,BW66,2023-08-22,2023-09-27,Closed,P3,21-20,Turbine BW66 tripped on E-2105. The HSS bearing temperature difference,E-2105,
+CS-2023-00358,BW107,2023-08-23,2023-08-26,Closed,P1,25-10,We have E-2502 on BW107. The yaw drives draw an uneven current and the nacelle,E-2502,
+CS-2023-00359,BW114,2023-08-23,2023-10-22,Closed,P2,27-10,Turbine BW114 has E-2703: blade noise event reported by the neighbours,E-2703,
+CS-2023-00360,BW25,2023-08-23,2023-09-14,Resolved,P2,24-40,BW25 fails the daily pitch emergency run test with E-2405,E-2405;E-2412,
+CS-2023-00361,bw23,2023-08-24,2023-09-27,Closed,P4,25-30,We have E-2508 on BW23. The yaw gear ring teeth look dry and rusty,E-2508;E-2509,
+CS-2023-00362,BW56,2023-08-24,2023-08-27,Closed,P3,23-10,BW56 tripped on E-2303; the converter reports a gate driver fault,E-2303,SB-23-001
+CS-2023-00363,BW51,2023-08-25,2023-09-07,Closed,P4,21-10,We are getting repeated E-2110 alarms on BW51,E-2110,SB-21-003
+CS-2023-00364,BW31,2023-08-25,2023-10-13,Resolved,P1,21-20,BW31 is showing rising HSS bearing temperature and the turbine stopped on E-2105,E-2105;E-2108,
+CS-2023-00365,BW6,2023-08-25,,Open,P3,23-10,BW6 derates and then trips on E-2302; the grid-side IGBT temperature of phase B,E-2302,
+CS-2023-00366,BW19,2023-08-25,2023-09-29,Closed,P3,21-40,We have a E-2103 alarm on BW19: gearbox HSS bearing temperature reached 95 °C,E-2103;E-2104,
+CS-2023-00367,BW80,2023-08-25,2023-09-24,Closed,P2,23-10,Turbine BW80 is stopped: E-2301 appears at every converter enable,E-2301; E-2303,SB-23-001
+CS-2023-00368,BW56,2023-08-26,2023-10-04,Closed,P2,24-10,BW56 stops on E-2412; blade B lags the other two blades by up to 3 degrees,e-2412,
+CS-2023-00369,BW94,2023-08-26,2023-09-21,Resolved,P2,26-10,Turbine BW94 stopped with E-2603: hydraulic oil temperature high,e-2603,
+CS-2023-00370,BW79,2023-08-27,2023-09-10,Closed,P3,21-10,Turbine BW79 is reporting E-2101 and the oil heater seems to run constantly,E-2101;E-2103,
+CS-2023-00371,BW58,2023-08-28,2023-10-09,Resolved,P2,28-10,Turbine BW58 stopped with E-2801: controller watchdog,e-2801,
+CS-2023-00372,BW90,2023-08-28,,Open,P4,23-10,We have a E-2302 alarm on BW90: converter IGBT temperature on one module is 20,E-2302;E-2304,
+CS-2023-00373,BW31,2023-08-30,2023-09-13,Resolved,P3,23-10,Turbine BW31 stops at high power with E-2302,E-2302; E-2304,
+CS-2023-00374,BW7,2023-08-30,,Open,P3,24-20,Turbine BW7 reports E-2404; the grease collector of blade C is empty,E-2404,SB-24-002
+CS-2023-00375,BW5,2023-08-30,2023-10-16,Resolved,P4,27-20,On BW5 the lightning event E-2703 was logged,e-2703;e-2705,SB-27-001
+CS-2023-00376,BW25,2023-09-01,,Pending customer,P4,24-30,Turbine BW25 tripped with E-2407; the pitch angle encoder reading freezes,E-2407,SB-24-001
+CS-2023-00377,BW75,2023-09-01,2023-10-15,Resolved,P1,22-10,BW75 tripped on E-2204. Stator temperatures are high on all phases,E-2204,
+CS-2023-00378,BW17,2023-09-02,,Pending customer,P3,24-10,On BW17 the pitch system is slow on blade A (E-2402),E-2402; E-2404,
+CS-2023-00379,BW114,2023-09-02,,Open,P3,22-10,We see a steady increase of the stator winding temperature on BW114,e-2201;e-2204,
+CS-2023-00380,BW72,2023-09-03,2023-10-25,Closed,P2,21-20,"Bearing temperature alarm (E-2108) on BW72, high-speed side",E-2108,
+CS-2023-00381,BW41,2023-09-03,2023-10-19,Closed,P3,23-20,BW41 does not start: E-2304 at every converter start,E-2304,
+CS-2023-00382,BW35,2023-09-03,2023-10-20,Resolved,P4,22-20,We have a E-2205 alarm on BW35. The NDE generator bearing vibration shows,E-2205,
+CS-2023-00383,BW78,2023-09-04,2023-10-27,Resolved,P2,21-20,Turbine BW78 keeps stopping on E-2102; gearbox oil pressure drops under full,E-2102;E-2110,SB-21-003
+CS-2023-00384,BW87,2023-09-06,2023-10-12,Closed,P1,21-20,Turbine BW87 tripped on E-2103. The HSS bearing temperature difference,E-2103,
+CS-2023-00385,BW114,2023-09-07,2023-09-28,Closed,P3,23-20,Turbine BW114 stopped with E-2302. The DC link voltage overshoots during fast,E-2302,
+CS-2023-00386,BW57,2023-09-07,,Open,P3,24-10,On BW57 the pitch system is slow on blade A (E-2403),E-2403,
+CS-2023-00387,BW109,2023-09-08,2023-10-09,Resolved,P3,21-20,Gearbox vibration alarm E-2105 on BW109; the temperature of the upwind bearing,E-2105;E-2108,
+CS-2023-00388,BW114,2023-09-08,,Open,P3,25-10,BW114 reports E-2502; there is a loud grinding noise during yawing and the yaw,E-2502,
+CS-2023-00389,BW102,2023-09-09,2023-11-04,Closed,P1,26-10,On BW102 the HPU reports E-2603; the pressure filter is clogged,E-2603,SB-26-004
+CS-2023-00390,BW55,2023-09-10,2023-10-05,Closed,P1,26-20,BW55 reports E-2605; the hydraulic pressure drops quickly after the pump stops,E-2605,
+CS-2023-00391,BW70,2023-09-10,2023-11-04,Resolved,P3,28-20,Turbine BW70 lost SCADA communication with E-2806,E-2806,
+CS-2023-00392,BW115,2023-09-11,2023-09-27,Resolved,P3,21-10,On BW115 the oil pump seems to deliver too little pressure,E-2110,SB-21-003
+CS-2023-00393,BW34,2023-09-11,,Open,P2,21-10,Gearbox oil pressure low (E-2103) on BW34,E-2103,
+CS-2023-00394,BW95,2023-09-12,,Open,P4,21-10,BW95 tripped twice today with E-2102. The SCADA trend shows the gearbox oil,E-2102,
+CS-2023-00395,BW65,2023-09-12,,Open,P3,22-10,BW65 is stopping on E-2204; one stator winding temperature reads 20 °C higher,E-2204,
+CS-2023-00396,BW40,2023-09-12,2023-09-28,Resolved,P4,21-40,Turbine BW40 stopped on E-2110. During the inspection the technician found,E-2110,
+CS-2023-00397,BW91,2023-09-13,,Pending customer,P2,26-20,BW91 reports E-2605; the hydraulic pressure drops quickly after the pump stops,E-2605; E-2606,
+CS-2023-00398,BW21,2023-09-14,2023-10-19,Resolved,P2,22-20,On BW21 the generator NDE bearing is running hot and loud (E-2204),E-2204;E-2205,
+CS-2023-00399,BW9,2023-09-14,2023-09-21,Closed,P4,21-40,BW9 reports E-2110; the gearbox moves visibly on the torque arms during gusts,E-2110;E-2111,
+CS-2023-00400,BW68,2023-09-15,2023-09-22,Resolved,P4,22-40,Turbine BW68 stops with E-2212; the generator speed signal drops to zero,E-2212,
+CS-2023-00401,BW76,2023-09-16,2023-10-24,Resolved,P3,29-30,BW76 reports E-2901; the coolant filter differential pressure is high,E-2901;E-2908,
+CS-2023-00402,BW92,2023-09-18,2023-11-09,Closed,P2,26-10,Turbine BW92 stopped with E-2603: hydraulic pressure low,E-2603,
+CS-2023-00403,BW6,2023-09-18,,Pending customer,P2,23-10,Turbine BW6 is stopped: E-2301 appears at every converter enable,E-2301,SB-23-001
+CS-2023-00404,BW23,2023-09-18,2023-10-01,Closed,P2,23-10,We have a E-2301 alarm on BW23: converter IGBT temperature on one module is 20,E-2301,
+CS-2023-00405,BW50,2023-09-19,2023-11-12,Resolved,P1,21-20,"Bearing temperature alarm (E-2108) on BW50, high-speed side",E-2108,
+CS-2023-00406,BW97,2023-09-20,,Pending customer,P4,24-40,Turbine BW97 tripped with E-2405: pitch accumulator pressure low,E-2405;E-2412,
+CS-2023-00407,BW8,2023-09-20,2023-10-17,Closed,P3,29-30,Turbine BW8 stopped with E-2901: cooling flow low,E-2901,
+CS-2023-00408,BW76,2023-09-22,2023-11-20,Resolved,P2,24-30,BW76 stops on E-2402; the communication between the nacelle and the hub pitch,E-2402,
+CS-2023-00409,BW26,2023-09-25,,Open,P2,29-10,BW26 reports E-2901; the cooling pump rattles and the flow drops although,E-2901,
+CS-2023-00410,BW72,2023-09-27,2023-10-04,Resolved,P1,25-20,BW72 reports E-2504; the yaw brake wear indicator triggered and the nacelle,E-2504;E-2505,
+CS-2023-00411,BW120,2023-09-28,2023-09-30,Closed,P1,28-10,Turbine BW120 stopped with E-2802: controller I/O module fault,E-2802;E-2805,SB-28-002
+CS-2023-00412,BW44,2023-09-30,,Open,P4,28-10,Turbine BW44 stopped with E-2805: controller watchdog,E-2805,SB-28-002
+CS-2023-00413,BW47,2023-09-30,2023-11-23,Resolved,P3,27-10,BW47 reports E-2703; there is a loud clapping noise from blade A at every,E-2703,
+CS-2023-00414,BW69,2023-09-30,2023-11-09,Closed,P2,21-10,Turbine BW69 is reporting E-2101 and the oil heater seems to run constantly,E-2101;E-2103,
+CS-2023-00415,BW37,2023-10-02,,Pending customer,P2,28-20,BW37 reports E-2806; the SCADA connection to the turbine drops several times,E-2806,
+CS-2023-00416,BW109,2023-10-03,2023-11-07,Closed,P3,23-10,On BW109 the converter keeps reporting E-2301. One IGBT module runs hot,E-2301,SB-23-001
+CS-2023-00417,BW74,2023-10-03,,Pending customer,P3,23-10,BW74 tripped on E-2302; the converter reports a gate driver fault,e-2302;e-2304,
+CS-2023-00418,BW74,2023-10-03,,Pending customer,P1,22-10,Turbine BW74 is derating because of E-2201,E-2201;E-2204,
+CS-2023-00419,BW41,2023-10-04,,Pending customer,P4,26-10,BW41 reports E-2606; the hydraulic pressure drops under load and the HPU filter,E-2606,
+CS-2023-00420,BW96,2023-10-04,,Pending customer,P2,22-10,BW96 is stopping on E-2201; one stator winding temperature reads 20 °C higher,E-2201; E-2204,
+CS-2023-00421,BW2,2023-10-05,2023-11-05,Resolved,P3,24-20,We get E-2405 on BW2. The pitch bearing seal on blade A is pushed out and grease,E-2405,SB-24-002
+CS-2023-00422,BW53,2023-10-06,2023-10-19,Closed,P3,23-10,We have E-2301 on BW53. The converter shuts down immediately at start,E-2301;E-2303,SB-23-001
+CS-2023-00423,BW88,2023-10-06,,Pending customer,P3,21-10,We are getting repeated E-2102 alarms on BW88,E-2102;E-2110,SB-21-003
+CS-2023-00424,BW119,2023-10-06,2023-12-02,Resolved,P3,24-10,On BW119 the pitch pressure cannot be held (E-2402),E-2402; E-2404,
+CS-2023-00425,BW24,2023-10-07,2023-11-17,Resolved,P3,31-20,We have E-3104 on BW24. The foundation settlement sensor shows movement,E-3104,
+CS-2023-00426,BW11,2023-10-07,,Open,P2,28-10,On BW11 the controller restarted twice this week with E-2802,E-2802;E-2805,SB-28-002
+CS-2023-00427,BW86,2023-10-08,,Pending customer,P4,32-10,Turbine BW86 stopped with E-3202: main breaker tripped,E-3202,
+CS-2023-00428,BW108,2023-10-08,2023-11-28,Closed,P4,23-40,Turbine BW108 stopped with E-2311; the converter control board shows the link,E-2311;E-2312,SB-23-002
+CS-2023-00429,BW52,2023-10-10,2023-10-13,Resolved,P2,21-40,On BW52 the drivetrain alignment check failed (E-2110),E-2110;E-2111,
+CS-2023-00430,BW100,2023-10-13,,Pending customer,P4,21-20,Gearbox vibration alarm E-2105 on BW100; the temperature of the upwind bearing,E-2105;E-2108,
+CS-2023-00431,bw35,2023-10-14,,Pending customer,P1,27-20,BW35 reports E-2703; the lightning protection test shows an open circuit,E-2703;E-2705,
+CS-2023-00432,BW81,2023-10-14,,Pending customer,P3,32-10,BW81 reports E-3201; the protection relay trips the main breaker on overcurrent,E-3201,
+CS-2023-00433,BW31,2023-10-15,,Open,P1,21-10,Oil pressure low alarm (E-2102) on BW31 with alarm text,E-2102;E-2110,
+CS-2023-00434,BW104,2023-10-16,,Open,P3,26-10,We have E-2605 on BW104. The directional valve for the rotor lock gives,E-2605;E-2606,
+CS-2023-00435,BW30,2023-10-16,,Pending customer,P4,22-40,We have repeated E-2212 alarms on BW30. The generator speed signal is noisy,E-2212,
+CS-2023-00436,BW104,2023-10-16,2023-10-22,Closed,P4,24-20,On BW104 the pitch bearing friction torque is increasing (E-2404) and we see,E-2404;E-2405,SB-24-002
+CS-2023-00437,BW112,2023-10-17,,Open,P3,21-10,We have a recurring E-2102 on BW112 at cold start,E-2102,SB-21-003
+CS-2023-00438,BW116,2023-10-18,,Open,P1,21-30,Turbine BW116 has a E-2108 alarm; the CMS shows a rising low-frequency vibration,E-2108,
+CS-2023-00439,BW18,2023-10-18,2023-11-16,Resolved,P4,21-10,Gearbox oil pressure low (E-2103) on BW18,E-2103,
+CS-2023-00440,BW56,2023-10-18,,Pending customer,P2,21-10,BW56 tripped twice today with E-2102. The SCADA trend shows the gearbox oil,E-2102;E-2110,
+CS-2023-00441,BW62,2023-10-19,,Pending customer,P4,21-20,We see a growing vibration on the planetary stage of BW62 (E-2104),E-2104,
+CS-2023-00442,BW69,2023-10-21,2023-11-09,Resolved,P3,32-10,We have E-3208 on BW69. The UPS reports low battery capacity and the backup time,e-3208;e-3209,
+CS-2023-00443,BW31,2023-10-21,2023-11-11,Resolved,P3,21-20,BW31 stopped on E-2105. The gearbox vibration on the rotor side is above,E-2105,
+CS-2023-00444,BW71,2023-10-22,,Pending customer,P4,21-30,On BW71 the gear mesh vibration of the high-speed stage is above the alarm limit,E-2107;E-2108,SB-21-002
+CS-2023-00445,BW17,2023-10-23,,Open,P4,21-20,BW17 stopped on E-2103. The gearbox vibration on the rotor side is above,e-2103,
+CS-2023-00446,BW39,2023-10-24,2023-10-30,Resolved,P3,23-20,On BW39 the converter reports E-2302 intermittently,E-2302;E-2306,
+CS-2023-00447,BW88,2023-10-24,,Pending customer,P3,25-20,We have E-2504 on BW88. The yaw brake pads are at the wear limit and the yaw,E-2504;E-2505,
+CS-2023-00448,BW86,2023-10-25,,Open,P4,31-30,On BW86 the lift fault E-3107 is active; the safety brake does not release,E-3107; E-3109,
+CS-2023-00449,BW106,2023-10-26,2023-12-10,Closed,P3,26-20,On BW106 the hydraulic system shows E-2605,E-2605;E-2606,
+CS-2023-00450,BW14,2023-10-26,2023-12-16,Resolved,P2,23-20,On BW14 the converter reports E-2304 intermittently,E-2304;E-2305,
+CS-2023-00451,BW65,2023-10-27,2023-10-30,Closed,P3,24-20,BW65 reports E-2405; the pitch bearing torque on blade A is high and the bolt,E-2405,
+CS-2023-00452,BW50,2023-10-28,,Open,P3,21-20,We see a growing vibration on the planetary stage of BW50 (E-2105),E-2105;E-2108,
+CS-2023-00453,BW108,2023-10-29,,Pending customer,P4,24-20,Turbine BW108 reports E-2404; the grease collector of blade C is empty,E-2404; E-2405,
+CS-2023-00454,BW113,2023-10-30,2023-12-04,Resolved,P4,27-30,BW113 reports E-2709; the blade root bolt check found several bolts below,E-2709,
+CS-2023-00455,BW95,2023-10-30,2023-12-09,Resolved,P1,24-30,Turbine BW95 tripped with E-2402; the pitch angle encoder reading freezes,E-2402,
+CS-2023-00456,BW83,2023-10-31,,Pending customer,P2,22-20,Turbine BW83 tripped on E-2204. The DE bearing temperature is 25 °C higher,E-2204,
+CS-2023-00457,BW66,2023-10-31,,Open,P4,22-40,BW66 tripped on E-2210. The encoder signal shows spikes and the converter lost,E-2210;E-2212,
+CS-2023-00458,BW89,2023-11-01,,Open,P4,27-20,We have E-2703 on BW89. The lightning protection resistance measurement,E-2703;E-2705,SB-27-001
+CS-2023-00459,BW76,2023-11-02,2023-11-25,Resolved,P3,24-30,We have E-2402 on BW76. The pitch controller loses communication for a few,E-2402;E-2408,
+CS-2023-00460,BW15,2023-11-02,2023-11-06,Resolved,P3,33-30,"Turbine BW15 has E-3308: CMS data gap, the unit is dead",E-3308,SB-33-002
+CS-2023-00461,BW32,2023-11-02,,Open,P4,22-10,Turbine BW32 tripped with E-2203. The stator temperature of one phase jumps,E-2203,SB-22-003
+CS-2023-00462,BW40,2023-11-05,2023-11-21,Closed,P3,28-10,We have E-2801 on BW40. The main controller watchdog triggers at every power,E-2801,
+CS-2023-00463,BW946,2023-11-07,2023-11-29,Closed,P2,31-30,We have E-3107 on BW946. The service lift safety brake triggers at random,E-3107,
+CS-2023-00464,BW19,2023-11-08,,Open,P2,26-30,We have E-2603 on BW19. The pump runs longer than usual and the hydraulic oil,E-2603,SB-26-004
+CS-2023-00465,BW765,2023-11-09,,Open,P4,31-30,BW765 reports E-3107; the service lift stops halfway and the safety brake,E-3107,
+CS-2023-00466,BW89,2023-11-10,2024-01-04,Closed,P3,21-20,We have a E-2103 alarm on BW89: gearbox HSS bearing temperature reached 95 °C,E-2103; E-2104,
+CS-2023-00467,BW56,2023-11-11,,Pending customer,P2,22-10,On BW56 the generator stator runs hot (E-2204),E-2204,
+CS-2023-00468,BW27,2023-11-12,2023-12-13,Closed,P3,28-10,Turbine BW27 stopped with E-2803: controller watchdog,E-2803,
+CS-2023-00469,BW46,2023-11-13,,Open,P3,26-10,Turbine BW46 stopped with E-2603: hydraulic leak,E-2603,SB-26-001
+CS-2023-00470,BW5,2023-11-14,,Open,P3,23-10,On BW5 the converter stops randomly with E-2303. Sometimes it resets,E-2303,
+CS-2023-00471,BW88,2023-11-15,2023-11-21,Closed,P4,25-20,Turbine BW88 has E-2508: yaw gear ring lubrication fault,E-2508;E-2509,
+CS-2023-00472,BW113,2023-11-15,2023-12-16,Resolved,P3,23-40,BW113 trips on E-2311; the converter loses communication with the turbine,E-2311,
+CS-2023-00473,BW108,2023-11-15,,Open,P3,24-40,BW108 fails the daily pitch emergency run test with E-2412,E-2412,
+CS-2023-00474,BW15,2023-11-16,,Pending customer,P4,28-20,Turbine BW15 lost SCADA communication with E-2806,E-2806,
+CS-2023-00475,BW97,2023-11-16,,Pending customer,P3,24-10,We have E-2412 on BW97. One blade shows a pitch position deviation during fast,E-2412,
+CS-2023-00476,BW58,2023-11-16,,Open,P4,28-10,We have E-2801 on BW58. The controller reports an I/O fault on module slot 4,E-2801,
+CS-2023-00477,BW65,2023-11-17,,Pending customer,P2,27-10,On BW65 the aerodynamic imbalance alarm E-2703 is active,E-2703,
+CS-2023-00478,BW77,2023-11-19,,Open,P3,24-30,BW77 stops on E-2403; the communication between the nacelle and the hub pitch,E-2403,SB-24-001
+CS-2023-00479,BW56,2023-11-20,2024-01-07,Closed,P3,21-20,BW56 stopped on E-2105. The gearbox vibration on the rotor side is above,E-2105;E-2108,
+CS-2023-00480,bw62,2023-11-21,,Open,P2,32-20,On BW62 the transformer temperature alarm E-3204 is active in warm weather,E-3204,
+CS-2023-00481,BW54,2023-11-21,,Pending customer,P3,23-10,On BW54 the converter keeps reporting E-2301. One IGBT module runs hot,E-2301; E-2303,SB-23-001
+CS-2023-00482,BW32,2023-11-22,,Pending customer,P3,27-20,We have E-2703 on BW32. After a thunderstorm the lightning measurement shows,E-2703;E-2705,SB-27-001
+CS-2023-00483,BW111,2023-11-22,2023-11-25,Closed,P3,21-10,Oil pressure low alarm (E-2101) on BW111 with alarm text,E-2101;E-2103,
+CS-2023-00484,BW114,2023-11-22,,Pending customer,P2,25-10,BW114 reports E-2502; yaw drive 3 draws 30% more current than the others,E-2502,
+CS-2023-00485,BW28,2023-11-23,2024-01-10,Closed,P2,22-20,We have a E-2204 alarm on BW28. The NDE generator bearing vibration shows,E-2204;E-2205,
+CS-2023-00486,BW13,2023-11-24,,Pending customer,P2,28-20,BW13 reports E-2806; the SCADA connection to the turbine drops several times,E-2806,
+CS-2023-00487,BW16,2023-11-24,,Pending customer,P4,21-10,Gearbox oil pressure low (E-2102) on BW16,E-2102;E-2110,
+CS-2023-00488,BW120,2023-11-25,,Open,P3,21-30,Turbine BW120 stopped with E-2107; the CMS shows a sudden increase,E-2107;E-2108,
+CS-2023-00489,BW8,2023-11-26,2023-12-01,Resolved,P3,21-20,Gearbox vibration alarm E-2103 on BW8; the temperature of the upwind bearing has,E-2103;E-2104,
+CS-2023-00490,BW36,2023-11-26,2023-12-17,Resolved,P2,32-30,BW36 reports E-3208; the UPS battery test fails and the controller shuts down,E-3208,SB-32-001
+CS-2023-00491,BW48,2023-11-27,,Open,P2,27-30,On BW48 the bolt tension alarm E-2707 is active after the annual bolt check,E-2707;E-2709,
+CS-2023-00492,BW38,2023-11-27,,Open,P4,29-10,We have E-2901 on BW38. The converter cooling pump leaks coolant at the shaft,E-2901;E-2903,
+CS-2023-00493,BW99,2023-11-27,,Open,P4,21-20,Turbine BW99 has a E-2103 alarm; the CMS shows a rising low-frequency vibration,E-2103;E-2104,
+CS-2023-00494,BW80,2023-11-28,2023-12-26,Closed,P4,24-10,Turbine BW80 stopped with E-2412; pitch pressure low,E-2412,
+CS-2023-00495,BW17,2023-11-28,2024-01-16,Closed,P3,26-20,On BW17 the hydraulic system shows E-2604,E-2604,
+CS-2023-00496,BW7,2023-11-28,,Pending customer,P2,29-10,On BW7 the cooling flow alarm E-2901 is active,E-2901,
+CS-2023-00497,BW118,2023-11-28,2023-12-28,Resolved,P2,21-40,Turbine BW118 stopped on E-2110. During the inspection the technician found,E-2110;E-2111,
+CS-2023-00498,BW84,2023-11-30,,Pending customer,P1,21-20,"Bearing temperature alarm (E-2104) on BW84, high-speed side",E-2104,
+CS-2023-00499,BW50,2023-11-30,,Open,P3,22-10,We get E-2203 alarms on BW50. Stator phase W temperature is 128 °C while U and V,E-2203,
+CS-2023-00500,BW64,2023-12-01,,Open,P1,22-10,Turbine BW64 tripped with E-2202. The stator temperature of one phase jumps,E-2202; E-2203,SB-22-003
+CS-2023-00501,BW13,2023-12-02,,Pending customer,P1,22-20,We have a E-2205 alarm on BW13. The NDE generator bearing vibration shows,E-2205,SB-22-002
+CS-2023-00502,BW41,2023-12-02,2024-01-28,Closed,P4,25-20,Turbine BW41 stopped with E-2505: yaw brake release fault,E-2505,
+CS-2023-00503,BW7,2023-12-03,,Open,P2,28-20,BW7 reports E-2806; the SCADA connection to the turbine drops several times,E-2806,
+CS-2023-00504,BW34,2023-12-03,2023-12-18,Resolved,P4,23-10,Turbine BW34 is stopped: E-2301 appears at every converter enable,E-2301; E-2303,SB-23-001
+CS-2023-00505,BW26,2023-12-05,,Pending customer,P2,28-20,We have E-2804 on BW26. The nacelle network switch restarts when its temperature,E-2804;E-2805,
+CS-2023-00506,BW64,2023-12-05,,Pending customer,P3,23-10,We have a E-2301 alarm on BW64: converter IGBT temperature on one module is 20,E-2301,
+CS-2023-00507,BW101,2023-12-06,,Open,P3,25-20,On BW101 the yaw brake pressure cannot be held (E-2504),E-2504; E-2505,SB-25-001
+CS-2023-00508,BW88,2023-12-06,,Open,P3,21-20,We see a growing vibration on the planetary stage of BW88 (E-2103),E-2103; E-2104,
+CS-2023-00509,BW105,2023-12-06,2023-12-12,Resolved,P2,28-20,BW105 reports E-2806; the SCADA connection to the turbine drops several times,E-2806,
+CS-2023-00510,bw109,2023-12-06,2023-12-31,Resolved,P2,22-10,We see a steady increase of the stator winding temperature on BW109,E-2203,
+CS-2023-00511,BW51,2023-12-07,2023-12-19,Closed,P3,21-20,On BW51 the high-speed shaft bearing runs hot (E-2108),e-2108,
+CS-2023-00512,BW41,2023-12-09,,Open,P4,22-10,On BW41 the generator stator temperature of phase U is reading high (E-2203),E-2203,
+CS-2023-00513,BW114,2023-12-09,,Open,P2,23-20,On BW114 the converter pre-charge fails (E-2302) and we can hear the pre-charge,E-2302,
+CS-2023-00514,BW30,2023-12-10,2024-01-16,Closed,P3,21-10,Turbine BW30 is reporting E-2103 and the oil heater seems to run constantly,E-2103,
+CS-2023-00515,BW5,2023-12-10,2024-01-15,Closed,P2,27-20,We have E-2703 on BW5. After a thunderstorm the lightning measurement shows,E-2703; E-2705,SB-27-001
+CS-2023-00516,BW40,2023-12-11,,Open,P3,27-20,We have E-2703 on BW40. After a thunderstorm the lightning measurement shows,E-2703;E-2705,
+CS-2023-00517,BW11,2023-12-12,,Pending customer,P3,24-40,We have E-2405 on BW11. The pitch accumulator pre-charge is low on blade,E-2405; E-2412,
+CS-2023-00518,BW78,2023-12-14,,Open,P3,33-20,On BW78 the particle counter alarm E-3305 is active,e-3305,SB-33-001
+CS-2023-00519,BW81,2023-12-14,,Pending customer,P1,27-10,On BW81 the aerodynamic imbalance alarm E-2703 is active,E-2703,
+CS-2023-00520,BW71,2023-12-15,,Pending customer,P3,24-30,BW71 stops on E-2402; the communication between the nacelle and the hub pitch,E-2402;E-2408,
+CS-2023-00521,BW108,2023-12-16,,Pending customer,P3,23-20,Turbine BW108 stopped with E-2302. The DC link voltage overshoots during fast,E-2302,
+CS-2023-00522,BW68,2023-12-16,2024-01-29,Resolved,P3,25-30,Turbine BW68 has E-2508: yaw gear ring lubrication fault,E-2508,SB-25-002
+CS-2023-00523,BW16,2023-12-16,2024-01-19,Resolved,P3,27-20,BW16 reports E-2706; the lightning protection test shows an open circuit,E-2706,SB-27-001
+CS-2023-00524,BW31,2023-12-17,,Pending customer,P3,22-10,Turbine BW31 is derating because of E-2202,E-2202;E-2203,
+CS-2023-00525,BW63,2023-12-17,2023-12-28,Closed,P3,24-10,We have E-2402 on BW63. One blade shows a pitch position deviation during fast,E-2402,
+CS-2023-00526,BW114,2023-12-17,,Open,P4,24-30,BW114 stops on E-2403; the communication between the nacelle and the hub pitch,E-2403;E-2407,SB-24-001
+CS-2023-00527,BW40,2023-12-17,,Pending customer,P1,26-30,On BW40 the hydraulic oil level is low (E-2603),E-2603;E-2608,SB-26-001
+CS-2023-00528,BW50,2023-12-17,,Open,P4,28-10,BW50 reports E-2805; the SCADA communication drops in the afternoon,E-2805,
+CS-2023-00529,BW94,2023-12-18,2024-01-08,Closed,P2,22-40,BW94 stopped on E-2205; the non-drive-end generator bearing is noisy,e-2205,
+CS-2023-00530,BW9,2023-12-18,2024-01-25,Resolved,P3,22-10,BW9 tripped on E-2204. Stator temperatures are high on all phases,e-2204,
+CS-2023-00531,BW52,2023-12-18,,Open,P3,21-10,Oil pressure low alarm (E-2102) on BW52 with alarm text,E-2102;E-2110,
+CS-2023-00532,BW19,2023-12-19,2024-01-11,Resolved,P3,27-10,On BW19 the aerodynamic imbalance alarm E-2703 is active,E-2703,
+CS-2023-00533,BW26,2023-12-19,,Open,P1,27-10,On BW26 the aerodynamic imbalance alarm E-2703 is active,E-2703,
+CS-2023-00534,BW114,2023-12-19,,Pending customer,P3,21-20,Turbine BW114 tripped on E-2105. The HSS bearing temperature difference,E-2105;E-2108,
+CS-2023-00535,BW47,2023-12-19,2024-02-04,Closed,P3,23-40,Turbine BW47 stopped with E-2306. The DC link voltage overshoots during fast,E-2306,
+CS-2023-00536,BW45,2023-12-20,,Open,P3,26-20,BW45 reports E-2606; the brake release valve does not switch reliably,E-2606,
+CS-2023-00537,BW21,2023-12-21,2024-02-09,Resolved,P2,21-20,Turbine BW21 has a E-2105 alarm; the CMS shows a rising low-frequency vibration,E-2105,
+CS-2023-00538,BW106,2023-12-22,2024-02-16,Resolved,P4,23-10,Turbine BW106 stops at high power with E-2302,E-2302;E-2304,
+CS-2023-00539,BW112,2023-12-22,,Open,P3,26-20,On BW112 the hydraulic system shows E-2604,E-2604,
+CS-2023-00540,BW57,2023-12-22,2024-02-15,Resolved,P4,24-30,We have E-2412 on BW57. The pitch accumulator pre-charge is low on blade,E-2412,
+CS-2023-00541,BW56,2023-12-22,2024-02-11,Closed,P4,27-10,BW56 reports E-2702; there is a loud clapping noise from blade A at every,E-2702,
+CS-2023-00542,BW72,2023-12-23,,Open,P3,24-40,We have E-2412 on BW72. The pitch accumulator pre-charge is low on blade,E-2412,
+CS-2023-00543,BW40,2023-12-23,2023-12-26,Resolved,P1,22-20,Turbine BW40 has E-2205. Our CMS provider reports a bearing defect,E-2205,
+CS-2023-00544,BW12,2023-12-24,,Open,P3,33-10,"Turbine BW12 has E-3301: CMS sensor open, the cable at the gearbox is chafed",e-3301,
+CS-2023-00545,BW84,2023-12-25,2024-01-17,Closed,P3,21-20,"Bearing temperature alarm (E-2103) on BW84, high-speed side",e-2103;e-2104,
+CS-2023-00546,BW80,2023-12-25,2024-01-01,Resolved,P3,22-10,On BW80 the generator stator temperature of phase U is reading high (E-2203),E-2203,
+CS-2023-00547,BW119,2023-12-28,,Open,P3,28-20,Turbine BW119 lost communication with E-2804,e-2804;e-2805,
+CS-2023-00548,BW32,2023-12-28,2024-02-16,Resolved,P3,21-30,BW32 reports E-2107. We hear a clicking noise from the gearbox output at every,E-2107,SB-21-002
+CS-2023-00549,BW54,2023-12-29,2024-02-16,Closed,P3,23-20,On BW54 the converter pre-charge fails (E-2304) and we can hear the pre-charge,E-2304,
+CS-2023-00550,BW68,2023-12-29,2024-02-08,Closed,P3,24-20,We get E-2405 on BW68. The pitch bearing seal on blade A is pushed out,e-2405,
+CS-2023-00551,BW64,2023-12-29,,Open,P3,24-10,BW64 reports E-2403; the pitch pressure in the hub drops slowly and we found oil,E-2403;E-2412,
+CS-2023-00552,BW88,2023-12-30,,Open,P3,24-20,We have E-2404 on BW88. Pitch bearing friction torque exceeds the limit,E-2404,

@@ -1,0 +1,949 @@
+message_id,case_id,author,sent,body
+MSG-000016,CS-2025-00373,Operator,2025-10-03T22:12:00Z,"Hello Boreal support,
+
+Great, thank you for the explanation. Case can be closed.
+
+Regards,
+Sinead Sorensen
+O&M Engineer, Blackmoss Ridge
+Sorrel Wind Holdings
+Tel. +44 23 086262"
+MSG-000045,CS-2025-00382,Operator,2025-10-25T03:04:00Z,"Hello support desk,
+
+Thank you, the turbine is back in production and the alarm has not returned.
+
+Thanks and regards,
+Casimir Kowalczyk
+Site Manager, Grandview Mesa
+Aurora Borealis Power
+Tel. +1 22 792219"
+MSG-000090,CS-2025-00316,Support,2025-10-06T14:51:00Z,"Hello again,
+
+Closing note. New converetr CT-5978-E installed. Case closed.
+
+Kind regards,
+Tobias Lindgren
+Boreal Wind Systems Fleet Support Desk"
+MSG-000166,CS-2025-00368,Operator,2025-10-06T16:09:00Z,"Some additional information:
+
+Attached is the bolt tension report. The bolts were last checked at commissioning. The bearing itself shows no play.
+Affected part(s): PT-7287-D, PT-7648-H.
+Note that the pitch bearing grease (PT2500E) had been exchanged earlier this year.
+
+Regards,
+Casimir Nieminen
+Site Manager, Clonmany Hill
+Mistral Verde
+Tel. +353 19 628598"
+MSG-000287,CS-2025-00393,Support,2025-10-03T12:45:00Z,"Hello again,
+
+As agreed, the fan motor CL7720F was replaced; the heat exchanger cools normally.
+
+With kind regards,
+Lars Vangsnes
+Boreal Wind Systems Fleet Support Desk"
+MSG-000301,CS-2025-00403,Operator,2025-10-20T02:03:00Z,"Some additional information:
+
+The trailing edge of blade A is open over 4 cm at 20 m from the root. The bonding paste RB 9385 G is visibly cracked. Water drains out of the blade.
+Reference part number(s): RB-9385-G.
+The technician also inspected the blade repair resin kit (RB 5328 F) because it is in the same assembly.
+
+Regards,
+Rasmus Castellano
+Site Manager, Kaipara Heights
+Westmoor Green Power
+Tel. +64 80 923435"
+MSG-000397,CS-2025-00398,Support,2025-10-05T00:29:00Z,"Dear customer,
+
+We have reviewed the logs you sent. The increased ripple, the reduced capacitance and the bulged cans confirm ageing of the DC link capacitor bank CV-9135-B. Replace the complete bank; mixing old and new cans is not recommended.
+For your records the part reference is CV 9135 B.
+Note that the power module heat sink (CV-3042-D) had been exchanged earlier this year.
+Note that the dc link voltage sensor (CV9578H) had been exchanged earlier this year.
+
+With kind regards,
+Henrik Dahl
+Boreal Wind Systems Fleet Support Desk"
+MSG-000516,CS-2025-00404,Operator,2025-10-09T02:42:00Z,"Further to my previous message,
+
+The pinion was replaced 8 years ago. Grease type is correct.
+For your records the part reference is YW3536G.
+The technician also inspected the yaw drive oil seal (YW 8154 G) because it is in the same assembly.
+
+Kind regards,
+Ylva Drummond
+Maintenance Supervisor, Store Rev
+Tarnhelm Energy
+Tel. +45 43 586980"
+MSG-000538,CS-2025-00316,Support,2025-10-03T07:42:00Z,"Dear customer,
+
+Based on the information provided, the converter CT5978E must be replaced. Order the current type, the old one is obsolete.
+Material: CT-5978-E.
+
+Kind regards,
+Tobias Lindgren
+Boreal Wind Systems Fleet Support Desk"
+MSG-000594,CS-2025-00388,Operator,2025-10-22T02:52:00Z,"Hi Boreal team,
+
+Thanks for the quick support. We confirm the issue is resolved on our side.
+
+Kind regards,
+Sinead Sorensen
+Asset Manager, Blackmoss Ridge
+Sorrel Wind Holdings
+Tel. +44 23 086262"
+MSG-000607,CS-2025-00365,Support,2025-10-11T15:16:00Z,"Dear customer,
+
+As agreed, fan motor replaced under warranty.
+
+Best regards,
+Saoirse Byrne
+Fleet Support, Boreal Wind Systems"
+MSG-000634,CS-2025-00259,Support,2025-10-13T23:03:00Z,"Hello again,
+
+Summary of the corrective action: bushings exchanged and the oil leak at the gearbox fixed. No further E-2110 alarms after 8 weeks.
+
+Best regards,
+Lars Vangsnes
+Boreal Wind Systems - Fleet Support"
+MSG-000708,CS-2025-00384,Operator,2025-10-15T11:33:00Z,"Following your request:
+
+We replaced the resistor as a first guess, no change. The pre-charge contactor clicks several times before the voltage comes up.
+Reference part number(s): CV9135B.
+
+Kind regards,
+Freja Nieminen
+Maintenance Supervisor, Skarvheia
+Northwind Renewables
+Tel. +47 54 897738"
+MSG-000732,CS-2025-00349,Operator,2025-10-09T17:51:00Z,"Hi Boreal team,
+
+Thanks, that solved it. We will monitor over the coming weeks.
+
+Best regards,
+Dorota Wojcik
+Asset Manager, Baltic Reach
+Caldera Energy
+Tel. +372 71 708242"
+MSG-000889,CS-2025-00377,Support,2025-10-03T18:08:00Z,"Dear customer,
+
+After analysis of the attached files: the pad measuerments confirm worn yaw brake pads YW 6267 H. Replace the complete set on all calipers and check the disc for scoring depth; the hydraulics are fine.
+Part numbers involved: YW6267H, YW3674B.
+
+Kind regards,
+Jonas Weber
+Fleet Support, Boreal Wind Systems"
+MSG-000947,CS-2025-00336,Support,2025-10-13T00:06:00Z,"Hello again,
+
+Resolution: new elastomer bushings GB 2333 A and torque arm pins installed. The alignment was checked with laser equipment, all within tolerance.
+
+Kind regards,
+Priya Raman
+Fleet Support, Boreal Wind Systems"
+MSG-001143,CS-2025-00345,Support,2025-10-03T03:47:00Z,"Dear customer,
+
+To close this case: grout repaired and the drainage improved.
+
+With kind regards,
+Saoirse Byrne
+Boreal Wind Systems - Fleet Support"
+MSG-001227,CS-2025-00262,Support,2025-10-07T09:42:00Z,"Hello again,
+
+Resolution: the hose assembly HY-8385-B was replaced and the oil topped up; no further leakage.
+
+Best regards,
+Amara Osei
+Boreal Wind Systems Fleet Support Desk"
+MSG-001379,CS-2025-00390,Support,2025-10-11T10:43:00Z,"Hello,
+
+Based on the information provided, this is a failed accumulator bladder PT-6060-E. Refilling nitrogen does not help. The pressure switch and the charging valve are fine.
+Affected part(s): PT6060E, PT2284A.
+The accumulator pressure switch (PT-4738-D) was replaced at the same time as a precaution.
+
+With kind regards,
+Priya Raman
+Boreal Wind Systems Fleet Support Desk"
+MSG-001415,CS-2025-00395,Operator,2025-10-08T05:42:00Z,"Is there any news? We would like to plan the crane.
+
+Regards,
+Jorunn Mbeki
+Site Manager, Grandview Mesa
+Aurora Borealis Power
+Tel. +1 22 792219"
+MSG-001501,CS-2025-00376,Support,2025-10-07T20:24:00Z,"Good afternoon,
+
+We have reviewed the logs you sent. Oil at the gas side confirms a ruptured bladder in the pitch accumulator PT6060E. Replace the accumulator or the bladder kit and re-charge with nitrogen.
+Reference part number(s): PT 6060 E, PT 2284 A.
+
+Regards,
+Lars Vangsnes
+Fleet Support, Boreal Wind Systems"
+MSG-001690,CS-2025-00390,Support,2025-10-11T22:56:00Z,"Hello again,
+
+Closing note. The pitch accumulator PT 6060 E was replaced and charged; the emergency run test passes in 8 seconds.
+The accumulator charging valve (PT 8526 D) was replaced at the same time as a precaution.
+
+With kind regards,
+Priya Raman
+Boreal Wind Systems Fleet Support Desk"
+MSG-001799,CS-2025-00318,Support,2025-10-12T22:23:00Z,"Hello again,
+
+To close this case: new impeller CL 7153 C and expansion vessel fitted. Case closed.
+
+Best regards,
+Priya Raman
+Boreal Wind Systems - Fleet Support"
+MSG-001875,CS-2025-00268,Support,2025-10-04T18:15:00Z,"Hello again,
+
+Resolution: blade B reapired and taped, A and C taped as a precaution. Resolved after 9 weeks.
+
+Best regards,
+Saoirse Byrne
+Boreal Wind Systems - Fleet Support"
+MSG-001886,CS-2025-00399,Support,2025-10-13T06:14:00Z,"Hello again,
+
+After analysis of the attached files: the converter CT 5978 E must be replaced. Order the current type, the old one is obsolete.
+Affected part(s): CT-5978-E.
+Note that the fibre optic patch cable (CT-5629-G) had been exchanged earlier this year.
+
+Kind regards,
+Lars Vangsnes
+Fleet Support, Boreal Wind Systems"
+MSG-001964,CS-2025-00386,Support,2025-10-05T04:52:00Z,"Good afternoon,
+
+To close this case: new capacitor bank CV9135B installed and the DC link re-formed. WTG back in operation after 3 days.
+
+Kind regards,
+Henrik Dahl
+Fleet Support, Boreal Wind Systems"
+MSG-001981,CS-2025-00395,Support,2025-10-11T14:51:00Z,"Hello again,
+
+After analysis of the attached files: the slow DC link rise and the burnt contacts confirm a failing pre-charge contactor CV1123B. Replace it; the resistor is fine as long as it is not discoloured.
+Reference part number(s): CV 1123 B.
+Note that the igbt power module generator side (CV-2023-C) had been exchanged earlier this year.
+
+Regards,
+Jonas Weber
+Boreal Wind Systems - Fleet Support"
+MSG-002231,CS-2025-00396,Support,2025-10-01T15:41:00Z,"Hello again,
+
+Resolution: bearing exchange completed by the service team, old bearing showed inner race spalling. Vibrations and temperature within limits.
+
+With kind regards,
+Priya Raman
+Boreal Wind Systems - Fleet Support"
+MSG-002384,CS-2025-00377,Support,2025-10-13T22:05:00Z,"Hello again,
+
+Resolution: pads exchanged and the brake disc cleaned. Resolved after 2 weeks.
+
+Kind regards,
+Jonas Weber
+Fleet Support, Boreal Wind Systems"
+MSG-002385,CS-2025-00367,Support,2025-10-07T02:28:00Z,"Hello again,
+
+Our engineering team has looked at this. Root cause: system accumulator HY 5423 B bladder rupture. The pump cycling and the slow brake release are consequences.
+Reference part number(s): HY-5423-B, HY-8804-H.
+
+Best regards,
+Amara Osei
+Boreal Wind Systems Fleet Support Desk"
+MSG-002443,CS-2025-00396,Operator,2025-10-03T08:48:00Z,"Hello Boreal support,
+
+Many thanks. The turbine has been running without the alarm since the repair.
+
+Kind regards,
+Ylva Kristiansen
+Technical Lead, Blackmoss Ridge
+Sorrel Wind Holdings
+Tel. +44 23 086262"
+MSG-002609,CS-2025-00387,Support,2025-10-05T18:08:00Z,"Hello again,
+
+Based on the information provided, the planet stage vibrations is caused by the upwind carrier bearing GB-5087-C. Continue at reduced load and send the oil sample results for the ferrous content.
+For your records the part reference is GB5087C.
+Note that the bearing spacer sleeve (GB-8869-C) had been exchanged earlier this year.
+We also noticed the planet wheel bearing (GB 6596 D) shows wear and have added it to the next service.
+
+Best regards,
+Ciara Walsh
+Fleet Support, Boreal Wind Systems"
+MSG-002623,CS-2025-00390,Operator,2025-10-13T09:56:00Z,"Dear Boreal Wind Systems support,
+
+Understood, thanks. We have scheduled the work with our service team.
+
+Thanks and regards,
+Ulla Ferreira
+O&M Engineer, Schwarzer Berg
+Sorrel Wind Holdings
+Tel. +49 73 368308"
+MSG-002664,CS-2025-00406,Support,2025-10-09T09:49:00Z,"Dear Rasmus Dubois,
+
+We confirm receipt of your message. The case is now with our gearbox support engineers.
+Can you attach the high-resolution data recorder file around the trip and confirm the current turbine status?
+
+Best regards,
+Priya Raman
+Fleet Support, Boreal Wind Systems"
+MSG-002743,CS-2025-00384,Support,2025-11-05T16:09:00Z,"Dear customer,
+
+Resolution: bank replaced and the voltage sensor recalibrated. Resolved.
+
+With kind regards,
+Saoirse Byrne
+Boreal Wind Systems Fleet Support Desk"
+MSG-002764,CS-2025-00404,Support,2025-10-06T14:35:00Z,"Hello Ylva,
+
+Your case has been registered. A yaw system engineer has been assigned and will revert shortly.
+Could you please upload the 10-minute SCADA data and the alarm log for the 48 hours before the event?
+
+Kind regards,
+Priya Raman
+Fleet Support, Boreal Wind Systems"
+MSG-002777,CS-2025-00358,Support,2025-10-20T18:59:00Z,"Hello,
+
+As agreed, new coil HY-3573-C fitted and the connector sealed. Case closed.
+
+Regards,
+Matteo Fiorini
+Boreal Wind Systems Fleet Support Desk"
+MSG-002996,CS-2025-00403,Support,2025-10-13T06:35:00Z,"Hello,
+
+Your case has been registered. A rotor and blades engineer has been assigned and will revert shortly.
+Could you please upload the 10-minute SCADA data and the alarm log for the 48 hours before the event?
+We plan to provide you with an answer by 15-Oct-2025 06:00 (UTC).
+
+Kind regards,
+Ingrid Solberg
+Boreal Wind Systems - Fleet Support"
+MSG-003085,CS-2025-00391,Support,2025-10-01T16:44:00Z,"Dear Gunnar Okonkwo-Berg,
+
+We confirm receipt of your message. The case is now with our converter support engineers.
+Please send us the event log export from the turbine controller and photos of the affected component, if accessible.
+
+Kind regards,
+Saoirse Byrne
+Boreal Wind Systems Fleet Support Desk"
+MSG-003219,CS-2025-00296,Support,2025-10-04T04:26:00Z,"Hello again,
+
+To close this case: the customer replaced the pad and, as a precaution, the grid-side module. Temperatures normal.
+While on site we also checked the power module heat sink (CV 3042 D); no findings.
+
+Best regards,
+Jonas Weber
+Boreal Wind Systems Fleet Support Desk"
+MSG-003299,CS-2025-00351,Support,2025-10-11T18:33:00Z,"Good afternoon,
+
+Based on the information provided, the receptor RB 2268 B did its job but is now damaged. Replace and inspect the tip for delamination.
+For your records the part reference is RB 2268 B, RB 9385 G.
+A new blade repair resin kit (RB-5328-F) was fitted during the same visit.
+Service bulletin SB-27-001 applies here; the kit can be ordered through your service contract.
+
+Regards,
+Ingrid Solberg
+Fleet Support, Boreal Wind Systems"
+MSG-003317,CS-2025-00397,Support,2025-10-02T10:40:00Z,"Hello again,
+
+We have reviewed the logs you sent. The planet stage vibration is caused by the upwind carrier bearing. Continue at reduced load and send the oil sample results for the ferrous content.
+The component concerned is the planet carrier bearing.
+
+Best regards,
+Amara Osei
+Fleet Support, Boreal Wind Systems"
+MSG-003329,CS-2025-00368,Support,2025-10-17T19:57:00Z,"Hello again,
+
+Closing note. New bolt set PT7287D fitted on blade A, ultrasonic check passed. Case closed.
+
+Kind regards,
+Tobias Lindgren
+Boreal Wind Systems - Fleet Support"
+MSG-003336,CS-2025-00405,Operator,2025-10-03T04:05:00Z,"Hi Boreal team,
+
+Many thanks. The turbine has been running without the alarm since the repair.
+
+Thanks and regards,
+Birgit Castellano
+Control Room Operator, Serra da Brisa
+Lowland Wind Cooperative
+Tel. +351 31 759109"
+MSG-003349,CS-2025-00401,Support,2025-10-21T13:35:00Z,"Dear customer,
+
+After analysis of the attached files: this is a solenoid coil HY-3573-C with shorted or open winidngs. Replace it and check the connector seal.
+Affected part(s): HY-3573-C, HY-1724-H.
+
+Regards,
+Priya Raman
+Fleet Support, Boreal Wind Systems"
+MSG-003390,CS-2025-00387,Support,2025-10-01T18:07:00Z,"Dear Casimir Nieminen,
+
+Your case has been registered. A gearbox engineer has been assigned and will revert shortly.
+Could you please upload the 10-minute SCADA data and the alarm log for the 48 hours before the event?
+We plan to provide you with an answer by 04-Oct-2025 18:00 (UTC).
+
+Best regards,
+Ciara Walsh
+Fleet Support, Boreal Wind Systems"
+MSG-003395,CS-2025-00402,Support,2025-10-14T20:14:00Z,"Hello,
+
+We have reviewed the logs you sent. Root cause: hydraulic pump HY1724H internal leakage. Replace pump and coupling; take an oil sample to check for pump debris.
+Part numbers involved: HY 1724 H.
+
+Best regards,
+Lars Vangsnes
+Fleet Support, Boreal Wind Systems"
+MSG-003450,CS-2025-00345,Operator,2025-10-04T01:23:00Z,"Dear support team,
+
+Thanks for the quick support. We confirm the issue is resolved on our side.
+
+Best regards,
+Brigid Ivanova
+Site Manager, Kvarnberget
+Caldera Energy
+Tel. +46 21 434391"
+MSG-003485,CS-2025-00399,Support,2025-10-15T15:48:00Z,"Dear customer,
+
+Resolution: new converter CT 5978 E installed. Case closed.
+
+Kind regards,
+Lars Vangsnes
+Fleet Support, Boreal Wind Systems"
+MSG-003489,CS-2025-00402,Operator,2025-10-16T07:17:00Z,"Dear support team,
+
+Confirmed, the fix worked. You can close the case.
+
+Kind regards,
+Ulla Schadeberg
+Maintenance Supervisor, Dithmarscher Koog
+Lowland Wind Cooperative
+Tel. +49 54 046219"
+MSG-003533,CS-2025-00318,Support,2025-10-06T13:02:00Z,"Hello,
+
+Based on the information provided, the rattling and the eroded impeller CL7153C point to cavitation after the expansion vessel lost its pre-charge. Replace the impeller and re-charge the vessel.
+Part numbers involved: CL 7153 C, CL 7284 C.
+
+Best regards,
+Priya Raman
+Boreal Wind Systems - Fleet Support"
+MSG-003561,CS-2025-00332,Operator,2025-10-11T13:53:00Z,"Hello Boreal support,
+
+Many thanks. The turbine has been running without the alarm since the repair.
+
+Best regards,
+Freja Vasquez
+Maintenance Supervisor, Wysoka Grzeda
+Dunlin Offshore
+Tel. +48 20 011101"
+MSG-003590,CS-2025-00402,Operator,2025-10-10T08:27:00Z,"Following your request:
+
+Pump run time 4 minutes per hour against 10 on the sister turbine. Pressure build-up from 120 to 180 bar takes 90 seconds, used to be 20. No leaks found. Filter is clean.
+For your records the part reference is HY1724H.
+
+Kind regards,
+Ulla Schadeberg
+Maintenance Supervisor, Dithmarscher Koog
+Lowland Wind Cooperative
+Tel. +49 54 046219"
+MSG-003733,CS-2025-00387,Support,2025-10-11T12:57:00Z,"Good afternoon,
+
+As agreed, gearbox exchanged under warranty, the removed unit confirmed spalling on the carrier bearing GB5087C. Vibration and particle count back to baseline.
+Note that the planet wheel bearing (GB 6596 D) had been exchanged earlier this year.
+
+Best regards,
+Ciara Walsh
+Fleet Support, Boreal Wind Systems"
+MSG-003765,CS-2025-00372,Operator,2025-10-02T06:33:00Z,"Dear Boreal Wind Systems support,
+
+Thanks for the quick support. We confirm the issue is resolved on our side.
+
+Thanks and regards,
+Dagny Kowalczyk
+O&M Engineer, Polder Oostwaard
+Dunlin Offshore
+Tel. +31 49 034518"
+MSG-003787,CS-2025-00386,Operator,2025-10-24T11:01:00Z,"Hello Boreal support,
+
+Thanks, that solved it. We will monitor over the coming weeks.
+
+Best regards,
+Ulla Schadeberg
+Site Manager, Dithmarscher Koog
+Lowland Wind Cooperative
+Tel. +49 54 046219"
+MSG-003789,CS-2025-00407,Support,2025-10-03T14:19:00Z,"Hello Freja,
+
+Thank you for your request, we have registered it under this case and assigned it to the generator team.
+To proceed we need the fault buffer export and, if possible, a short video or photos from the nacelle.
+We plan to provide you with an answer by 07-Oct-2025 14:00 (UTC).
+
+Kind regards,
+Saoirse Byrne
+Fleet Support, Boreal Wind Systems"
+MSG-003867,CS-2025-00401,Operator,2025-10-05T22:25:00Z,"Quick update.
+
+The valve switches at the 8th attempt. Coil voltage is correct at 24 V. Oil is clean.
+Affected part(s): HY 3573 C, HY 1724 H.
+
+Cheers,
+Gunnar Wojcik
+Site Manager, Haugaland Nord
+Greywater Energy
+Tel. +47 26 999045"
+MSG-004053,CS-2025-00356,Support,2025-10-04T18:13:00Z,"Hello,
+
+Resolution: new main filter GB-4617-G installed, oil sample taken and sent to the laboratory. No further E-2103 alarms since the change.
+Note that the offline filter cartridge (GB-4847-E) had been exchanged earlier this year.
+
+Kind regards,
+Priya Raman
+Boreal Wind Systems - Fleet Support"
+MSG-004094,CS-2025-00245,Operator,2025-10-01T09:24:00Z,"Good morning,
+
+Understood, thanks. We have scheduled the work with our service team.
+
+Best regards,
+Ola Wojcik
+Control Room Operator, Slieve Dara
+Westmoor Green Power
+Tel. +353 26 407856"
+MSG-004121,CS-2025-00401,Support,2025-10-02T22:14:00Z,"Dear Gunnar Wojcik,
+
+Thank you for your request, we have registered it under this case and assigned it to the hydraulics team.
+Please provide the alarm list, the last service report and the serial number plate photo of the component.
+We plan to provide you with an answer by 06-Oct-2025 22:00 (UTC).
+
+Regards,
+Priya Raman
+Fleet Support, Boreal Wind Systems"
+MSG-004134,CS-2025-00293,Operator,2025-10-04T14:13:00Z,"Hello,
+
+Thanks, that solved it. We will monitor over the coming weeks.
+
+Kind regards,
+Ylva Kristiansen
+Technical Lead, Blackmoss Ridge
+Sorrel Wind Holdings
+Tel. +44 23 086262"
+MSG-004144,CS-2025-00407,Operator,2025-10-04T05:56:00Z,"Please let us know when we can expect the analysis.
+
+Thanks and regards,
+Freja Vasquez
+Asset Manager, Wysoka Grzeda
+Dunlin Offshore
+Tel. +48 20 011101"
+MSG-004240,CS-2025-00301,Operator,2025-10-12T03:39:00Z,"Hello Boreal support,
+
+Understood, thanks. We have scheduled the work with our service team.
+
+Best regards,
+Callum Okonkwo-Berg
+Technical Lead, Monte Cardo
+Greywater Energy
+Tel. +39 73 052155"
+MSG-004308,CS-2025-00407,Support,2025-10-14T10:15:00Z,"Dear customer,
+
+Thank you for the data. The spectrum and the worn grounding brush point to electrical pitting (fluting) of the NDE generator bearing GN7051D. The bearing must be replaced and the shaft grounding brush renewed; check the insulation sleeve.
+Reference part number(s): GN7051D, GN6075B.
+
+Kind regards,
+Saoirse Byrne
+Fleet Support, Boreal Wind Systems"
+MSG-004347,CS-2025-00382,Support,2025-10-11T23:17:00Z,"Hello again,
+
+Summary of the corrective action: the yaw drive pinion YW-4987-F was replaced and the backlash set; yawing is quiet again.
+
+With kind regards,
+Ingrid Solberg
+Boreal Wind Systems - Fleet Support"
+MSG-004463,CS-2025-00351,Support,2025-10-20T12:00:00Z,"Good afternoon,
+
+Resolution: the receptor tip RB2268B was replaced and the tip laminate repaired; conductor test passed.
+
+Regards,
+Ingrid Solberg
+Fleet Support, Boreal Wind Systems"
+MSG-004483,CS-2025-00403,Support,2025-10-22T03:42:00Z,"Dear customer,
+
+Our engineering team has looked at this. Root cause: trailing edge bond (RB-9385-G) failure near max chord. Inspect the shear web bond as well.
+Affected part(s): RB-9385-G.
+
+Kind regards,
+Ingrid Solberg
+Boreal Wind Systems - Fleet Support"
+MSG-004590,CS-2025-00379,Operator,2025-10-02T06:00:00Z,"Dear support team,
+
+Thank you, the turbine is back in production and the alarm has not returned.
+
+Cheers,
+Helena Ferreira
+Site Manager, Tangaroa Flats
+Bluecrest Power
+Tel. +64 22 098658"
+MSG-004601,CS-2025-00358,Support,2025-10-13T16:47:00Z,"Hello Gunnar,
+
+Your case has been registered. A hydraulics engineer has been assigned and will revert shortly.
+Please confirm whether the turbine is currently stopped and attach the controller log files.
+We plan to provide you with an answer by 15-Oct-2025 16:00 (UTC).
+
+Regards,
+Matteo Fiorini
+Boreal Wind Systems Fleet Support Desk"
+MSG-004680,CS-2025-00376,Operator,2025-10-01T06:54:00Z,"Quick update.
+
+Nitrogen pre-charge measured 7 bar, should be 90 bar. When we opened the charging valve, hydraulic oil came out, so the bladder is damaged.
+Part numbers involved: PT 6060 E, PT 2284 A.
+We also noticed the accumulator charging valve (PT-8526-D) shows wear and have added it to the next service.
+Note that the accumulator pressure switch (PT4738D) had been exchanged earlier this year.
+
+Thanks and regards,
+Klaas Schadeberg
+Technical Lead, Lysa Polana
+Dunlin Offshore
+Tel. +48 25 078486"
+MSG-004764,CS-2025-00400,Operator,2025-10-06T13:04:00Z,"Further to my previous message,
+
+The vibration time signal shows an impact once per high-speed shaft revolution. Borescope on the HSS pinion GB 7252 E found a crack at the tooth root of one tooth. Pictures attached.
+Affected part(s): GB-7252-E, GB-1360-G.
+
+Kind regards,
+Ylva Drummond
+Technical Lead, Store Rev
+Tarnhelm Energy
+Tel. +45 43 586980"
+MSG-005093,CS-2025-00395,Operator,2025-10-15T17:33:00Z,"Hello Boreal support,
+
+Thanks, that solved it. We will monitor over the coming weeks.
+
+Regards,
+Jorunn Mbeki
+Site Manager, Grandview Mesa
+Aurora Borealis Power
+Tel. +1 22 792219"
+MSG-005109,CS-2025-00336,Operator,2025-10-18T06:02:00Z,"Hello Boreal support,
+
+Thanks for the quick support. We confirm the issue is resolved on our side.
+
+Kind regards,
+Anders Petrescu
+Asset Manager, Baltic Reach
+Caldera Energy
+Tel. +372 71 708242"
+MSG-005177,CS-2025-00365,Operator,2025-10-13T08:46:00Z,"Good morning,
+
+Understood, thanks. We have scheduled the work with our service team.
+
+Best regards,
+Aurelio Rasmussen
+Asset Manager, Les Vents de Caux
+Fjordkraft Vind
+Tel. +33 86 072975"
+MSG-005206,CS-2025-00339,Support,2025-10-05T15:47:00Z,"Good afternoon,
+
+Closing note. Repair done by the service team, the gearbox support dampers were re-torqued at the same time. Turbine in operation.
+
+Kind regards,
+Henrik Dahl
+Boreal Wind Systems - Fleet Support"
+MSG-005345,CS-2025-00363,Support,2025-10-02T14:59:00Z,"Good afternoon,
+
+After analysis of the attached files: the gear mesh sidebands are typical for flank damage on the planet wheel GB 1360 G; the carrier bearing is not involved. Keep the turbine under 80% load.
+Parts: GB1360G, GB7252E.
+The hss output shaft (GB6711H) was replaced at the same time as a precaution.
+Note that the planet carrier (GB5485A) had been exchanged earlier this year.
+
+Kind regards,
+Tobias Lindgren
+Boreal Wind Systems Fleet Support Desk"
+MSG-005421,CS-2025-00400,Support,2025-10-04T16:29:00Z,"Dear Ylva Drummond,
+
+Your case has been registered. A gearbox engineer has been assigned and will revert shortly.
+Could you please upload the 10-minute SCADA data and the alarm log for the 48 hours before the event?
+
+With kind regards,
+Priya Raman
+Fleet Support, Boreal Wind Systems"
+MSG-005514,CS-2025-00327,Support,2025-10-06T17:54:00Z,"Hello again,
+
+Closing note. Bearing GN-7051-D exchanged up-tower, the old bearing showed fluting on the outer race. Grounding brush renewed. Case closed.
+We also noticed the generator bearing grease cartridge (GN7796F) shows wear and have added it to the next service.
+
+With kind regards,
+Matteo Fiorini
+Boreal Wind Systems Fleet Support Desk"
+MSG-005524,CS-2025-00391,Operator,2025-10-09T03:57:00Z,"Following your request:
+
+After a power cycle the converter runs for a few hours. The fibre optic link to the driver was cleaned, no improvement. The IGBT was not relpaced.
+Material: CV 2864 D.
+
+Best regards,
+Gunnar Okonkwo-Berg
+Maintenance Supervisor, Tangaroa Flats
+Bluecrest Power
+Tel. +64 22 098658"
+MSG-005564,CS-2025-00406,Operator,2025-10-13T15:13:00Z,"Update from site:
+
+The vibration grows with torque, not with speed. The gearbox was never flushed after the initial run-in. The inspection cover was opened and the planet teeth look dull.
+Material: GB7252E, GB1360G.
+
+Best regards,
+Rasmus Dubois
+Maintenance Supervisor, Col du Griffon
+Sorrel Wind Holdings
+Tel. +33 23 055679"
+MSG-005775,CS-2025-00289,Support,2025-10-02T10:16:00Z,"Good afternoon,
+
+Summary of the corrective action: repair done by the service team, the gearbox support dampers were re-torqued at the same time. Turbine in operation.
+
+Best regards,
+Amara Osei
+Boreal Wind Systems - Fleet Support"
+MSG-005782,CS-2025-00391,Support,2025-11-03T16:35:00Z,"Hello,
+
+Closing note. Board replaced under warranty and the generator-side IGBT module exchanged as well because the diode test failed. Resolved.
+
+Kind regards,
+Saoirse Byrne
+Boreal Wind Systems Fleet Support Desk"
+MSG-005795,CS-2025-00247,Operator,2025-10-13T15:53:00Z,"Hello,
+
+Understood, thanks. We have scheduled the work with our service team.
+
+Regards,
+Brigid Wojcik
+Technical Lead, Pohjanlahti
+Kalevala Renewables
+Tel. +358 26 760479"
+MSG-005977,CS-2025-00301,Support,2025-10-05T02:49:00Z,"Hello again,
+
+Summary of the corrective action: the encoder and the coupling were exchanged and the mounting flange re-torqued; the speed signal is stable and the alarm has not returned.
+
+With kind regards,
+Amara Osei
+Boreal Wind Systems - Fleet Support"
+MSG-006120,CS-2025-00360,Support,2025-10-03T05:19:00Z,"Hello again,
+
+As agreed, new stator temperature sensor installed and calibrated against a reference. Resolved after 7 days of monitoring.
+
+Regards,
+Henrik Dahl
+Fleet Support, Boreal Wind Systems"
+MSG-006164,CS-2025-00404,Support,2025-10-10T01:57:00Z,"Good afternoon,
+
+Resolution: new pinion YW3536G fitted and adjusted. Case closed.
+
+Kind regards,
+Priya Raman
+Fleet Support, Boreal Wind Systems"
+MSG-006201,CS-2025-00367,Support,2025-10-10T14:09:00Z,"Hello,
+
+Summary of the corrective action: accumulator exchanegd by the service team, pressure drop rate 0.5 bar per minute. Resolved after 7 weeks.
+
+Best regards,
+Amara Osei
+Boreal Wind Systems Fleet Support Desk"
+MSG-006408,CS-2025-00388,Support,2025-10-08T04:43:00Z,"Good afternoon,
+
+After analysis of the attached files: random trigegring with a worn trigger spring and flat rollers confirms a worn safety brake TW3482A. Replace the brake unit; the rope is fine.
+For your records the part reference is TW-3482-A.
+Note that the tower flange nut (TW3204C) had been exchanged earlier this year.
+Note that the lift traction rope (TW-6706-A) had been exchanged earlier this year.
+
+With kind regards,
+Ciara Walsh
+Boreal Wind Systems - Fleet Support"
+MSG-006413,CS-2025-00358,Operator,2025-10-16T15:07:00Z,"Following your request:
+
+Pressure drop rate 8 bar per minute with all consumers closed. The valves hold when isolated. Pump cycles 20 times per hour.
+For your records the part reference is HY 3573 C, HY 1724 H.
+
+Kind regards,
+Gunnar Wojcik
+Asset Manager, Haugaland Nord
+Greywater Energy
+Tel. +47 26 999045"
+MSG-006429,CS-2025-00384,Support,2025-10-15T07:20:00Z,"Hello,
+
+Your case has been registered. A converter engineer has been assigned and will revert shortly.
+Can you attach the high-resolution data recorder file around the trip and confirm the current turbine status?
+We plan to provide you with an answer by 17-Oct-2025 07:00 (UTC).
+
+With kind regards,
+Saoirse Byrne
+Boreal Wind Systems Fleet Support Desk"
+MSG-006542,CS-2025-00398,Operator,2025-10-20T06:47:00Z,"Hello Boreal support,
+
+Thank you, the turbine is back in production and the alarm has not returned.
+
+Best regards,
+Casimir Nieminen
+Control Room Operator, Clonmany Hill
+Mistral Verde
+Tel. +353 19 628598"
+MSG-006548,CS-2025-00358,Support,2025-10-18T18:21:00Z,"Hello,
+
+Based on the information provided, the high coil resistance and the fault moving with the coil confirm a failed sloenoid coil HY-3573-C. Replace the coil; the valve and the block are fine.
+Parts: HY3573C, HY1724H.
+
+Regards,
+Matteo Fiorini
+Boreal Wind Systems Fleet Support Desk"
+MSG-006617,CS-2025-00317,Operator,2025-10-14T01:01:00Z,"Hello,
+
+Thanks for the quick support. We confirm the issue is resolved on our side.
+
+Regards,
+Casimir Nieminen
+Technical Lead, Clonmany Hill
+Mistral Verde
+Tel. +353 19 628598"
+MSG-006758,CS-2025-00368,Support,2025-10-13T09:04:00Z,"Dear customer,
+
+After analysis of the attached files: loss of pretension in the pitch bearing bolt set PT-7287-D causes the ring to deform under load and increases the friction torque. Replace the full bolt set and tension in the prescribed sequence.
+Part numbers involved: PT-7287-D, PT-7648-H.
+This is covered by service bulletin SB-24-002; please apply it before returning the turbine to service.
+
+Kind regards,
+Tobias Lindgren
+Boreal Wind Systems - Fleet Support"
+MSG-006769,CS-2025-00391,Support,2025-10-11T02:34:00Z,"Dear customer,
+
+We have reviewed the logs you sent. Root cause: gate driver board CV2864D failure on the generator-side bridge. This is not a thermal problem. We recommend testing the IGBT before re-enabling.
+Part numbers involved: CV 2864 D.
+
+Kind regards,
+Saoirse Byrne
+Boreal Wind Systems Fleet Support Desk"
+MSG-006781,CS-2025-00384,Support,2025-10-30T05:12:00Z,"Dear customer,
+
+Thank you for the data. The measurements match a worn capacitor bank CV-9135-B; we have replaced 8 banks of this age in the fleet. Please order the complete kit.
+Parts: CV-9135-B.
+
+With kind regards,
+Saoirse Byrne
+Boreal Wind Systems Fleet Support Desk"
+MSG-006788,CS-2025-00387,Operator,2025-10-12T06:56:00Z,"Hello Boreal support,
+
+Thank you, the turbine is back in production and the alarm has not returned.
+
+Cheers,
+Casimir Nieminen
+Maintenance Supervisor, Clonmany Hill
+Mistral Verde
+Tel. +353 19 628598"
+MSG-006824,CS-2025-00400,Support,2025-10-10T21:22:00Z,"Dear customer,
+
+Based on the information provided, our gear specialist confirms a tooth root crack on the high-speed pinion GB-7252-E. Please do not restart. The repair can be done up-tower on this gearbox type.
+Affected part(s): GB 7252 E, GB 1360 G.
+We recommend implementing SB-21-001 on all turbines of this type at your site.
+
+With kind regards,
+Priya Raman
+Fleet Support, Boreal Wind Systems"
+MSG-006837,CS-2025-00336,Support,2025-10-04T14:44:00Z,"Good afternoon,
+
+Our engineering team has looked at this. The displacement and the alignment offset are caused by the collapsed bushing GB-2333-A. We recommend replacing both busihngs and inspecting the torque arm pins for wear.
+Affected part(s): GB2333A.
+
+Kind regards,
+Priya Raman
+Fleet Support, Boreal Wind Systems"
+MSG-006841,CS-2025-00261,Support,2025-10-06T14:12:00Z,"Hello again,
+
+Closing note. The oil pump unit was exchanged; pressure at 8 °C is now 3.4 bar and the WTG starts without the E-2102 warning.
+
+With kind regards,
+Lars Vangsnes
+Fleet Support, Boreal Wind Systems"
+MSG-006922,CS-2025-00401,Support,2025-10-26T23:54:00Z,"Dear customer,
+
+To close this case: coil and the directional valve replaced together.
+
+Regards,
+Priya Raman
+Fleet Support, Boreal Wind Systems"
+MSG-006923,CS-2025-00360,Operator,2025-10-10T13:33:00Z,"Dear support team,
+
+Confirmed, the fix worked. You can close the case.
+
+Thanks and regards,
+Brigid Ivanova
+Maintenance Supervisor, Kvarnberget
+Caldera Energy
+Tel. +46 21 434391"
+MSG-006926,CS-2025-00349,Support,2025-10-02T09:15:00Z,"Hello,
+
+As agreed, the trailing edge was re-bonded with RB-9385-G and the blade dried; imbalance cleared.
+
+With kind regards,
+Amara Osei
+Boreal Wind Systems Fleet Support Desk"
+MSG-007092,CS-2025-00382,Support,2025-10-03T23:00:00Z,"Hello,
+
+Thank you for the data. The chipped pinion YW-4987-F must be replaced before it damages the gear ring. Please stop yawing until the repair.
+Affected part(s): YW4987F.
+
+With kind regards,
+Ingrid Solberg
+Boreal Wind Systems - Fleet Support"
+MSG-007107,CS-2025-00388,Support,2025-10-17T16:34:00Z,"Hello again,
+
+Resolution: new brake unit TW3482A fitted. Case closed.
+
+With kind regards,
+Ciara Walsh
+Boreal Wind Systems - Fleet Support"
+MSG-007136,CS-2025-00402,Support,2025-10-02T19:50:00Z,"Hello Ulla,
+
+We confirm receipt of your message. The case is now with our hydraulics support engineers.
+Please provide the alarm list, the last service report and the serial number plate photo of the component.
+
+Best regards,
+Lars Vangsnes
+Fleet Support, Boreal Wind Systems"
+MSG-007217,CS-2025-00378,Support,2025-10-04T03:22:00Z,"Dear customer,
+
+After analysis of the attached files: root cause: heat exchanger fan motor CL7720F bearing and winding damage. The derating is a consequence.
+Material: CL7720F.
+A new heat exchanger fan (CL-5930-C) was fitted during the same visit.
+The technician also inspected the fan speed controller (CL1638D) because it is in the same assembly.
+
+With kind regards,
+Ciara Walsh
+Boreal Wind Systems - Fleet Support"
+MSG-007223,CS-2025-00391,Operator,2025-11-03T19:28:00Z,"Dear support team,
+
+Thanks for the quick support. We confirm the issue is resolved on our side.
+
+Best regards,
+Gunnar Okonkwo-Berg
+Maintenance Supervisor, Tangaroa Flats
+Bluecrest Power
+Tel. +64 22 098658"
+MSG-007266,CS-2025-00404,Support,2025-10-09T18:03:00Z,"Hello,
+
+After analysis of the attached files: the loose pinion YW 3536 G is the cause. Replace it and inspect the gear ring teeth for pitting.
+Parts: YW-3536-G.
+
+Kind regards,
+Priya Raman
+Fleet Support, Boreal Wind Systems"
+MSG-007279,CS-2025-00388,Support,2025-10-07T21:55:00Z,"Dear Sinead Sorensen,
+
+Your case has been registered. A tower and foundation engineer has been assigned and will revert shortly.
+Could you please upload the 10-minute SCADA data and the alarm log for the 48 hours before the event?
+
+With kind regards,
+Ciara Walsh
+Boreal Wind Systems - Fleet Support"
+MSG-007374,CS-2025-00359,Support,2025-10-01T10:00:00Z,"Hello again,
+
+Summary of the corrective action: flow cell cleaned and the sample line re-routed.
+
+With kind regards,
+Henrik Dahl
+Boreal Wind Systems - Fleet Support"
+MSG-007406,CS-2025-00406,Support,2025-10-14T10:26:00Z,"Good afternoon,
+
+After analysis of the attached files: this is a cracked tooth on the HSS pinion GB-7252-E. The oil and the bearings are not the cause. We recommend replacing the pinion together with the output shaft as a matched set.
+Parts: GB 7252 E, GB 1360 G.
+Please refer to SB-21-001, which addresses exactly this issue on your turbine model.
+
+Best regards,
+Priya Raman
+Fleet Support, Boreal Wind Systems"

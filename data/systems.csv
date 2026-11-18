@@ -1,0 +1,41 @@
+section,chapter,section_name,chapter_name
+21-10,21,Lubrication,Gearbox
+21-20,21,Bearings,Gearbox
+21-30,21,Gear stages,Gearbox
+21-40,21,Torque arm and mounting,Gearbox
+22-10,22,Stator and windings,Generator
+22-20,22,Generator bearings,Generator
+22-30,22,Slip rings and brushes,Generator
+22-40,22,Encoder and sensors,Generator
+23-10,23,Power modules,Converter
+23-20,23,DC link and capacitors,Converter
+23-30,23,Grid-side filter and breaker,Converter
+23-40,23,Converter control and firmware,Converter
+24-10,24,Pitch actuators,Pitch system
+24-20,24,Pitch bearings,Pitch system
+24-30,24,Pitch control and sensors,Pitch system
+24-40,24,Pitch backup power,Pitch system
+25-10,25,Yaw drives,Yaw system
+25-20,25,Yaw brakes,Yaw system
+25-30,25,Yaw bearing and gear ring,Yaw system
+26-10,26,Hydraulic power unit,Hydraulics
+26-20,26,Accumulators and valves,Hydraulics
+26-30,26,Hoses and fittings,Hydraulics
+27-10,27,Blade structure,Rotor and blades
+27-20,27,Lightning protection,Rotor and blades
+27-30,27,Hub and blade bolts,Rotor and blades
+28-10,28,Turbine controller,Control system
+28-20,28,SCADA and communication,Control system
+28-30,28,Sensors and anemometry,Control system
+29-10,29,Cooling pumps and circuits,Cooling
+29-20,29,Heat exchangers and fans,Cooling
+29-30,29,Coolant and filters,Cooling
+31-10,31,Tower flanges and bolts,Tower and foundation
+31-20,31,Foundation and anchor,Tower and foundation
+31-30,31,Tower internals,Tower and foundation
+32-10,32,Switchgear and breakers,Electrical cabinet
+32-20,32,Transformer,Electrical cabinet
+32-30,32,"Cabling, terminals and UPS",Electrical cabinet
+33-10,33,Vibration sensors,Condition monitoring
+33-20,33,Oil sensors,Condition monitoring
+33-30,33,CMS data acquisition,Condition monitoring

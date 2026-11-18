@@ -1,0 +1,26 @@
+<Project Sdk="Transpose.Build.Target/26.10.7421">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <NoWarn>1998</NoWarn>          <!-- async methods without await are the norm in node renderers -->
+    <DebugType>None</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <CURIOSITY_URL Condition="'$(CURIOSITY_URL)' == ''">http://localhost:8080/</CURIOSITY_URL>
+  </PropertyGroup>
+
+  <!-- Latest stable versions (Nov 2026). Curiosity.FrontEnd 26.11 is built on Transpose, the successor of h5. -->
+  <ItemGroup>
+    <PackageReference Include="Transpose.BCL" Version="26.11.7972" />
+    <PackageReference Include="Transpose.Core" Version="26.10.7420" />
+    <PackageReference Include="Transpose.Newtonsoft.Json" Version="26.10.7422" />
+    <PackageReference Include="Tesserae" Version="2026.11.73674" />
+    <PackageReference Include="Curiosity.FrontEnd.API" Version="26.11.8126" />
+    <PackageReference Include="Curiosity.FrontEnd.Core" Version="26.11.8126" />
+    <PackageReference Include="Curiosity.FrontEnd.Admin" Version="26.11.8126" />
+    <PackageReference Include="Curiosity.FrontEnd" Version="26.11.8126" />
+  </ItemGroup>
+
+  <!-- Upload after build when an Interface Upload token is set. The token comes from the environment, never from this file. -->
+  <Target Name="UploadFrontEnd" AfterTargets="Build" Condition="'$(CURIOSITY_INTERFACE_TOKEN)' != ''">
+    <Exec Command="curiosity-cli upload-front-end -s $(CURIOSITY_URL) -t $(CURIOSITY_INTERFACE_TOKEN) -p $(ProjectDir)bin/$(Configuration)/netstandard2.0/tps/" EchoOff="true" ContinueOnError="true" />
+  </Target>
+</Project>

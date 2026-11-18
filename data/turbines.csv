@@ -1,0 +1,121 @@
+serial,model,operator,site,commissioned
+BW-000001,B4-140,Lowland Wind Cooperative,Hohe Geest,2018-03-05
+BW-000002,B4-150,Bluecrest Power,Lyngsfjell,2019-11-18
+BW-000003,B3-130,Sorrel Wind Holdings,Ulfborg Mark,2017-01-26
+BW-000004,B6-170,Westmoor Green Power,Kaipara Heights,2020-02-05
+BW-000005,B4-140,Mistral Verde,Kemijoki Tuuli,2018-11-16
+BW-000006,B4-140,Fjordkraft Vind,Les Vents de Caux,2020-12-12
+BW-000007,B3-120,Lowland Wind Cooperative,Cairnwell,2015-07-09
+BW-000008,B6-160,Northwind Renewables,Skarvheia,2021-06-03
+BW-000009,B3-130,Sorrel Wind Holdings,Blackmoss Ridge,2015-10-18
+BW-000010,B6-160,Heathland Wind Partners,Moorbrink,2021-05-24
+BW-000011,B4-140,Sorrel Wind Holdings,Schwarzer Berg,2019-09-22
+BW-000012,B6-160,Kalevala Renewables,Pohjanlahti,2022-04-30
+BW-000013,B6-160,Kalevala Renewables,Pohjanlahti,2022-04-11
+BW-000014,B6-170,Kalevala Renewables,Saaremaa Rand,2021-09-14
+BW-000015,B6-160,Dunlin Offshore,Wysoka Grzeda,2022-12-16
+BW-000016,B6-160,Sorrel Wind Holdings,Schwarzer Berg,2022-09-22
+BW-000017,B3-120,Bluecrest Power,Lyngsfjell,2014-06-01
+BW-000018,B3-130,Altamira Eolica,Vindby Hede,2018-09-07
+BW-000019,B3-120,Dunlin Offshore,Harrow Fell,2016-06-01
+BW-000020,B4-140,Heathland Wind Partners,Moorbrink,2019-09-24
+BW-000021,B4-150,Tarnhelm Energy,Store Rev,2019-11-18
+BW-000022,B6-160,Dunlin Offshore,Wysoka Grzeda,2022-07-12
+BW-000023,B3-130,Sorrel Wind Holdings,Ulfborg Mark,2018-07-24
+BW-000024,B4-140,Westmoor Green Power,Kaipara Heights,2017-01-31
+BW-000025,B6-170,Aurora Borealis Power,Grandview Mesa,2020-05-13
+BW-000026,B3-120,Lowland Wind Cooperative,Cairnwell,2014-05-13
+BW-000027,B4-150,Sorrel Wind Holdings,Ulfborg Mark,2020-01-13
+BW-000028,B6-160,Mistral Verde,Clonmany Hill,2022-09-17
+BW-000029,B3-130,Tarnhelm Energy,Store Rev,2014-10-26
+BW-000030,B4-150,Lowland Wind Cooperative,Dithmarscher Koog,2018-01-04
+BW-000031,B6-170,Bluecrest Power,Tangaroa Flats,2022-08-29
+BW-000032,B4-150,Caldera Energy,Baltic Reach,2020-01-22
+BW-000033,B6-170,Kalevala Renewables,Saaremaa Rand,2020-04-12
+BW-000034,B3-130,Kalevala Renewables,Torsmyra,2018-02-16
+BW-000035,B4-150,Dunlin Offshore,Campo Albor,2018-09-08
+BW-000036,B4-150,Fjordkraft Vind,Les Vents de Caux,2019-11-28
+BW-000037,B3-120,Dunlin Offshore,Campo Albor,2016-02-20
+BW-000038,B6-160,Bluecrest Power,Tangaroa Flats,2020-06-11
+BW-000039,B4-140,Lowland Wind Cooperative,Dithmarscher Koog,2017-07-06
+BW-000040,B4-150,Caldera Energy,Ashcroft Plains,2017-02-19
+BW-000041,B4-150,Northwind Renewables,Plateau de Serres,2020-06-13
+BW-000042,B6-160,Aurora Borealis Power,Piana dei Venti,2022-01-04
+BW-000043,B6-160,Dunlin Offshore,Campo Albor,2020-10-21
+BW-000044,B4-140,Mistral Verde,Kemijoki Tuuli,2017-07-17
+BW-000045,B3-130,Dunlin Offshore,Harrow Fell,2015-04-29
+BW-000046,B4-150,Sorrel Wind Holdings,Col du Griffon,2021-08-16
+BW-000047,B6-160,Fjordkraft Vind,Zeewind Buitengaats,2022-01-07
+BW-000048,B3-120,Lowland Wind Cooperative,Cairnwell,2016-12-04
+BW-000049,B4-150,Greywater Energy,Meseta del Cierzo,2017-12-15
+BW-000050,B4-150,Lowland Wind Cooperative,Serra da Brisa,2018-01-02
+BW-000051,B3-130,Sorrel Wind Holdings,Col du Griffon,2017-12-10
+BW-000052,B3-120,Dunlin Offshore,Harrow Fell,2016-01-17
+BW-000053,B4-150,Greywater Energy,Monte Cardo,2020-10-19
+BW-000054,B3-130,Tarnhelm Energy,Store Rev,2014-11-21
+BW-000055,B3-120,Sorrel Wind Holdings,Blackmoss Ridge,2016-04-13
+BW-000056,B6-170,Northwind Renewables,Wendlinger Hoehe,2022-10-28
+BW-000057,B4-140,Aurora Borealis Power,Grandview Mesa,2020-12-14
+BW-000058,B6-160,Dunlin Offshore,Lysa Polana,2020-12-06
+BW-000059,B3-130,Altamira Eolica,Vindby Hede,2018-09-30
+BW-000060,B4-140,Sorrel Wind Holdings,Schwarzer Berg,2017-12-23
+BW-000061,B6-160,Mistral Verde,Clonmany Hill,2022-08-23
+BW-000062,B3-120,Greywater Energy,Haugaland Nord,2016-09-07
+BW-000063,B6-160,Aurora Borealis Power,Piana dei Venti,2022-09-24
+BW-000064,B6-170,Aurora Borealis Power,Grandview Mesa,2022-04-28
+BW-000065,B6-170,Caldera Energy,Baltic Reach,2020-05-01
+BW-000066,B4-150,Fjordkraft Vind,Sierra Tormes,2018-06-06
+BW-000067,B6-160,Aurora Borealis Power,Piana dei Venti,2022-09-25
+BW-000068,B4-150,Fjordkraft Vind,Sierra Tormes,2021-02-25
+BW-000069,B4-150,Lowland Wind Cooperative,Hallandsasen,2018-04-16
+BW-000070,B3-130,Lowland Wind Cooperative,Hallandsasen,2015-08-07
+BW-000071,B3-130,Caldera Energy,Kvarnberget,2017-05-04
+BW-000072,B6-170,Mistral Verde,Clonmany Hill,2022-05-25
+BW-000073,B3-120,Greywater Energy,Meseta del Cierzo,2014-02-13
+BW-000074,B6-170,Dunlin Offshore,Lysa Polana,2021-07-11
+BW-000075,B4-140,Lowland Wind Cooperative,Dithmarscher Koog,2021-03-08
+BW-000076,B6-170,Northwind Renewables,Plateau de Serres,2020-04-07
+BW-000077,B4-140,Greywater Energy,Monte Cardo,2020-07-14
+BW-000078,B3-120,Mistral Verde,Clonmany Hill,2014-08-03
+BW-000079,B3-130,Lowland Wind Cooperative,Hallandsasen,2016-10-01
+BW-000080,B6-170,Caldera Energy,Ashcroft Plains,2022-02-14
+BW-000081,B6-170,Lowland Wind Cooperative,Dithmarscher Koog,2021-02-19
+BW-000082,B4-140,Heathland Wind Partners,Moorbrink,2021-10-29
+BW-000083,B6-160,Westmoor Green Power,Slieve Dara,2021-10-03
+BW-000084,B4-140,Sorrel Wind Holdings,Schwarzer Berg,2017-07-30
+BW-000085,B4-140,Heathland Wind Partners,Moorbrink,2019-04-18
+BW-000086,B3-120,Greywater Energy,Haugaland Nord,2015-01-13
+BW-000087,B3-120,Dunlin Offshore,Harrow Fell,2015-06-19
+BW-000088,B6-170,Caldera Energy,Baltic Reach,2020-07-31
+BW-000089,B4-140,Lowland Wind Cooperative,Hohe Geest,2017-06-13
+BW-000090,B3-130,Kalevala Renewables,Torsmyra,2015-04-07
+BW-000091,B3-120,Kalevala Renewables,Saaremaa Rand,2017-11-14
+BW-000092,B3-120,Tarnhelm Energy,Store Rev,2018-04-26
+BW-000093,B3-130,Altamira Eolica,Vindby Hede,2017-12-31
+BW-000094,B3-120,Bluecrest Power,Lyngsfjell,2017-01-25
+BW-000095,B6-160,Caldera Energy,Kvarnberget,2022-10-06
+BW-000096,B6-160,Aurora Borealis Power,Piana dei Venti,2022-03-04
+BW-000097,B6-170,Dunlin Offshore,Polder Oostwaard,2022-10-14
+BW-000098,B4-140,Northwind Renewables,Wendlinger Hoehe,2019-01-01
+BW-000099,B4-140,Kalevala Renewables,Pohjanlahti,2019-12-31
+BW-000100,B6-170,Greywater Energy,Monte Cardo,2022-06-02
+BW-000101,B4-140,Bluecrest Power,Tangaroa Flats,2019-12-04
+BW-000102,B3-120,Greywater Energy,Haugaland Nord,2016-09-01
+BW-000103,B3-130,Caldera Energy,Kvarnberget,2015-05-05
+BW-000104,B3-120,Northwind Renewables,Skarvheia,2018-03-12
+BW-000105,B4-150,Northwind Renewables,Skarvheia,2021-12-31
+BW-000106,B3-130,Sorrel Wind Holdings,Ulfborg Mark,2015-06-01
+BW-000107,B6-170,Aurora Borealis Power,Grandview Mesa,2021-04-28
+BW-000108,B6-170,Lowland Wind Cooperative,Serra da Brisa,2022-04-07
+BW-000109,B4-150,Dunlin Offshore,Polder Oostwaard,2017-06-10
+BW-000110,B3-130,Caldera Energy,Kvarnberget,2014-07-14
+BW-000111,B3-130,Lowland Wind Cooperative,Hallandsasen,2017-08-02
+BW-000112,B3-120,Lowland Wind Cooperative,Cairnwell,2017-06-23
+BW-000113,B6-170,Dunlin Offshore,Lysa Polana,2020-04-11
+BW-000114,B6-170,Westmoor Green Power,Kaipara Heights,2020-10-19
+BW-000115,B3-130,Fjordkraft Vind,Zeewind Buitengaats,2016-07-10
+BW-000116,B4-150,Fjordkraft Vind,Les Vents de Caux,2018-05-01
+BW-000117,B4-140,Westmoor Green Power,Slieve Dara,2018-10-21
+BW-000118,B4-150,Fjordkraft Vind,Sierra Tormes,2021-07-17
+BW-000119,B3-120,Fjordkraft Vind,Les Vents de Caux,2015-05-31
+BW-000120,B6-160,Dunlin Offshore,Polder Oostwaard,2021-07-15
